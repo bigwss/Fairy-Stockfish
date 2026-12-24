@@ -16,9 +16,17 @@
   along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-#include <cassert>
-
 #include <algorithm>  // For std::count
+#include <cassert>
+#include <cstdint>
+#include <cstring>
+#include <type_traits>
+
+#if defined(__linux__)
+    #include <sys/mman.h>
+    #include <unistd.h>
+#endif
+
 #include "movegen.h"
 #include "partner.h"
 #include "search.h"
@@ -55,7 +63,32 @@ Thread::~Thread()
     stdThread.join();
 }
 
-/// Thread::clear() reset histories, usually before a new game
+// Both histories contain only int16_t statistics. On Linux, discarding private
+// anonymous pages makes subsequent reads return zero without writing the whole
+// table. The first and last pages may also contain other Thread members.
+template <typename History> static void clear_history(History &history)
+{
+    static_assert(std::is_trivially_copyable<History>::value);
+    auto *data = reinterpret_cast<unsigned char *>(&history);
+    constexpr size_t size = sizeof(history);
+
+#if defined(__linux__) && defined(MADV_DONTNEED)
+    const size_t page = getpagesize();
+    const size_t head = (page - reinterpret_cast<uintptr_t>(data) % page) % page;
+    if (size > head) {
+        const size_t whole = (size - head) / page * page;
+        if (whole && madvise(data + head, whole, MADV_DONTNEED) == 0) {
+            std::memset(data, 0, head);
+            std::memset(data + head + whole, 0, size - head - whole);
+            return;
+        }
+    }
+#endif
+
+    std::memset(data, 0, size);
+}
+
+/// Thread::clear() resets histories, usually before a new game
 
 void Thread::clear()
 {
@@ -63,16 +96,14 @@ void Thread::clear()
     counterMoves.fill(MOVE_NONE);
     mainHistory.fill(0);
     lowPlyHistory.fill(0);
-    captureHistory.fill(0);
+    clear_history(captureHistory);
+    clear_history(continuationHistory);
 
+    // Restore the nonzero sentinel used when no previous move is available.
     for (bool inCheck : { false, true })
-        for (StatsType c : { NoCaptures, Captures }) {
-            for (auto &to : continuationHistory[inCheck][c])
-                for (auto &h : to)
-                    h->fill(0);
+        for (StatsType c : { NoCaptures, Captures })
             continuationHistory[inCheck][c][NO_PIECE][0]->fill(Search::CounterMovePruneThreshold -
                                                                1);
-        }
 }
 
 /// Thread::start_searching() wakes up the thread that will start the search

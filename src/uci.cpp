@@ -993,8 +993,15 @@ void UCI::loop(int argc, char *argv[])
         else if (Options["Protocol"] == "xboard")
             XBoard::stateMachine->process_command(token, is);
 
-        else if (token == "setoption")
+        else if (token == "setoption") {
             setoption(is);
+            // A position from the previous variant may depend on released tables.
+            if (pos.variant() != variants.find(Options["UCI_Variant"])->second) {
+                std::istringstream start("startpos");
+                position(pos, start, states);
+                banmoves.clear();
+            }
+        }
         // UCCI-specific banmoves command
         else if (token == "banmoves")
             while (is >> token)

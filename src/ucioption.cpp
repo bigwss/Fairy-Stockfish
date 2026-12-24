@@ -58,7 +58,7 @@ std::set<string> standard_variants = { "normal",   "nocastle",   "fischerandom",
 void init_variant(const Variant *v)
 {
     pieceMap.init(v);
-    Bitboards::init_pieces();
+    Bitboards::init_pieces(v);
 }
 
 /// 'On change' actions, triggered by an option's value change
@@ -102,6 +102,17 @@ void on_variant_path(const Option &o)
 
     Options["UCI_Variant"].set_combo(variants.get_keys());
 }
+
+// Search workers also read the variant option itself. Stop them before
+// publishing a new value, not just before rebuilding its attack tables.
+static void stop_variant_search()
+{
+    if (!Threads.empty()) {
+        Threads.stop = true;
+        Threads.main()->wait_for_search_finished();
+    }
+}
+
 void on_variant_set(const Option &o)
 {
     // Re-initialize NNUE
@@ -388,6 +399,9 @@ Option &Option::operator=(const string &v)
             return *this;
     }
 
+    if (on_change == on_variant_change)
+        stop_variant_search();
+
     if (type != "button")
         currentValue = v;
 
@@ -404,6 +418,8 @@ void Option::set_combo(std::vector<std::string> newComboValues)
 
 void Option::set_default(std::string newDefault)
 {
+    // Protocol handshakes update both the protocol and its default variant.
+    stop_variant_search();
     defaultValue = currentValue = newDefault;
 
     // When changing the variant default, suppress variant definition output,

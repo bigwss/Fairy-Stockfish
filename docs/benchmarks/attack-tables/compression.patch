@@ -1,0 +1,143 @@
+--- a/src/bitboard.h
++++ b/src/bitboard.h
+@@ -127,6 +127,18 @@
+     Bitboard magic;
+     Bitboard *attacks;
+     unsigned shift;
++    const void *indices;
++    unsigned width;
++
++    Bitboard lookup(Bitboard occupied) const
++    {
++        unsigned i = index(occupied);
++        if (width == 1)
++            i = static_cast<const uint8_t *>(indices)[i];
++        else if (width == 2)
++            i = static_cast<const uint16_t *>(indices)[i];
++        return attacks[i];
++    }
+
+     // Compute the attack's index using the 'magic bitboards' approach
+     unsigned index(Bitboard occupied) const
+@@ -482,7 +494,7 @@
+                      : R == RIDER_GRASSHOPPER_V   ? GrasshopperMagicsV[s]
+                      : R == RIDER_GRASSHOPPER_D   ? GrasshopperMagicsD[s]
+                                                   : BishopMagics[s];
+-    return m.attacks[m.index(occupied)];
++    return m.lookup(occupied);
+ }
+
+ inline Square lsb(Bitboard b);
+@@ -492,7 +504,7 @@
+
+     assert(R != NO_RIDER && !(R & (R - 1)));  // exactly one bit
+     const Magic &m = magics[lsb(R)][s];       // re-use Bitboard lsb for riders
+-    return m.attacks[m.index(occupied)];
++    return m.lookup(occupied);
+ }
+
+ /// attacks_bb(Square) returns the pseudo attacks of the give piece type
+--- a/src/bitboard.cpp
++++ b/src/bitboard.cpp
+@@ -65,20 +65,29 @@
+
+ // Some magics need to be split in order to reduce memory consumption.
+ // Otherwise on a 12x10 board they can be >100 MB.
++// Experimental fixture for x86-64-avx2 largeboards=yes only.
++#if !defined(LARGEBOARDS) || !defined(PRECOMPUTED_MAGICS) || defined(USE_PEXT)
++    #error Unsupported configuration for packed lookup experiment
++#endif
++template <typename Index, size_t Slots, size_t Results> struct PackedTable {
++    Index indices[Slots];
++    Bitboard unique[Results];
++};
++
+ #ifdef LARGEBOARDS
+-Bitboard RookTableH[0x11800];           // To store horizontalrook attacks
+-Bitboard RookTableV[0x4800];            // To store vertical rook attacks
+-Bitboard BishopTable[0x33C00];          // To store bishop attacks
+-Bitboard CannonTableH[0x11800];         // To store horizontal cannon attacks
+-Bitboard CannonTableV[0x4800];          // To store vertical cannon attacks
++PackedTable<uint8_t, 0x11800, 2420> RookTableH;
++PackedTable<uint8_t, 0x4800, 1656> RookTableV;
++PackedTable<uint16_t, 0x33C00, 9632> BishopTable;
++PackedTable<uint8_t, 0x11800, 12440> CannonTableH;
++PackedTable<uint8_t, 0x4800, 6024> CannonTableV;
+ Bitboard HorseTable[0x500];             // To store horse attacks
+ Bitboard ElephantTable[0x400];          // To store elephant attacks
+-Bitboard JanggiElephantTable[0x1C000];  // To store janggi elephant attacks
+-Bitboard CannonDiagTable[0x33C00];      // To store diagonal cannon attacks
+-Bitboard NightriderTable[0x70200];      // To store nightrider attacks
+-Bitboard GrasshopperTableH[0x11800];    // To store horizontal grasshopper attacks
+-Bitboard GrasshopperTableV[0x4800];     // To store vertical grasshopper attacks
+-Bitboard GrasshopperTableD[0x33C00];    // To store diagonal grasshopper attacks
++PackedTable<uint8_t, 0x1C000, 8320> JanggiElephantTable;
++PackedTable<uint16_t, 0x33C00, 82016> CannonDiagTable;
++PackedTable<uint16_t, 0x70200, 15912> NightriderTable;
++PackedTable<uint8_t, 0x11800, 2420> GrasshopperTableH;
++PackedTable<uint8_t, 0x4800, 1656> GrasshopperTableV;
++PackedTable<uint16_t, 0x33C00, 9632> GrasshopperTableD;
+ #else
+ Bitboard RookTableH[0xA00];            // To store horizontal rook attacks
+ Bitboard RookTableV[0xA00];            // To store vertical rook attacks
+@@ -299,6 +308,60 @@
+     }
+ }
+
++namespace
++{
++// Build one local dictionary per square and retain the original magic indices.
++template <MovementType MT, typename Index, size_t Slots, size_t Results>
++void init_magics(PackedTable<Index, Slots, Results> &table, Magic magics[],
++                 const std::map<Direction, int> &directions, const Bitboard magicsInit[])
++{
++    size_t offset = 0, values = 0;
++    for (Square s = SQ_A1; s <= SQ_MAX; ++s) {
++        Magic &m = magics[s];
++        Bitboard edges = ((Rank1BB | rank_bb(RANK_MAX)) & ~rank_bb(s)) |
++                         ((FileABB | file_bb(FILE_MAX)) & ~file_bb(s));
++        m.mask = (MT == LAME_LEAPER ? lame_leaper_path(directions, s)
++                                   : sliding_attack<MT == HOPPER ? UNLIMITED_RIDER : MT>(
++                                         directions, s, 0)) & ~edges;
++        m.shift = 128 - popcount(m.mask);
++        m.magic = magicsInit[s];
++        const size_t slots = size_t(1) << popcount(m.mask);
++        if (offset + slots > Slots)
++            std::abort();
++        m.indices = table.indices + offset;
++        m.width = sizeof(Index);
++        m.attacks = table.unique + values;
++        std::map<Bitboard, unsigned> ids;
++        Bitboard b = 0;
++        do {
++            Bitboard result = MT == LAME_LEAPER ? lame_leaper_attack(directions, s, b)
++                                                : sliding_attack<MT>(directions, s, b);
++            auto entry = ids.emplace(result, unsigned(ids.size()));
++            unsigned id = entry.first->second;
++            if (Index(id) != id || values + id >= Results)
++                std::abort();
++            if (entry.second)
++                m.attacks[id] = result;
++            table.indices[offset + m.index(b)] = Index(id);
++            b = (b - m.mask) & m.mask;
++        } while (b);
++
++        // Check every occupancy after the final write, including colliding indices.
++        do {
++            Bitboard expected = MT == LAME_LEAPER ? lame_leaper_attack(directions, s, b)
++                                                  : sliding_attack<MT>(directions, s, b);
++            if (m.lookup(b) != expected)
++                std::abort();
++            b = (b - m.mask) & m.mask;
++        } while (b);
++        values += ids.size();
++        offset += slots;
++    }
++    if (offset != Slots || values != Results)
++        std::abort();
++}
++}  // namespace
++
+ /// Bitboards::init() initializes various bitboard tables. It is called at
+ /// startup and relies on global objects to be already zero-initialized.
+

@@ -1,0 +1,1599 @@
+# 001
+position fen rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 21 nodes 50 nps 50000 tbhits 0 time 1 pv b2e2
+info depth 2 seldepth 2 multipv 1 score cp 377 nodes 98 nps 98000 tbhits 0 time 1 pv b2e2 a9a8 e2e6
+info depth 3 seldepth 3 multipv 1 score cp 365 nodes 152 nps 152000 tbhits 0 time 1 pv b2e2 h7h0 e2e6
+info depth 4 seldepth 4 multipv 1 score cp 114 nodes 628 nps 314000 tbhits 0 time 2 pv b0c2 b7g7 h2e2
+info depth 5 seldepth 5 multipv 1 score cp 69 nodes 1006 nps 251500 tbhits 0 time 4 pv b2e2 h9g7 b0c2 b7e7 a0b0
+info depth 6 seldepth 6 multipv 1 score cp 109 nodes 1144 nps 286000 tbhits 0 time 4 pv b2e2 h9g7 b0c2 c6c5 a0b0
+info depth 7 seldepth 7 multipv 1 score cp 112 nodes 2484 nps 310500 tbhits 0 time 8 pv b0c2 c6c5 h2e2 b9c7 h0g2
+info depth 8 seldepth 9 multipv 1 score cp 73 nodes 4964 nps 310250 tbhits 0 time 16 pv h2e2 b9c7 h0g2 h7e7 c3c4 h9g7 b0c2 i9h9
+info depth 9 seldepth 12 multipv 1 score cp 7 nodes 12048 nps 334666 tbhits 0 time 36 pv b2e2 b9c7 b0c2 a9b9 a0b0 c6c5 b0b6 h9g7 b6c6
+info depth 10 seldepth 13 multipv 1 score cp 53 nodes 13113 nps 345078 tbhits 0 time 38 pv b2e2 b9c7 b0c2 a9b9 a0b0 c6c5 b0b6
+bestmove b2e2 score cp 53 wdl 118 868 14 pv b2e2 b9c7 b0c2 a9b9 a0b0 c6c5 b0b6
+
+# 002
+position fen rnbak1b1c/9/7c1/p1p3p1p/4p4/9/P1P1P1PR1/BC7/4A4/RN1AK1BN1 w - - 4 8
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1451 nodes 38 nps 38000 tbhits 0 time 1 pv h3h7
+info depth 2 seldepth 2 multipv 1 score cp 1470 nodes 80 nps 80000 tbhits 0 time 1 pv h3h7 a9a7
+info depth 3 seldepth 3 multipv 1 score cp 1348 nodes 179 nps 179000 tbhits 0 time 1 pv h3h7 a9a7 h7a7
+info depth 4 seldepth 4 multipv 1 score cp 1348 nodes 251 nps 251000 tbhits 0 time 1 pv h3h7 a9a7 h7a7 b9a7
+info depth 5 seldepth 5 multipv 1 score cp 1275 nodes 450 nps 225000 tbhits 0 time 2 pv h3h7 a9a7 h7a7 b9a7 b2e2
+info depth 6 seldepth 6 multipv 1 score cp 1339 nodes 580 nps 290000 tbhits 0 time 2 pv h3h7 a9a7 h7a7 b9a7 b2e2
+info depth 7 seldepth 7 multipv 1 score cp 1504 nodes 835 nps 278333 tbhits 0 time 3 pv h3h7 a9a7 h7h5 a7f7
+info depth 8 seldepth 8 multipv 1 score cp 1497 nodes 2326 nps 290750 tbhits 0 time 8 pv h3h7 i9i7 h7h9 c9e7 b2e2 b9a7 e2e5 e9f9
+info depth 9 seldepth 11 multipv 1 score cp 1543 nodes 4064 nps 338666 tbhits 0 time 12 pv h3h7 i9i7 h7g7 c9e7 b2e2 a9a7 e2e5 e9f9
+info depth 10 seldepth 10 multipv 1 score cp 1547 nodes 7845 nps 392250 tbhits 0 time 20 pv h3h7 i9i8 h7g7 c9e7 b2e2 i8e8 g7g6 b9d8 g6i6 a9b9
+bestmove h3h7 score cp 1547 wdl 1000 0 0 pv h3h7 i9i8 h7g7 c9e7 b2e2 i8e8 g7g6 b9d8 g6i6 a9b9
+
+# 003
+position fen rnbakabnr/9/1c2c4/p1p1p1p1p/9/7C1/P1P1P1P1P/1C7/9/RNBAKABNR w - - 2 2
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 3 nodes 67 nps 67000 tbhits 0 time 1 pv h0g2
+info depth 2 seldepth 2 multipv 1 score cp 367 nodes 121 nps 121000 tbhits 0 time 1 pv h0g2 a9a8 b2b9
+info depth 3 seldepth 3 multipv 1 score cp 761 nodes 216 nps 108000 tbhits 0 time 2 pv h4i4 a9a8 i4i9
+info depth 4 seldepth 4 multipv 1 score cp 111 nodes 475 nps 237500 tbhits 0 time 2 pv h0g2 i9i7 i0h0 i7f7
+info depth 5 seldepth 5 multipv 1 score cp 17 nodes 1342 nps 335500 tbhits 0 time 4 pv h0g2 i9i7 b2e2 i7f7 e2e6 d9e8
+info depth 6 seldepth 6 multipv 1 score cp 2 nodes 2594 nps 432333 tbhits 0 time 6 pv b0c2 g6g5 h0g2 h9g7 i0h0
+info depth 7 seldepth 7 multipv 1 score cp 27 nodes 3439 nps 429875 tbhits 0 time 8 pv h0g2 h9g7 g3g4 b9c7 c3c4
+info depth 8 seldepth 9 multipv 1 score cp 36 nodes 4551 nps 455100 tbhits 0 time 10 pv h0g2 h9g7 g3g4 i9h9 b0c2 b9a7 c3c4
+info depth 9 seldepth 9 multipv 1 score cp 37 nodes 6371 nps 424733 tbhits 0 time 15 pv h0g2 h9g7 i0h0 c6c5 b2e2 b9c7 b0c2 g6g5 a0b0
+info depth 10 seldepth 12 multipv 1 score cp 30 nodes 10676 nps 444833 tbhits 0 time 24 pv h0g2 h9g7 g3g4 b9c7 c3c4 b7a7 b0c2 a9b9 a0b0 b9b3 c2d4 i9h9
+bestmove h0g2 score cp 30 wdl 76 903 21 pv h0g2 h9g7 g3g4 b9c7 c3c4 b7a7 b0c2 a9b9 a0b0 b9b3 c2d4 i9h9
+
+# 004
+position fen 1nbakabnr/9/rc5c1/p1p1p1p1p/9/4P4/P1P3P1P/1C5C1/9/RNBAKABNR w - - 2 2
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 77 nodes 45 nps 45000 tbhits 0 time 1 pv h2e2
+info depth 2 seldepth 2 multipv 1 score cp 437 nodes 94 nps 94000 tbhits 0 time 1 pv h2e2 a7a9 e2e6
+info depth 3 seldepth 3 multipv 1 score cp 391 nodes 150 nps 150000 tbhits 0 time 1 pv h2e2 i9i7 b2b9
+info depth 4 seldepth 4 multipv 1 score cp 400 nodes 224 nps 224000 tbhits 0 time 1 pv h2e2 b7b0 a0b0
+info depth 5 seldepth 5 multipv 1 score cp -43 nodes 1637 nps 409250 tbhits 0 time 4 pv b0c2 h7e7 h2e2 e7e4 c2e3
+info depth 6 seldepth 6 multipv 1 score cp -26 nodes 2218 nps 369666 tbhits 0 time 6 pv h2e2 b7e7 h0g2 e7e4 d0e1
+info depth 7 seldepth 7 multipv 1 score cp -14 nodes 2680 nps 382857 tbhits 0 time 7 pv h2e2 b7e7 b0c2 e7e4 c2e3 e4e2
+info depth 8 seldepth 11 multipv 1 score cp 8 nodes 3690 nps 410000 tbhits 0 time 9 pv h2e2 b7e7 h0g2 a7b7 b0c2 e7e4 g2e3
+info depth 9 seldepth 11 multipv 1 score cp -24 nodes 7869 nps 342130 tbhits 0 time 23 pv h2e2 b7e7 h0g2 e7e4 g2e3 h7e7 b0c2 a7b7 b2a2 b7b1 e2e4
+info depth 10 seldepth 14 multipv 1 score cp -20 nodes 10911 nps 351967 tbhits 0 time 31 pv h2e2 b7e7 b0c2 e7e4 d0e1 i9i8 a0b0 h7e7
+bestmove h2e2 score cp -20 wdl 27 912 61 pv h2e2 b7e7 b0c2 e7e4 d0e1 i9i8 a0b0 h7e7
+
+# 005
+position fen rnbakabCr/9/4c4/p1p1p1p1p/9/9/P1P1P1P1P/1C7/9/1RBAKABNR w - - 1 3
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 584 nodes 98 nps 98000 tbhits 0 time 1 pv h9h4
+info depth 2 seldepth 2 multipv 1 score cp 704 nodes 147 nps 147000 tbhits 0 time 1 pv h9h4 a9a7
+info depth 3 seldepth 3 multipv 1 score cp 699 nodes 257 nps 257000 tbhits 0 time 1 pv h9h4 a9a7 h0g2
+info depth 4 seldepth 4 multipv 1 score cp 693 nodes 379 nps 189500 tbhits 0 time 2 pv h9h6 i9h9 h6e6 e7e3
+info depth 5 seldepth 5 multipv 1 score cp 821 nodes 867 nps 289000 tbhits 0 time 3 pv h9h4 i9h9
+info depth 6 seldepth 6 multipv 1 score cp 524 nodes 1502 nps 375500 tbhits 0 time 4 pv h9h4 i9h9 h4c4 b9a7 h0g2 a9b9
+info depth 7 seldepth 7 multipv 1 score cp 500 nodes 2149 nps 358166 tbhits 0 time 6 pv h9h4 i9h9 h4c4 b9a7 c4e4 a9b9 e4e7 g9e7
+info depth 8 seldepth 8 multipv 1 score cp 592 nodes 2520 nps 360000 tbhits 0 time 7 pv h9h4 i9h9 h4e4 h9h1 e4e7 c9e7
+info depth 9 seldepth 11 multipv 1 score cp 630 nodes 4804 nps 320266 tbhits 0 time 15 pv h9h4 i9h9 h4c4 b9c7 b2e2 a9b9
+info depth 10 seldepth 13 multipv 1 score cp 623 nodes 10811 nps 317970 tbhits 0 time 34 pv h9h4 i9h9 h4e4 h9h1 e4e7 c9e7 f0e1 b9d8 b2d2 a9b9
+bestmove h9h4 score cp 623 wdl 1000 0 0 pv h9h4 i9h9 h4e4 h9h1 e4e7 c9e7 f0e1 b9d8 b2d2 a9b9
+
+# 006
+position fen rnb1ka1nr/4a3C/9/2p3p2/R1b1p4/4P4/P5c2/R3B4/1C2A4/1cBAK2N1 w - - 3 13
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 794 nodes 52 nps 26000 tbhits 0 time 2 pv a5a9 i9i8 e4e5
+info depth 2 seldepth 2 multipv 1 score cp 794 nodes 100 nps 50000 tbhits 0 time 2 pv a5a9 i9i8
+info depth 3 seldepth 3 multipv 1 score cp 794 nodes 150 nps 75000 tbhits 0 time 2 pv a5a9 i9i8 e4e5
+info depth 4 seldepth 4 multipv 1 score cp 563 nodes 309 nps 154500 tbhits 0 time 2 pv a5a9 i9i8 e4e5 i8i0
+info depth 5 seldepth 5 multipv 1 score cp 360 nodes 820 nps 273333 tbhits 0 time 3 pv a5a9 i9i8 a2d2 i8i0
+info depth 6 seldepth 6 multipv 1 score cp 472 nodes 917 nps 305666 tbhits 0 time 3 pv a5a9 i9i8 e2g0 i8i0
+info depth 7 seldepth 7 multipv 1 score cp 499 nodes 1324 nps 331000 tbhits 0 time 4 pv a5a9 i9i8 a2a0 i8i0 a0b0 i0h0 e1f0 e5e4
+info depth 8 seldepth 9 multipv 1 score cp 313 nodes 2696 nps 337000 tbhits 0 time 8 pv a5a9 i9i8 a2a0 i8i0 a0b0 g3e3 e0f0 i0h0 f0f1
+info depth 9 seldepth 13 multipv 1 score cp 424 nodes 4920 nps 328000 tbhits 0 time 15 pv a5a9 i9i8 e2g0 i8i0 a2h2 g3e3 e0f0
+info depth 10 seldepth 10 multipv 1 score cp 456 nodes 6389 nps 336263 tbhits 0 time 19 pv a5a9 i9i8 h0g2 i8i0 g2f0 c5e7 a2d2 b9a7
+bestmove a5a9 score cp 456 wdl 1000 0 0 pv a5a9 i9i8 h0g2 i8i0 g2f0 c5e7 a2d2 b9a7
+
+# 007
+position fen 1nbaka3/9/4CC3/p1p3pRp/9/1r6P/r1P1PpP2/B2K4B/9/R2A1A3 w - - 9 22
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -343 nodes 106 nps 106000 tbhits 0 time 1 pv e7e4
+info depth 2 seldepth 2 multipv 1 score cp -619 nodes 178 nps 178000 tbhits 0 time 1 pv e7e5 f3e3
+info depth 3 seldepth 3 multipv 1 score cp -636 nodes 303 nps 151500 tbhits 0 time 2 pv e7e5 f3e3 d2d1 b4b1 d1d2
+info depth 4 seldepth 4 multipv 1 score cp -862 nodes 1322 nps 440666 tbhits 0 time 3 pv e7e4 f3e3 d2d1 b4e4
+info depth 5 seldepth 5 multipv 1 score cp -785 nodes 2277 nps 455400 tbhits 0 time 5 pv e7e4 f3e3 a2c4 a3a0
+info depth 6 seldepth 6 multipv 1 score cp -706 nodes 2423 nps 484600 tbhits 0 time 5 pv e7e4 f3e3 d2d1 b4e4
+info depth 7 seldepth 7 multipv 1 score cp -650 nodes 2671 nps 534200 tbhits 0 time 5 pv e7e4 f3e3 d2d1 b4e4 d1e1
+info depth 8 seldepth 9 multipv 1 score cp -560 nodes 4112 nps 514000 tbhits 0 time 8 pv e7e5 b4b5 e5e4 f3e3 h6g6
+info depth 9 seldepth 12 multipv 1 score cp -585 nodes 11517 nps 426555 tbhits 0 time 27 pv e7e5 e9e8 h6h8 e8e7 h8d8 e7f7
+info depth 10 seldepth 17 multipv 1 score cp -1080 nodes 103365 nps 374510 tbhits 0 time 276 pv e7e4 f3e3 d2d1 b4b1 d1d2 a3a5 f7e7 a5e5 h6h4 c9e7 f0e1 e3d3 d2e2
+bestmove e7e4 score cp -1080 wdl 0 0 1000 pv e7e4 f3e3 d2d1 b4b1 d1d2 a3a5 f7e7 a5e5 h6h4 c9e7 f0e1 e3d3 d2e2
+
+# 008
+position fen rnbaka1nr/9/4b4/p1p1p1p1p/9/2B6/P1P1P1P1P/1C5C1/4K4/Rc1A1ABcR w - - 2 4
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -530 nodes 45 nps 22500 tbhits 0 time 2 pv a0b0 h0f0
+info depth 2 seldepth 2 multipv 1 score cp -530 nodes 89 nps 44500 tbhits 0 time 2 pv a0b0 h0f0
+info depth 3 seldepth 3 multipv 1 score cp -938 nodes 455 nps 151666 tbhits 0 time 3 pv g3g4 b0f0 e1e0
+info depth 4 seldepth 4 multipv 1 score cp -790 nodes 543 nps 181000 tbhits 0 time 3 pv g3g4
+info depth 5 seldepth 5 multipv 1 score cp -762 nodes 952 nps 190400 tbhits 0 time 5 pv g3g4 h0f0 i0i1 f0f5 a0b0
+info depth 6 seldepth 6 multipv 1 score cp -946 nodes 3765 nps 289615 tbhits 0 time 13 pv c4e2 b0f0 e1e0 h9g7 a0b0
+info depth 7 seldepth 7 multipv 1 score cp -866 nodes 5176 nps 287555 tbhits 0 time 18 pv c4e2 b0f0 e1e0 a9a8
+info depth 8 seldepth 9 multipv 1 score cp -867 nodes 6329 nps 301380 tbhits 0 time 21 pv c4e2 h0f0 i0i2 b9c7 i2i1 a9b9 i1f1
+info depth 9 seldepth 11 multipv 1 score cp -994 nodes 16880 nps 312592 tbhits 0 time 54 pv g3g4 b0f0 e1e0 g6g5 g4g5 b9c7 a0a1 a9b9
+info depth 10 seldepth 12 multipv 1 score cp -923 nodes 18461 nps 307683 tbhits 0 time 60 pv g3g4 b0f0 e1e0 g6g5 a0a1 g5g4
+bestmove g3g4 score cp -923 wdl 0 0 1000 pv g3g4 b0f0 e1e0 g6g5 a0a1 g5g4
+
+# 009
+position fen rnb1ka1nr/4a3C/4b4/2p1p1p2/p7p/9/P1c1P1P2/R3B4/1C2A4/1cBAK2NR w - - 0 10
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -553 nodes 39 nps 39000 tbhits 0 time 1 pv i0i5
+info depth 2 seldepth 2 multipv 1 score cp -362 nodes 80 nps 80000 tbhits 0 time 1 pv i0i5 c3g3
+info depth 3 seldepth 3 multipv 1 score cp -592 nodes 138 nps 138000 tbhits 0 time 1 pv i0i5 c3g3 i5i0
+info depth 4 seldepth 4 multipv 1 score cp -362 nodes 195 nps 195000 tbhits 0 time 1 pv i0i5
+info depth 5 seldepth 5 multipv 1 score cp -560 nodes 534 nps 267000 tbhits 0 time 2 pv i0i5 h9g7 a2c2 i9i8 i5i8
+info depth 6 seldepth 6 multipv 1 score cp -641 nodes 1006 nps 251500 tbhits 0 time 4 pv b1b8 h9g7 a2b2 b0b8 i8b8 c3g3
+info depth 7 seldepth 7 multipv 1 score cp -762 nodes 1770 nps 295000 tbhits 0 time 6 pv b1b8 h9g7 a2b2 b0b8 i8b8 c3g3 b2b4
+info depth 8 seldepth 11 multipv 1 score cp -710 nodes 2075 nps 296428 tbhits 0 time 7 pv b1b8 h9g7 a2b2 b0b8 i8b8
+info depth 9 seldepth 9 multipv 1 score cp -582 nodes 2448 nps 349714 tbhits 0 time 7 pv b1b8 h9g7 i8f8 b0b3
+info depth 10 seldepth 12 multipv 1 score cp -482 nodes 16457 nps 283741 tbhits 0 time 58 pv i8h8 b9a7 a2a0 a9b9 a0b0 b9b2 h8h1
+bestmove i8h8 score cp -482 wdl 0 0 1000 pv i8h8 b9a7 a2a0 a9b9 a0b0 b9b2 h8h1
+
+# 010
+position fen rnbakabnr/7C1/9/4p1p1p/p8/2p2c3/P3P1P1P/4C4/4K4/RNBA1NB2 w - - 0 8
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -943 nodes 40 nps 40000 tbhits 0 time 1 pv e2e6
+info depth 2 seldepth 2 multipv 1 score cp -864 nodes 89 nps 89000 tbhits 0 time 1 pv e2e6 i9i7 e6e4
+info depth 3 seldepth 3 multipv 1 score cp -864 nodes 138 nps 138000 tbhits 0 time 1 pv e2e6 i9i7 e6e4
+info depth 4 seldepth 4 multipv 1 score cp -878 nodes 253 nps 126500 tbhits 0 time 2 pv e2e6 i9i7 e6e4 i7a7
+info depth 5 seldepth 5 multipv 1 score cp -887 nodes 727 nps 242333 tbhits 0 time 3 pv e2e6 i9i7 f0d1 i7d7
+info depth 6 seldepth 6 multipv 1 score cp -839 nodes 842 nps 210500 tbhits 0 time 4 pv e2e6 i9i7 e6e4 a9a7
+info depth 7 seldepth 7 multipv 1 score cp -484 nodes 1306 nps 217666 tbhits 0 time 6 pv e2e6 i9i7 h8h4 i7h7
+info depth 8 seldepth 9 multipv 1 score cp -834 nodes 3321 nps 255461 tbhits 0 time 13 pv e2e6 b9c7 e6e4 a9b9 h8h2 e9e8 h2e2 b9b1 f0d1
+info depth 9 seldepth 12 multipv 1 score cp -785 nodes 5873 nps 255347 tbhits 0 time 23 pv e2e6 b9c7 e6e5 a9b9 a0a1 b9b0
+info depth 10 seldepth 13 multipv 1 score cp -822 nodes 10106 nps 265947 tbhits 0 time 38 pv e2e6 i9i7 h8h4 b9c7 e6e5 e9e8 h4c4 a9b9 c4e4 e8f8
+bestmove e2e6 score cp -822 wdl 0 0 1000 pv e2e6 i9i7 h8h4 b9c7 e6e5 e9e8 h4c4 a9b9 c4e4 e8f8
+
+# 011
+position fen 1rbakabnr/9/5R3/p1p1p1p1p/9/P8/2P1c1P1P/2N6/7C1/R1BAKABc1 w - - 0 9
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 171 nodes 52 nps 52000 tbhits 0 time 1 pv c2e3
+info depth 2 seldepth 2 multipv 1 score cp 248 nodes 101 nps 50500 tbhits 0 time 2 pv c2e3 b9b1
+info depth 3 seldepth 3 multipv 1 score cp 253 nodes 162 nps 81000 tbhits 0 time 2 pv c2e3 b9b1 h1e1
+info depth 4 seldepth 4 multipv 1 score cp 551 nodes 234 nps 117000 tbhits 0 time 2 pv c2e3 b9b1
+info depth 5 seldepth 5 multipv 1 score cp 10 nodes 801 nps 267000 tbhits 0 time 3 pv c2e3 i9i7 f7f3 i7d7 h1e1
+info depth 6 seldepth 6 multipv 1 score cp 31 nodes 909 nps 303000 tbhits 0 time 3 pv c2e3 i9i7 f7f3 i7d7 h1e1
+info depth 7 seldepth 7 multipv 1 score cp 250 nodes 1801 nps 300166 tbhits 0 time 6 pv c2e3 f9e8
+info depth 8 seldepth 9 multipv 1 score cp -196 nodes 3769 nps 314083 tbhits 0 time 12 pv c2e3 f9e8 f7f3 h9g7 c0e2 b9b2 d0e1 b2e2
+info depth 9 seldepth 11 multipv 1 score cp 131 nodes 4138 nps 318307 tbhits 0 time 13 pv c2e3 f9e8 f7f6 h9g7
+info depth 10 seldepth 11 multipv 1 score cp 167 nodes 7615 nps 304600 tbhits 0 time 25 pv c2e3 d9e8 f7f6 h9g7 f6g6 i9h9 h1e1
+bestmove c2e3 score cp 167 wdl 681 318 1 pv c2e3 d9e8 f7f6 h9g7 f6g6 i9h9 h1e1
+
+# 012
+position fen 1nbaka3/1r4r2/4b3C/p1p3p1p/4p4/2B6/P1P1P1P1P/5C1R1/3K5/R2A1AB2 w - - 1 13
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 715 nodes 99 nps 49500 tbhits 0 time 2 pv d1e1
+info depth 2 seldepth 2 multipv 1 score cp 789 nodes 157 nps 78500 tbhits 0 time 2 pv d1e1 b8b1 e1e0
+info depth 3 seldepth 3 multipv 1 score cp 778 nodes 246 nps 123000 tbhits 0 time 2 pv i7i9 e7g9 d1e1
+info depth 4 seldepth 4 multipv 1 score cp 821 nodes 300 nps 150000 tbhits 0 time 2 pv i7i9 e7g9 d1e1
+info depth 5 seldepth 5 multipv 1 score cp 831 nodes 362 nps 181000 tbhits 0 time 2 pv i7i9 e7g9 d1e1 b8b4
+info depth 6 seldepth 6 multipv 1 score cp 767 nodes 789 nps 197250 tbhits 0 time 4 pv d1e1 e7g9 i7i9 g8h8 h2h8 b8h8
+info depth 7 seldepth 7 multipv 1 score cp 809 nodes 991 nps 247750 tbhits 0 time 4 pv d1e1 e7g9 i7i9 g8h8 h2h8 b8h8 a0b0
+info depth 8 seldepth 9 multipv 1 score cp 787 nodes 2785 nps 278500 tbhits 0 time 10 pv d1e1 e7g9 i7i9 g8h8 h2h8 b8h8 a0a2
+info depth 9 seldepth 11 multipv 1 score cp 792 nodes 4868 nps 304250 tbhits 0 time 16 pv d1e1 e7g9 i7i9 g8h8 h2h8 b8h8 a0b0 b9c7 b0b6
+info depth 10 seldepth 13 multipv 1 score cp 810 nodes 10496 nps 328000 tbhits 0 time 32 pv d1e1 c6c5 e1e0 g8h8 h2h8 b8h8 f2e2 e7g9
+bestmove d1e1 score cp 810 wdl 1000 0 0 pv d1e1 c6c5 e1e0 g8h8 h2h8 b8h8 f2e2 e7g9
+
+# 013
+position fen r1ba1aR2/4k4/n8/p1p3p1p/4p4/8P/P1PcP1P2/5C3/N8/R1BAKAB2 w - - 3 11
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1430 nodes 46 nps 46000 tbhits 0 time 1 pv a0b0
+info depth 2 seldepth 2 multipv 1 score cp 1447 nodes 156 nps 156000 tbhits 0 time 1 pv a0b0 d3a3
+info depth 3 seldepth 3 multipv 1 score cp 1440 nodes 365 nps 365000 tbhits 0 time 1 pv g9f9 d3a3 a0b0
+info depth 4 seldepth 4 multipv 1 score cp 1415 nodes 586 nps 293000 tbhits 0 time 2 pv g9f9 a9b9 f9d9 b9b1 d9d3
+info depth 5 seldepth 5 multipv 1 score cp 1415 nodes 843 nps 421500 tbhits 0 time 2 pv g9f9 a9b9 f9d9 b9b1 d9d3
+info depth 6 seldepth 6 multipv 1 score cp 1325 nodes 2439 nps 487800 tbhits 0 time 5 pv a0b0 e8e9 b0b5 a9b9 b5e5 d9e8 g9g6
+info depth 7 seldepth 7 multipv 1 score cp 1558 nodes 3199 nps 399875 tbhits 0 time 8 pv f2e2 d3a3
+info depth 8 seldepth 8 multipv 1 score cp 1427 nodes 6163 nps 474076 tbhits 0 time 13 pv g9f9 a9b9 f9d9 d3g3 a1c2 g3c3 a0a1 b9b3
+info depth 9 seldepth 12 multipv 1 score cp 1370 nodes 15891 nps 496593 tbhits 0 time 32 pv g9f9 a9b9 a1c2 d3g3 f2e2 e8d8 f9f3 g3g4 f3f2 b9b1
+info depth 10 seldepth 14 multipv 1 score cp 1431 nodes 23477 nps 499510 tbhits 0 time 47 pv g9f9 a9b9 a1c2 e8d8 f0e1 d9e8 f9f8
+bestmove g9f9 score cp 1431 wdl 1000 0 0 pv g9f9 a9b9 a1c2 e8d8 f0e1 d9e8 f9f8
+
+# 014
+position fen rnbakabnr/9/1c7/p1p3p1p/4p4/8P/P1P1P1P2/1C5C1/9/RNBAKABR1 w - - 1 3
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 551 nodes 44 nps 22000 tbhits 0 time 2 pv b2e2
+info depth 2 seldepth 2 multipv 1 score cp 762 nodes 92 nps 46000 tbhits 0 time 2 pv b2e2 a9a8 e2e5
+info depth 3 seldepth 3 multipv 1 score cp 762 nodes 143 nps 71500 tbhits 0 time 2 pv b2e2 a9a8 e2e5
+info depth 4 seldepth 4 multipv 1 score cp 565 nodes 577 nps 288500 tbhits 0 time 2 pv h2e2 d9e8 e2e5 b7e7
+info depth 5 seldepth 5 multipv 1 score cp 617 nodes 656 nps 328000 tbhits 0 time 2 pv h2e2 d9e8 e2e5 b7e7
+info depth 6 seldepth 6 multipv 1 score cp 611 nodes 917 nps 305666 tbhits 0 time 3 pv h2e2 c9e7 h0h6 d9e8 e2e5
+info depth 7 seldepth 7 multipv 1 score cp 585 nodes 2800 nps 400000 tbhits 0 time 7 pv h2e2 f9e8 h0h6 g9e7 h6g6 h9f8 g6c6
+info depth 8 seldepth 11 multipv 1 score cp 514 nodes 5647 nps 470583 tbhits 0 time 12 pv h2e2 f9e8 h0h6 g9e7 e2e5 b9c7 h6g6 h9f8 g6d6
+info depth 9 seldepth 13 multipv 1 score cp 628 nodes 7606 nps 475375 tbhits 0 time 16 pv h2e2 f9e8 h0h8 g9e7 b0c2
+info depth 10 seldepth 12 multipv 1 score cp 593 nodes 18732 nps 480307 tbhits 0 time 39 pv h2e2 f9e8 b0c2 h9g7 c3c4 b7e7 h0h6 b9c7 h6g6 g7e6 c2d4
+bestmove h2e2 score cp 593 wdl 1000 0 0 pv h2e2 f9e8 b0c2 h9g7 c3c4 b7e7 h0h6 b9c7 h6g6 g7e6 c2d4
+
+# 015
+position fen rCbakabnr/9/1c7/p1p1p1p1p/7c1/9/P1P1P1P1P/7C1/9/RNBAKABNR w - - 1 2
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 75 nodes 58 nps 58000 tbhits 0 time 1 pv h2b2
+info depth 2 seldepth 2 multipv 1 score cp 466 nodes 94 nps 94000 tbhits 0 time 1 pv h2b2 a9a8
+info depth 3 seldepth 3 multipv 1 score cp 115 nodes 153 nps 153000 tbhits 0 time 1 pv h2b2 a9a8 b2a2
+info depth 4 seldepth 4 multipv 1 score cp 92 nodes 319 nps 319000 tbhits 0 time 1 pv h2b2 i9i8 b2b3 i8a8
+info depth 5 seldepth 5 multipv 1 score cp 76 nodes 805 nps 402500 tbhits 0 time 2 pv b9d9 e9d9 a0a1
+info depth 6 seldepth 6 multipv 1 score cp 76 nodes 986 nps 493000 tbhits 0 time 2 pv b9d9 e9d9 a0a1 a9b9 a1d1 d9e9
+info depth 7 seldepth 7 multipv 1 score cp -221 nodes 3491 nps 436375 tbhits 0 time 8 pv h2e2 a9b9 b0c2 h5i5 e2i2 i5c5 c0e2
+info depth 8 seldepth 11 multipv 1 score cp -104 nodes 4597 nps 383083 tbhits 0 time 12 pv b0a2 h5i5 h0i2 a9b9
+info depth 9 seldepth 10 multipv 1 score cp -28 nodes 6064 nps 404266 tbhits 0 time 15 pv b0c2 h5g5 h0i2 a9b9 a0b0
+info depth 10 seldepth 10 multipv 1 score cp 94 nodes 8596 nps 390727 tbhits 0 time 22 pv b9d9 e9d9 b0c2 h9g7 a0b0
+bestmove b9d9 score cp 94 wdl 243 751 6 pv b9d9 e9d9 b0c2 h9g7 a0b0
+
+# 016
+position fen 1nb1kabn1/4a3r/r3c4/p1p1p1p2/8p/2B1P4/P1P3PCP/RC7/5N3/1cBAKA2R b - - 1 7
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 803 nodes 35 nps 35000 tbhits 0 time 1 pv a7d7
+info depth 2 seldepth 2 multipv 1 score cp 868 nodes 74 nps 74000 tbhits 0 time 1 pv a7d7 i0h0
+info depth 3 seldepth 3 multipv 1 score cp 982 nodes 115 nps 115000 tbhits 0 time 1 pv a7d7 i0h0 e7e4
+info depth 4 seldepth 4 multipv 1 score cp 840 nodes 644 nps 322000 tbhits 0 time 2 pv e6e5 i0h0 e5e4 b2e2
+info depth 5 seldepth 5 multipv 1 score cp 941 nodes 741 nps 370500 tbhits 0 time 2 pv e6e5 i0h0
+info depth 6 seldepth 6 multipv 1 score cp 814 nodes 2684 nps 447333 tbhits 0 time 6 pv e6e5 f1d2 a7d7 f0e1 e5e4 c4e2
+info depth 7 seldepth 7 multipv 1 score cp 731 nodes 4643 nps 422090 tbhits 0 time 11 pv e6e5 f1d2 a7d7 f0e1 e5e4 c4e2 e4f4
+info depth 8 seldepth 9 multipv 1 score cp 814 nodes 5394 nps 449500 tbhits 0 time 12 pv e6e5 f1d2 a7d7 f0e1 e5e4 c4e2
+info depth 9 seldepth 9 multipv 1 score cp 808 nodes 7955 nps 441944 tbhits 0 time 18 pv a7d7 a2a0 i8f8 a0b0 f8f1 b2g2 f1h1 b0b9 h1h3
+info depth 10 seldepth 12 multipv 1 score cp 852 nodes 9702 nps 462000 tbhits 0 time 21 pv a7d7 a2a0 i8f8 a0b0 f8f1 b2g2 e7e4 b0b9
+bestmove a7d7 score cp 852 wdl 1000 0 0 pv a7d7 a2a0 i8f8 a0b0 f8f1 b2g2 e7e4 b0b9
+
+# 017
+position fen 1nbaka3/6r2/4b3C/p1p3p1p/4p4/9/P1P1P1P1P/B2K1C1R1/1r7/R2A1AB2 b - - 4 14
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 109 nodes 122 nps 61000 tbhits 0 time 2 pv e7g9
+info depth 2 seldepth 2 multipv 1 score cp 577 nodes 190 nps 95000 tbhits 0 time 2 pv e7g9 a0c0 g8d8 d2e2 g9i7
+info depth 3 seldepth 3 multipv 1 score cp 448 nodes 257 nps 128500 tbhits 0 time 2 pv g8i8 h2h0 i8i7
+info depth 4 seldepth 4 multipv 1 score cp 462 nodes 304 nps 152000 tbhits 0 time 2 pv g8i8 h2h0 i8i7
+info depth 5 seldepth 5 multipv 1 score cp 365 nodes 648 nps 216000 tbhits 0 time 3 pv g8i8 h2h7 e7g9
+info depth 6 seldepth 6 multipv 1 score cp 179 nodes 990 nps 330000 tbhits 0 time 3 pv e7g9 h2h5 g8d8 d2e2 g9i7 h5e5 f9e8
+info depth 7 seldepth 7 multipv 1 score cp 232 nodes 1286 nps 321500 tbhits 0 time 4 pv g8i8 h2h7 e7g9 d2e2
+info depth 8 seldepth 8 multipv 1 score cp 291 nodes 2749 nps 392714 tbhits 0 time 7 pv g8d8 d2e2 d8d3 i7i9 e7g9
+info depth 9 seldepth 10 multipv 1 score cp 375 nodes 3104 nps 443428 tbhits 0 time 7 pv g8d8 d2e2 d8d3 h2h0 d3e3 e2d2
+info depth 10 seldepth 15 multipv 1 score cp 383 nodes 9725 nps 463095 tbhits 0 time 21 pv g8d8 d2e2 d8d3 i7i9 e7g9 h2h5 d3e3 e2d2 d9e8 h5h9 e3d3 d2e2
+bestmove g8d8 score cp 383 wdl 999 1 0 pv g8d8 d2e2 d8d3 i7i9 e7g9 h2h5 d3e3 e2d2 d9e8 h5h9 e3d3 d2e2
+
+# 018
+position fen rCbakabCr/9/1cc6/p1p1p1p1p/9/9/P1P1P1P1P/9/9/RNBAKABNR b - - 0 2
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 276 nodes 28 nps 28000 tbhits 0 time 1 pv i9h9
+info depth 2 seldepth 2 multipv 1 score cp 646 nodes 60 nps 60000 tbhits 0 time 1 pv i9h9 a0a1 a9b9
+info depth 3 seldepth 3 multipv 1 score cp 234 nodes 97 nps 97000 tbhits 0 time 1 pv i9h9 b9d9 e9d9
+info depth 4 seldepth 4 multipv 1 score cp 348 nodes 143 nps 143000 tbhits 0 time 1 pv i9h9 b9d9 e9d9
+info depth 5 seldepth 5 multipv 1 score cp 274 nodes 246 nps 123000 tbhits 0 time 2 pv i9h9 b9d9 e9d9 h0g2 h9h2
+info depth 6 seldepth 6 multipv 1 score cp 241 nodes 386 nps 193000 tbhits 0 time 2 pv i9h9 b9d9 e9d9 h0g2 h9h2 a0a2
+info depth 7 seldepth 7 multipv 1 score cp 70 nodes 1064 nps 354666 tbhits 0 time 3 pv i9h9 b9d9 e9d9 a0a1 h9h4 a1b1 b7b0 b1b0
+info depth 8 seldepth 11 multipv 1 score cp 317 nodes 1366 nps 341500 tbhits 0 time 4 pv i9h9 b9d9 e9d9
+info depth 9 seldepth 11 multipv 1 score cp 200 nodes 5910 nps 492500 tbhits 0 time 12 pv i9h9 b9d9 e9d9 h0g2 a9b9 a0a2 b7b2 i0i1 d9e9 i1d1
+info depth 10 seldepth 14 multipv 1 score cp 249 nodes 8223 nps 483705 tbhits 0 time 17 pv i9h9 b9d9 e9d9 h0g2 a9b9 a0a2 h9h2
+bestmove i9h9 score cp 249 wdl 901 99 0 pv i9h9 b9d9 e9d9 h0g2 a9b9 a0a2 h9h2
+
+# 019
+position fen 1r1akaCn1/9/b8/pcp1p3p/6p2/2B6/P1P1P1P1P/9/c8/RNBAKA1NR b - - 0 8
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1474 nodes 4 nps 4000 tbhits 0 time 1 pv f9e8 a0a1
+info depth 2 seldepth 2 multipv 1 score cp -1474 nodes 7 nps 7000 tbhits 0 time 1 pv f9e8 a0a1
+info depth 3 seldepth 3 multipv 1 score cp -1417 nodes 13 nps 13000 tbhits 0 time 1 pv f9e8 a0a1 b9b7
+info depth 4 seldepth 4 multipv 1 score cp -1375 nodes 25 nps 25000 tbhits 0 time 1 pv f9e8 a0a1 b9b7
+info depth 5 seldepth 5 multipv 1 score cp -1387 nodes 79 nps 79000 tbhits 0 time 1 pv f9e8 a0a1 b9b7 i0i1 b7d7
+info depth 6 seldepth 6 multipv 1 score cp -1287 nodes 428 nps 214000 tbhits 0 time 2 pv f9e8 a0a1 b6b5
+info depth 7 seldepth 7 multipv 1 score cp -1257 nodes 896 nps 298666 tbhits 0 time 3 pv f9e8 a0a1 b6b5 b0a2 b5e5 c0e2
+info depth 8 seldepth 9 multipv 1 score cp -1332 nodes 2107 nps 421400 tbhits 0 time 5 pv f9e8 a0a1 b6b5 b0a2 b5e5 c4e2 h9i7 c3c4 i7g6
+info depth 9 seldepth 11 multipv 1 score cp -1318 nodes 3777 nps 472125 tbhits 0 time 8 pv f9e8 a0a1 b6b5 c4e2 b5e5 e3e4 e5f5
+info depth 10 seldepth 13 multipv 1 score cp -1298 nodes 8761 nps 461105 tbhits 0 time 19 pv f9e8 a0a1 h9g7 c4e2 b6b7 a1b1 g7f5 b1b6 f5e3
+bestmove f9e8 score cp -1298 wdl 0 0 1000 pv f9e8 a0a1 h9g7 c4e2 b6b7 a1b1 g7f5 b1b6 f5e3
+
+# 020
+position fen rnbakabCr/9/7c1/p1p1p1p1p/9/9/P1P1P1P1P/1C4N2/9/RcBAKAB1R b - - 1 2
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 65 nodes 41 nps 41000 tbhits 0 time 1 pv b0d0
+info depth 2 seldepth 2 multipv 1 score cp 217 nodes 77 nps 77000 tbhits 0 time 1 pv b0d0 e0d0
+info depth 3 seldepth 3 multipv 1 score cp 217 nodes 122 nps 122000 tbhits 0 time 1 pv b0d0 e0d0 i9h9
+info depth 4 seldepth 4 multipv 1 score cp 171 nodes 215 nps 215000 tbhits 0 time 1 pv b0d0 e0d0 i9h9 a0b0
+info depth 5 seldepth 5 multipv 1 score cp 106 nodes 326 nps 326000 tbhits 0 time 1 pv b0d0 e0d0 i9h9 a0b0 h9h8
+info depth 6 seldepth 6 multipv 1 score cp 214 nodes 463 nps 463000 tbhits 0 time 1 pv b0d0 e0d0 i9h9 a0b0
+info depth 7 seldepth 7 multipv 1 score cp 161 nodes 653 nps 326500 tbhits 0 time 2 pv b0d0 e0d0 i9h9 a0b0 b9c7 i0h0 a9b9
+info depth 8 seldepth 11 multipv 1 score cp 128 nodes 1645 nps 411250 tbhits 0 time 4 pv b0d0 e0d0 i9h9 i0h0 b9c7 d0e0 a9b9 b2e2 b9b1
+info depth 9 seldepth 13 multipv 1 score cp 29 nodes 3339 nps 417375 tbhits 0 time 8 pv b0d0 e0d0 i9h9 i0h0 b9c7 b2e2 a9b9 a0a1 b9b0 a1c1 b0b2
+info depth 10 seldepth 15 multipv 1 score cp 114 nodes 4993 nps 453909 tbhits 0 time 11 pv b0d0 e0d0 i9h9 i0h0 b9c7 d0e0 a9b9
+bestmove b0d0 score cp 114 wdl 332 664 4 pv b0d0 e0d0 i9h9 i0h0 b9c7 d0e0 a9b9
+
+# 021
+position fen rnbakabnr/9/1c5c1/p1p1p1p1p/9/8P/P1P1P1P2/1C5C1/9/RNBAKABNR b - - 1 1
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -7 nodes 51 nps 51000 tbhits 0 time 1 pv b7e7
+info depth 2 seldepth 2 multipv 1 score cp 321 nodes 103 nps 103000 tbhits 0 time 1 pv b7e7 a0a1 e7e3
+info depth 3 seldepth 3 multipv 1 score cp 11 nodes 254 nps 127000 tbhits 0 time 2 pv c6c5 d0e1 g6g5
+info depth 4 seldepth 4 multipv 1 score cp 100 nodes 511 nps 255500 tbhits 0 time 2 pv h9g7 d0e1
+info depth 5 seldepth 5 multipv 1 score cp 14 nodes 1240 nps 310000 tbhits 0 time 4 pv h9g7 c0e2 b7e7 c3c4 e7e3 d0e1
+info depth 6 seldepth 6 multipv 1 score cp 63 nodes 1446 nps 361500 tbhits 0 time 4 pv h9g7 c0e2 g6g5 c3c4
+info depth 7 seldepth 7 multipv 1 score cp 3 nodes 4172 nps 417200 tbhits 0 time 10 pv h7e7 d0e1 h9g7 h0i2 e7e3 b2e2 i9h9
+info depth 8 seldepth 11 multipv 1 score cp 33 nodes 6677 nps 445133 tbhits 0 time 15 pv b7e7 b2e2 b9c7 c3c4 a9b9 b0c2
+info depth 9 seldepth 11 multipv 1 score cp 14 nodes 12815 nps 474629 tbhits 0 time 27 pv c6c5 b2e2 h9g7 b0c2 b9c7 a0b0 c7d5 h0i2 d5c3
+info depth 10 seldepth 13 multipv 1 score cp 1 nodes 22358 nps 465791 tbhits 0 time 48 pv b7e7 b2e2 b9c7 b0c2 a9a8 a0b0 a8f8 b0b4 h9g7
+bestmove b7e7 score cp 1 wdl 43 918 39 pv b7e7 b2e2 b9c7 b0c2 a9a8 a0b0 a8f8 b0b4 h9g7
+
+# 022
+position fen 1r1akabr1/9/bc5c1/p1p1p1p1p/9/4P4/P1P3P1P/9/4R4/RNBAKABN1 b - - 5 6
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 875 nodes 42 nps 42000 tbhits 0 time 1 pv b7e7
+info depth 2 seldepth 2 multipv 1 score cp 1017 nodes 88 nps 88000 tbhits 0 time 1 pv b7e7 a0a1 b9b0
+info depth 3 seldepth 3 multipv 1 score cp 1044 nodes 147 nps 147000 tbhits 0 time 1 pv h7e7 a0a1 h9h0
+info depth 4 seldepth 4 multipv 1 score cp 1085 nodes 216 nps 216000 tbhits 0 time 1 pv h7e7 a0a1 h9h0
+info depth 5 seldepth 5 multipv 1 score cp 724 nodes 1018 nps 339333 tbhits 0 time 3 pv h7i7 h0g2 h9h2 g2e3 i7i3
+info depth 6 seldepth 6 multipv 1 score cp 765 nodes 1134 nps 378000 tbhits 0 time 3 pv h7i7 h0g2 h9h2 a0a2 b7e7
+info depth 7 seldepth 7 multipv 1 score cp 813 nodes 1908 nps 477000 tbhits 0 time 4 pv h7e7 h0g2 h9h4 b0c2 e7e4 e1d1
+info depth 8 seldepth 9 multipv 1 score cp 917 nodes 3712 nps 530285 tbhits 0 time 7 pv h7e7 h0g2 e6e5 c0e2 e5e4
+info depth 9 seldepth 9 multipv 1 score cp 912 nodes 4966 nps 496600 tbhits 0 time 10 pv h7e7 h0g2 e6e5 c0e2 e5e4 b0c2 h9h3 a0b0 h3g3
+info depth 10 seldepth 13 multipv 1 score cp 846 nodes 13880 nps 533846 tbhits 0 time 26 pv h7e7 h0g2 e6e5 e4e5 e7e1 d0e1 b7b5 b0a2 b5a5 g2e3
+bestmove h7e7 score cp 846 wdl 1000 0 0 pv h7e7 h0g2 e6e5 e4e5 e7e1 d0e1 b7b5 b0a2 b5a5 g2e3
+
+# 023
+position fen r1bCkab1r/9/3c4n/p1p1p1p1p/1c7/9/P1P1P1P1P/2N4C1/9/R1BAKABNR b - - 0 4
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -122 nodes 67 nps 67000 tbhits 0 time 1 pv e9d9
+info depth 2 seldepth 2 multipv 1 score cp -173 nodes 124 nps 124000 tbhits 0 time 1 pv e9d9 a0b0
+info depth 3 seldepth 3 multipv 1 score cp -222 nodes 212 nps 106000 tbhits 0 time 2 pv e9d9 a0b0 b5i5
+info depth 4 seldepth 4 multipv 1 score cp -166 nodes 305 nps 152500 tbhits 0 time 2 pv e9d9 a0b0 b5i5
+info depth 5 seldepth 5 multipv 1 score cp -173 nodes 486 nps 243000 tbhits 0 time 2 pv e9d9 h2d2 d9e9 a0b0
+info depth 6 seldepth 6 multipv 1 score cp -136 nodes 716 nps 238666 tbhits 0 time 3 pv e9d9 h2d2 d9e9 c3c4
+info depth 7 seldepth 7 multipv 1 score cp -49 nodes 1026 nps 342000 tbhits 0 time 3 pv e9d9 h2d2 d9e9
+info depth 8 seldepth 9 multipv 1 score cp -247 nodes 7205 nps 480333 tbhits 0 time 15 pv e9d9 h2e2 b5i5 h0i2 i5c5 a0b0 c5c2 i0i1 c2d2
+info depth 9 seldepth 11 multipv 1 score cp -150 nodes 8658 nps 481000 tbhits 0 time 18 pv e9d9 h2e2 a9b9 a0b0 i9h9
+info depth 10 seldepth 10 multipv 1 score cp -150 nodes 14497 nps 453031 tbhits 0 time 32 pv e9d9 h2e2 a9b9 a0b0 i9h9 h0g2 h9h1 i0i1 h1i1
+bestmove e9d9 score cp -150 wdl 1 459 540 pv e9d9 h2e2 a9b9 a0b0 i9h9 h0g2 h9h1 i0i1 h1i1
+
+# 024
+position fen r1bCkab1r/9/1c6n/2p1p1p1p/p8/8P/P1P2cP2/4B4/7C1/RNBAKA1NR b - - 4 6
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 34 nodes 45 nps 45000 tbhits 0 time 1 pv e9d9
+info depth 2 seldepth 2 multipv 1 score cp 99 nodes 98 nps 98000 tbhits 0 time 1 pv e9d9 a0a1
+info depth 3 seldepth 3 multipv 1 score cp 27 nodes 154 nps 154000 tbhits 0 time 1 pv e9d9 a0a1 i9h9
+info depth 4 seldepth 4 multipv 1 score cp 85 nodes 212 nps 212000 tbhits 0 time 1 pv e9d9 a0a1 i9h9 a1d1 d9e9
+info depth 5 seldepth 5 multipv 1 score cp -19 nodes 554 nps 277000 tbhits 0 time 2 pv e9d9 a0a1 a9a8 a1d1 a8d8
+info depth 6 seldepth 6 multipv 1 score cp -10 nodes 693 nps 346500 tbhits 0 time 2 pv e9d9 a0a1 a9a8 a1d1 a8d8
+info depth 7 seldepth 7 multipv 1 score cp -10 nodes 933 nps 311000 tbhits 0 time 3 pv e9d9 a0a1 a9a8 a1d1 a8d8 d1d8 d9d8
+info depth 8 seldepth 8 multipv 1 score cp -151 nodes 2864 nps 409142 tbhits 0 time 7 pv e9d9 h1e1 a9a7 b0c2 i9h9 a0a1 h9h1 a1d1 d9e9
+info depth 9 seldepth 12 multipv 1 score cp -155 nodes 4595 nps 459500 tbhits 0 time 10 pv e9d9 b0c2 i9h9 h1e1 h9h7
+info depth 10 seldepth 13 multipv 1 score cp 16 nodes 6424 nps 458857 tbhits 0 time 14 pv e9d9 b0c2 i9h9 h1e1 h9h1
+bestmove e9d9 score cp 16 wdl 54 921 25 pv e9d9 b0c2 i9h9 h1e1 h9h1
+
+# 025
+position fen 3ak1b1r/1C7/6nc1/p1R1p1p1p/9/4P4/P5P1c/B2C5/4A4/RN1AK1BN1 b - - 0 18
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1475 nodes 64 nps 64000 tbhits 0 time 1 pv i3i0 b8b9 d9e8
+info depth 2 seldepth 2 multipv 1 score cp -1475 nodes 101 nps 101000 tbhits 0 time 1 pv i3i0 b8b9 d9e8
+info depth 3 seldepth 3 multipv 1 score cp -1460 nodes 207 nps 103500 tbhits 0 time 2 pv i9h9 b8b9 d9e8
+info depth 4 seldepth 4 multipv 1 score cp -1448 nodes 259 nps 129500 tbhits 0 time 2 pv i9h9 b8b9 d9e8 c6c9 e8d9
+info depth 5 seldepth 5 multipv 1 score cp -1448 nodes 366 nps 183000 tbhits 0 time 2 pv i9h9 b8b9 d9e8 c6c9 e8d9
+info depth 6 seldepth 6 multipv 1 score cp -1366 nodes 638 nps 212666 tbhits 0 time 3 pv i9h9 b8b9 d9e8 c6c9 e8d9
+info depth 7 seldepth 7 multipv 1 score cp -1430 nodes 1535 nps 307000 tbhits 0 time 5 pv i9h9 h0i2 h7h0 e1f0 h0i0 b8b9 d9e8
+info depth 8 seldepth 12 multipv 1 score cp -1460 nodes 5964 nps 397600 tbhits 0 time 15 pv i3i0 b8b9 d9e8 c6c9 e8d9
+info depth 9 seldepth 12 multipv 1 score cp -1437 nodes 6710 nps 394705 tbhits 0 time 17 pv i3i0 b8b9 d9e8 c6c9 e8d9
+info depth 10 seldepth 15 multipv 1 score cp -1506 nodes 26255 nps 416746 tbhits 0 time 63 pv d9e8 b0c2 g9e7 b8b9 i3h3 h0i2 i9h9 c2d4 h7h8
+bestmove d9e8 score cp -1506 wdl 0 0 1000 pv d9e8 b0c2 g9e7 b8b9 i3h3 h0i2 i9h9 c2d4 h7h8
+
+# 026
+position fen rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/4C2C1/9/RNBAKABNR b - - 1 1
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -70 nodes 69 nps 69000 tbhits 0 time 1 pv b9c7
+info depth 2 seldepth 2 multipv 1 score cp 34 nodes 118 nps 118000 tbhits 0 time 1 pv b9c7 a0a1
+info depth 3 seldepth 3 multipv 1 score cp -7 nodes 263 nps 131500 tbhits 0 time 2 pv b9c7 a0a1 a9b9
+info depth 4 seldepth 4 multipv 1 score cp -100 nodes 694 nps 231333 tbhits 0 time 3 pv b9c7 b0c2 a9b9 h0g2
+info depth 5 seldepth 5 multipv 1 score cp -100 nodes 840 nps 280000 tbhits 0 time 3 pv b9c7 b0c2 a9b9 h0g2 h9g7
+info depth 6 seldepth 6 multipv 1 score cp -46 nodes 936 nps 312000 tbhits 0 time 3 pv b9c7 b0c2 a9b9 h0g2
+info depth 7 seldepth 7 multipv 1 score cp -25 nodes 1087 nps 362333 tbhits 0 time 3 pv b9c7 b0c2 c6c5 a0b0 a9b9 b0b4
+info depth 8 seldepth 10 multipv 1 score cp -50 nodes 3324 nps 369333 tbhits 0 time 9 pv b7e7 b0c2 b9c7 a0a1 a9b9 a1f1 h9g7
+info depth 9 seldepth 11 multipv 1 score cp -72 nodes 8160 nps 453333 tbhits 0 time 18 pv b9c7 b0c2 c6c5 a0b0 a9b9 h0g2 h9g7 g3g4 i9i8
+info depth 10 seldepth 13 multipv 1 score cp -53 nodes 12168 nps 434571 tbhits 0 time 28 pv b7e7 b0c2 b9c7 a0b0 c6c5 h0g2 h9g7 g3g4
+bestmove b7e7 score cp -53 wdl 14 869 117 pv b7e7 b0c2 b9c7 a0b0 c6c5 h0g2 h9g7 g3g4
+
+# 027
+position fen rnb1ka1nr/4a3C/9/2p3p2/R1b1p4/P3P4/6c2/R3B4/1C2A4/1cBAK2N1 b - - 4 13
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 748 nodes 39 nps 39000 tbhits 0 time 1 pv a9a5 a4a5 i9i8 e4e5
+info depth 2 seldepth 2 multipv 1 score cp 748 nodes 77 nps 77000 tbhits 0 time 1 pv a9a5 a4a5
+info depth 3 seldepth 3 multipv 1 score cp 748 nodes 116 nps 116000 tbhits 0 time 1 pv a9a5 a4a5 i9i8
+info depth 4 seldepth 4 multipv 1 score cp 748 nodes 167 nps 167000 tbhits 0 time 1 pv a9a5 a4a5 i9i8 e4e5
+info depth 5 seldepth 5 multipv 1 score cp 786 nodes 233 nps 233000 tbhits 0 time 1 pv a9a5 a4a5 i9i8 a2a0
+info depth 6 seldepth 6 multipv 1 score cp 860 nodes 324 nps 324000 tbhits 0 time 1 pv a9a5 a4a5 i9i8 e4e5
+info depth 7 seldepth 7 multipv 1 score cp 503 nodes 1212 nps 404000 tbhits 0 time 3 pv a9a5 a4a5 i9i8 h0f1 i8i0 e1f0 i0g0 e4e5
+info depth 8 seldepth 12 multipv 1 score cp 761 nodes 1396 nps 465333 tbhits 0 time 3 pv a9a5 a4a5 i9i8 h0g2 i8i0 e1f0
+info depth 9 seldepth 9 multipv 1 score cp 875 nodes 1819 nps 363800 tbhits 0 time 5 pv a9a5 a4a5 i9i8 h0f1
+info depth 10 seldepth 12 multipv 1 score cp 899 nodes 6116 nps 509666 tbhits 0 time 12 pv a9a5 a4a5 i9i8 h0g2 e5e4 a2a0 g3b3 a0a3
+bestmove a9a5 score cp 899 wdl 1000 0 0 pv a9a5 a4a5 i9i8 h0g2 e5e4 a2a0 g3b3 a0a3
+
+# 028
+position fen 4k4/3n4r/1r1abC1cb/p3p1p2/9/2B1P3p/P1P3P2/RC1N5/1c6R/2BAKA3 b - - 3 18
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1136 nodes 62 nps 62000 tbhits 0 time 1 pv h7h0 f0e1 b1i1
+info depth 2 seldepth 2 multipv 1 score cp 1136 nodes 114 nps 114000 tbhits 0 time 1 pv h7h0 f0e1
+info depth 3 seldepth 3 multipv 1 score cp 1136 nodes 165 nps 165000 tbhits 0 time 1 pv h7h0 f0e1 b1i1
+info depth 4 seldepth 4 multipv 1 score cp 1241 nodes 220 nps 220000 tbhits 0 time 1 pv h7h0 f0e1 b1i1
+info depth 5 seldepth 5 multipv 1 score cp 1323 nodes 284 nps 284000 tbhits 0 time 1 pv h7h0 f0e1 b1i1
+info depth 6 seldepth 6 multipv 1 score cp 1633 nodes 371 nps 371000 tbhits 0 time 1 pv h7h0 f0e1 b1i1
+info depth 7 seldepth 9 multipv 1 score cp 1363 nodes 2925 nps 417857 tbhits 0 time 7 pv h7h0 e0e1 b1i1 f7f3 d7e8 f3f6 i7g9 f6a6 i8f8
+info depth 8 seldepth 13 multipv 1 score cp 1636 nodes 5467 nps 420538 tbhits 0 time 13 pv h7h0 e0e1 b1i1 f7f3 i8h8
+info depth 9 seldepth 13 multipv 1 score cp 1314 nodes 11398 nps 407071 tbhits 0 time 28 pv h7h0 e0e1 b1i1 f7f3 i8h8 d2b3 h8h1 e1e2 b7c7 b2d2 h0d0 a2b2 d7e8
+info depth 10 seldepth 17 multipv 1 score cp 1537 nodes 12957 nps 404906 tbhits 0 time 32 pv h7h0 e0e1 b1i1 f7f3 i8h8
+bestmove h7h0 score cp 1537 wdl 1000 0 0 pv h7h0 e0e1 b1i1 f7f3 i8h8
+
+# 029
+position fen r1b1kab2/6n2/3c5/p1p3p1p/4p4/9/P1P1P1P1P/2N1B3R/3C5/c3K1BN1 b - - 1 15
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 674 nodes 40 nps 20000 tbhits 0 time 2 pv a9b9
+info depth 2 seldepth 2 multipv 1 score cp 785 nodes 82 nps 41000 tbhits 0 time 2 pv a9b9 i2i1
+info depth 3 seldepth 3 multipv 1 score cp 696 nodes 146 nps 73000 tbhits 0 time 2 pv a9b9 i2f2 b9b2
+info depth 4 seldepth 4 multipv 1 score cp 846 nodes 199 nps 99500 tbhits 0 time 2 pv a9b9 i2f2
+info depth 5 seldepth 5 multipv 1 score cp 766 nodes 442 nps 221000 tbhits 0 time 2 pv a9b9 d1g1 b9b1 g1g6 b1c1
+info depth 6 seldepth 6 multipv 1 score cp 677 nodes 1116 nps 279000 tbhits 0 time 4 pv a9b9 e2g4 b9b1 d1i1 a0g0 i2d2
+info depth 7 seldepth 7 multipv 1 score cp 683 nodes 1699 nps 339800 tbhits 0 time 5 pv a9b9 e2g4 g6g5 i2d2 d7d1 d2d1
+info depth 8 seldepth 10 multipv 1 score cp 703 nodes 1921 nps 320166 tbhits 0 time 6 pv a9b9 e2g4 g6g5 i2d2 d7d1 d2d1
+info depth 9 seldepth 10 multipv 1 score cp 730 nodes 2843 nps 355375 tbhits 0 time 8 pv a9b9 e2g4 g6g5 i2d2 d7d1 d2d1 b9b2
+info depth 10 seldepth 11 multipv 1 score cp 776 nodes 5611 nps 374066 tbhits 0 time 15 pv a9b9 e2g4 b9b2 c3c4 f9e8 i2f2 g6g5
+bestmove a9b9 score cp 776 wdl 1000 0 0 pv a9b9 e2g4 b9b2 c3c4 f9e8 i2f2 g6g5
+
+# 030
+position fen rnbakabC1/8r/7c1/p1p1p1p1p/9/1c7/P1P1P1P1P/NC6B/9/R1BAKA1NR b - - 4 3
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -387 nodes 55 nps 55000 tbhits 0 time 1 pv b4b5
+info depth 2 seldepth 2 multipv 1 score cp -267 nodes 125 nps 125000 tbhits 0 time 1 pv b4b5 a0a1
+info depth 3 seldepth 3 multipv 1 score cp 107 nodes 236 nps 118000 tbhits 0 time 2 pv h7e7 h9h6 e7e3
+info depth 4 seldepth 4 multipv 1 score cp -300 nodes 493 nps 246500 tbhits 0 time 2 pv h7e7 b2e2 i8h8
+info depth 5 seldepth 5 multipv 1 score cp -328 nodes 955 nps 318333 tbhits 0 time 3 pv h7e7 b2e2 e7e3 f0e1 i8h8
+info depth 6 seldepth 6 multipv 1 score cp -260 nodes 1376 nps 275200 tbhits 0 time 5 pv i8i9 h9h8 h7e7
+info depth 7 seldepth 7 multipv 1 score cp -358 nodes 2505 nps 313125 tbhits 0 time 8 pv b9c7 h0g2 i8i9 h9h8 i9h9 h8d8 h9h8
+info depth 8 seldepth 11 multipv 1 score cp -363 nodes 6647 nps 289000 tbhits 0 time 23 pv i8i9 h9h8 b9c7 h8b8 i9i8 b8b6 i8d8 f0e1 d8d1
+info depth 9 seldepth 11 multipv 1 score cp -353 nodes 7256 nps 290240 tbhits 0 time 25 pv i8i9 h9h8 b9c7 h8b8 b4b7
+info depth 10 seldepth 10 multipv 1 score cp -364 nodes 10042 nps 323935 tbhits 0 time 31 pv i8i9 h9f9 e9f9 h0g2 i9i8 i0h0 h7e7
+bestmove i8i9 score cp -364 wdl 0 8 992 pv i8i9 h9f9 e9f9 h0g2 i9i8 i0h0 h7e7
+
+# 031
+position fen 5kbnr/4a1C2/b8/p3p3p/9/P5P2/2P1N3P/R8/9/3AKcB2 w - - 3 18
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 894 nodes 44 nps 44000 tbhits 0 time 1 pv a2f2 f9e9 e0f0
+info depth 2 seldepth 2 multipv 1 score cp 894 nodes 80 nps 80000 tbhits 0 time 1 pv a2f2 f9e9
+info depth 3 seldepth 3 multipv 1 score cp 894 nodes 122 nps 122000 tbhits 0 time 1 pv a2f2 f9e9 e0f0
+info depth 4 seldepth 4 multipv 1 score cp 825 nodes 354 nps 354000 tbhits 0 time 1 pv a2f2 f9e9 e0f0 i9i8
+info depth 5 seldepth 5 multipv 1 score cp 633 nodes 1366 nps 455333 tbhits 0 time 3 pv a2f2 f9e9 f2f8 i9i8 e0f0
+info depth 6 seldepth 6 multipv 1 score cp 480 nodes 2871 nps 574200 tbhits 0 time 5 pv a2f2 f9e9 f2f8 f0f7 g8e8 i9i7
+info depth 7 seldepth 9 multipv 1 score cp 666 nodes 3007 nps 501166 tbhits 0 time 6 pv a2f2 f9e9 e0f0 i9i8 f2h2 i8g8
+info depth 8 seldepth 9 multipv 1 score cp 783 nodes 3379 nps 563166 tbhits 0 time 6 pv a2f2 f9e9 g8g6 f0d0 e0d0
+info depth 9 seldepth 13 multipv 1 score cp 729 nodes 11422 nps 519181 tbhits 0 time 22 pv a2f2 f9e9 e0f0 i9i8 g8g5 i8i7 d0e1 i7d7 g5b5 h9g7
+info depth 10 seldepth 21 multipv 1 score cp 763 nodes 21294 nps 519365 tbhits 0 time 41 pv a2f2 f9e9 e0f0 i9i8 g8g5 i8i7 f2h2 h9g7 g5g9 i7i9
+bestmove a2f2 score cp 763 wdl 1000 0 0 pv a2f2 f9e9 e0f0 i9i8 g8g5 i8i7 f2h2 h9g7 g5g9 i7i9
+
+# 032
+position fen 3a1R3/4k2C1/b8/p8/2p5p/9/P3P3P/B2AB4/5Nr2/R2A1K3 w - - 4 31
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1524 nodes 91 nps 91000 tbhits 0 time 1 pv f0e0
+info depth 2 seldepth 2 multipv 1 score cp 1564 nodes 151 nps 75500 tbhits 0 time 2 pv f0e0 g1g0 e0e1
+info depth 3 seldepth 3 multipv 1 score cp 1564 nodes 205 nps 102500 tbhits 0 time 2 pv f0e0 g1g0 e0e1
+info depth 4 seldepth 4 multipv 1 score cp 1623 nodes 257 nps 128500 tbhits 0 time 2 pv f0e0 g1g0 e0e1
+info depth 5 seldepth 5 multipv 1 score cp 1662 nodes 356 nps 178000 tbhits 0 time 2 pv f0e0 g1g0 e0e1
+info depth 6 seldepth 6 multipv 1 score cp 1729 nodes 827 nps 275666 tbhits 0 time 3 pv f0e0 a7c9 a0b0
+info depth 7 seldepth 7 multipv 1 score cp 1756 nodes 1521 nps 380250 tbhits 0 time 4 pv f0e0 a7c9 a0b0 g1g0 e0e1
+info depth 8 seldepth 9 multipv 1 score cp 1672 nodes 4950 nps 495000 tbhits 0 time 10 pv f0e0 i5i4 a0b0 g1f1 b0b8 e8e7 f9f1 i4i3 f1f8
+info depth 9 seldepth 13 multipv 1 score cp 1683 nodes 7077 nps 505500 tbhits 0 time 14 pv f0e0 i5i4 a0b0 g1g0 e0e1
+info depth 10 seldepth 15 multipv 1 score cp 1693 nodes 10435 nps 549210 tbhits 0 time 19 pv f0e0 i5i4 a0b0 g1f1 b0b8 e8e7 f9f1 i4i3 b8f8 d9e8
+bestmove f0e0 score cp 1693 wdl 1000 0 0 pv f0e0 i5i4 a0b0 g1f1 b0b8 e8e7 f9f1 i4i3 b8f8 d9e8
+
+# 033
+position fen 4kab2/4C1n2/b8/p1p3p1p/9/2P2p3/P5P1P/3c4B/5K3/3N3NR w - - 1 29
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 956 nodes 29 nps 14500 tbhits 0 time 2 pv e8e0
+info depth 2 seldepth 2 multipv 1 score cp 1102 nodes 58 nps 29000 tbhits 0 time 2 pv e8e0 d2a2
+info depth 3 seldepth 3 multipv 1 score cp 887 nodes 115 nps 57500 tbhits 0 time 2 pv e8e1 d2a2 e1e0
+info depth 4 seldepth 4 multipv 1 score cp 1062 nodes 154 nps 77000 tbhits 0 time 2 pv e8e1 d2a2 e1e0
+info depth 5 seldepth 5 multipv 1 score cp 1095 nodes 334 nps 167000 tbhits 0 time 2 pv e8e0 d2a2 i3i4
+info depth 6 seldepth 6 multipv 1 score cp 1050 nodes 840 nps 280000 tbhits 0 time 3 pv e8e0 d2d7 d0e2 d7e7 e2f4 e7f7 f4g6
+info depth 7 seldepth 7 multipv 1 score cp 983 nodes 3992 nps 443555 tbhits 0 time 9 pv e8e0 d2d7 d0e2 f4e4 e2c3 d7e7 e0e7
+info depth 8 seldepth 13 multipv 1 score cp 910 nodes 7382 nps 461375 tbhits 0 time 16 pv e8e0 g8f6 d0e2 f4e4 f1e1 d2d7
+info depth 9 seldepth 12 multipv 1 score cp 818 nodes 23474 nps 521644 tbhits 0 time 45 pv e8e0 g8f6 h0g2 d2d7 g2e3 f6e4 e0e4 d7f7 f1e1 f4e4
+info depth 10 seldepth 14 multipv 1 score cp 829 nodes 24599 nps 523382 tbhits 0 time 47 pv e8e0 g8f6 h0g2 d2d7 g2e3 f6e4 e0e4 d7f7 f1e1
+bestmove e8e0 score cp 829 wdl 1000 0 0 pv e8e0 g8f6 h0g2 d2d7 g2e3 f6e4 e0e4 d7f7 f1e1
+
+# 034
+position fen 2C1k4/9/8n/6p2/4p4/R1p3B1r/2P3P2/N7N/9/2BAKA2R w - - 1 22
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1746 nodes 32 nps 32000 tbhits 0 time 1 pv i0h0
+info depth 2 seldepth 2 multipv 1 score cp 1734 nodes 104 nps 104000 tbhits 0 time 1 pv i0h0 c4c3
+info depth 3 seldepth 3 multipv 1 score cp 1776 nodes 218 nps 218000 tbhits 0 time 1 pv c3c4 e5e4 i0h0
+info depth 4 seldepth 4 multipv 1 score cp 1815 nodes 265 nps 132500 tbhits 0 time 2 pv c3c4 e5e4
+info depth 5 seldepth 5 multipv 1 score cp 1728 nodes 787 nps 393500 tbhits 0 time 2 pv f0e1 c4c3 i0f0 c3c2 f0h0
+info depth 6 seldepth 6 multipv 1 score cp 1873 nodes 2669 nps 444833 tbhits 0 time 6 pv a4a5 i4i5 c3c4
+info depth 7 seldepth 7 multipv 1 score cp 1657 nodes 5871 nps 587100 tbhits 0 time 10 pv a4a5 e5e4 a5e5 e9d9 e5f5 e4e3 i0h0
+info depth 8 seldepth 11 multipv 1 score cp 1668 nodes 7662 nps 547285 tbhits 0 time 14 pv a4a5 e5e4 a5e5 e9d9 c3c4
+info depth 9 seldepth 10 multipv 1 score cp 1783 nodes 7902 nps 564428 tbhits 0 time 14 pv a4a5 e5e4 a5e5 e9d9 c3c4
+info depth 10 seldepth 10 multipv 1 score cp 1862 nodes 9909 nps 550500 tbhits 0 time 18 pv a4a5 e5e4 a5e5 e9d9 c3c4 g6g5
+bestmove a4a5 score cp 1862 wdl 1000 0 0 pv a4a5 e5e4 a5e5 e9d9 c3c4 g6g5
+
+# 035
+position fen 2bakab2/6n1r/9/2p1c1p1p/9/6P2/P4C2r/7R1/R3K4/3A1AB2 w - - 2 15
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1040 nodes 79 nps 79000 tbhits 0 time 1 pv h2d2 i3f3
+info depth 2 seldepth 2 multipv 1 score cp -1040 nodes 122 nps 122000 tbhits 0 time 1 pv h2d2 i3f3
+info depth 3 seldepth 3 multipv 1 score cp -1090 nodes 317 nps 158500 tbhits 0 time 2 pv f3f1 i3e3 e1d1
+info depth 4 seldepth 4 multipv 1 score cp -1065 nodes 412 nps 206000 tbhits 0 time 2 pv f3f1 i3e3 e1d1
+info depth 5 seldepth 5 multipv 1 score cp -1094 nodes 1169 nps 292250 tbhits 0 time 4 pv h2f2 g8e7 a1d1 i8f8 d1d3
+info depth 6 seldepth 6 multipv 1 score cp -1036 nodes 1432 nps 358000 tbhits 0 time 4 pv h2f2 g8e7 a1d1
+info depth 7 seldepth 7 multipv 1 score cp -1072 nodes 3072 nps 384000 tbhits 0 time 8 pv h2f2 g8f6 f3f5 i8h8 e1e0 h8h3
+info depth 8 seldepth 8 multipv 1 score cp -1054 nodes 6285 nps 349166 tbhits 0 time 18 pv f3f1 g8f6 e1e0 i8d8 h2f2 f6g4
+info depth 9 seldepth 10 multipv 1 score cp -972 nodes 11025 nps 380172 tbhits 0 time 29 pv a1d1 f9e8 h2h9 i3f3
+info depth 10 seldepth 13 multipv 1 score cp -1065 nodes 25963 nps 425622 tbhits 0 time 61 pv a1d1 i3f3 d1d8 d9e8 e1d1 i8i7 h2h8 i7g7 d0e1 f3a3
+bestmove a1d1 score cp -1065 wdl 0 0 1000 pv a1d1 i3f3 d1d8 d9e8 e1d1 i8i7 h2h8 i7g7 d0e1 f3a3
+
+# 036
+position fen 2bakab2/9/9/6p2/P1p1p4/8p/2P1P4/7Nc/9/2BAKAN2 w - - 4 44
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 654 nodes 16 nps 16000 tbhits 0 time 1 pv h2i4
+info depth 2 seldepth 2 multipv 1 score cp 687 nodes 38 nps 38000 tbhits 0 time 1 pv h2i4 d9e8
+info depth 3 seldepth 3 multipv 1 score cp 669 nodes 87 nps 87000 tbhits 0 time 1 pv h2g4 d9e8 g4e5
+info depth 4 seldepth 4 multipv 1 score cp 702 nodes 125 nps 125000 tbhits 0 time 1 pv h2g4 i2b2 g4e5
+info depth 5 seldepth 5 multipv 1 score cp 632 nodes 570 nps 285000 tbhits 0 time 2 pv h2g4 i4h4 g4e5 i2i3 e5g6
+info depth 6 seldepth 6 multipv 1 score cp 657 nodes 757 nps 378500 tbhits 0 time 2 pv h2g4 i4h4 g4f6 i2i3
+info depth 7 seldepth 7 multipv 1 score cp 692 nodes 1196 nps 398666 tbhits 0 time 3 pv h2g4 i4h4 g4e5 i2i3 g0f2
+info depth 8 seldepth 9 multipv 1 score cp 659 nodes 4484 nps 498222 tbhits 0 time 9 pv h2g4 i2i3 g4e5 g9e7 e5g6 i3c3 g0f2 c3c1 f2e4
+info depth 9 seldepth 10 multipv 1 score cp 653 nodes 8283 nps 552200 tbhits 0 time 15 pv h2f3 g6g5 g0h2 i2i3 h2i4 i3e3 f3e5 d9e8
+info depth 10 seldepth 12 multipv 1 score cp 659 nodes 15298 nps 566592 tbhits 0 time 27 pv h2i4 i2i3 i4h6 d9e8 h6g4 i3c3 g0f2 c3b3 g4e5
+bestmove h2i4 score cp 659 wdl 1000 0 0 pv h2i4 i2i3 i4h6 d9e8 h6g4 i3c3 g0f2 c3b3 g4e5
+
+# 037
+position fen 3k2b2/3n4r/1r1ab4/6p2/p4C3/2B1N3p/P1P3P2/R1C3c2/1R2K4/2BA1A3 w - - 1 26
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1088 nodes 67 nps 67000 tbhits 0 time 1 pv b1b7 d8b7
+info depth 2 seldepth 2 multipv 1 score cp 1088 nodes 142 nps 142000 tbhits 0 time 1 pv b1b7 d8b7
+info depth 3 seldepth 3 multipv 1 score cp 1064 nodes 212 nps 212000 tbhits 0 time 1 pv b1b7 d8b7 c2d2 d9e9
+info depth 4 seldepth 4 multipv 1 score cp 1064 nodes 284 nps 284000 tbhits 0 time 1 pv b1b7 d8b7 c2d2 d9e9
+info depth 5 seldepth 5 multipv 1 score cp 1104 nodes 832 nps 416000 tbhits 0 time 2 pv a2a1 b7b1 a1b1
+info depth 6 seldepth 6 multipv 1 score cp 992 nodes 1517 nps 505666 tbhits 0 time 3 pv b1b7 d8b7 c2d2 d9e9 d2d1 i8i5
+info depth 7 seldepth 7 multipv 1 score cp 825 nodes 2248 nps 562000 tbhits 0 time 4 pv b1b7 d8b7 c2d2 d9e9 d2d1 i8i5 a2g2
+info depth 8 seldepth 9 multipv 1 score cp 1004 nodes 2377 nps 594250 tbhits 0 time 4 pv b1b7 d8b7 c2d2 d9e9 d2d1 i8i5
+info depth 9 seldepth 13 multipv 1 score cp 859 nodes 9963 nps 474428 tbhits 0 time 21 pv b1b7 d8b7 c2d2 d9e9 d2d1 i8i5 a2f2 i5h5 f2g2 h5f5 g2b2 f5f3
+info depth 10 seldepth 15 multipv 1 score cp 926 nodes 10971 nps 457125 tbhits 0 time 24 pv b1b7 d8b7 c2d2 d9e9 d2d1 i8i5 a2f2
+bestmove b1b7 score cp 926 wdl 1000 0 0 pv b1b7 d8b7 c2d2 d9e9 d2d1 i8i5 a2f2
+
+# 038
+position fen 3a2r2/4k4/4b2C1/p5p2/2p1p3p/1N7/P3P3P/3AB4/5R3/R1BAK2N1 w - - 2 22
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 2068 nodes 50 nps 50000 tbhits 0 time 1 pv a0b0
+info depth 2 seldepth 2 multipv 1 score cp 2182 nodes 124 nps 124000 tbhits 0 time 1 pv f1h1 g9g7 b4a6
+info depth 3 seldepth 3 multipv 1 score cp 2422 nodes 245 nps 122500 tbhits 0 time 2 pv f1f7 g9g7 f7g7
+info depth 4 seldepth 4 multipv 1 score cp 2281 nodes 839 nps 279666 tbhits 0 time 3 pv h7h1 g9g7 a0b0
+info depth 5 seldepth 5 multipv 1 score cp 2110 nodes 1442 nps 360500 tbhits 0 time 4 pv h7h1 e8e9 b4c6 d9e8 c6e5
+info depth 6 seldepth 6 multipv 1 score cp 2070 nodes 2914 nps 364250 tbhits 0 time 8 pv f1h1 g9g8 a0b0 g8f8 b4a6 e8e9 b0b1
+info depth 7 seldepth 7 multipv 1 score cp 2134 nodes 4403 nps 366916 tbhits 0 time 12 pv b4c6 g9g7 f1h1 e8e9
+info depth 8 seldepth 8 multipv 1 score cp 2072 nodes 14686 nps 458937 tbhits 0 time 32 pv f1f7 e8e9 f7e7 d9e8 a0b0 g9f9 e7e5 f9f3
+info depth 9 seldepth 12 multipv 1 score cp 2111 nodes 16088 nps 459657 tbhits 0 time 35 pv f1f7 e8e9 f7e7 d9e8 a0b0 g9f9 e7e5 f9f3 b4a6 f3i3
+info depth 10 seldepth 11 multipv 1 score cp 2067 nodes 45369 nps 482648 tbhits 0 time 94 pv f1f7 e7g5 b4d3 e8e9 d3e5 d9e8 f7c7 g9h9 c7c9 e8d9 e5d7 e9e8
+bestmove f1f7 score cp 2067 wdl 1000 0 0 pv f1f7 e7g5 b4d3 e8e9 d3e5 d9e8 f7c7 g9h9 c7c9 e8d9 e5d7 e9e8
+
+# 039
+position fen 6b2/3k5/4b2r1/p1p4cp/4p4/1CP5P/P3p4/9/9/c1B1KABN1 w - - 0 18
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1216 nodes 12 nps 6000 tbhits 0 time 2 pv c0e2
+info depth 2 seldepth 2 multipv 1 score cp -1178 nodes 21 nps 10500 tbhits 0 time 2 pv c0e2 h7i7
+info depth 3 seldepth 3 multipv 1 score cp -1197 nodes 64 nps 32000 tbhits 0 time 2 pv c0e2 a0b0 b4b1
+info depth 4 seldepth 4 multipv 1 score cp -1261 nodes 349 nps 116333 tbhits 0 time 3 pv c0e2 h6h1 e2g4
+info depth 5 seldepth 5 multipv 1 score cp -1304 nodes 542 nps 180666 tbhits 0 time 3 pv c0e2 h6h1 b4b5 h7h4 i4i5 i6i5
+info depth 6 seldepth 6 multipv 1 score cp -1252 nodes 704 nps 176000 tbhits 0 time 4 pv c0e2 h6h1 b4a4
+info depth 7 seldepth 7 multipv 1 score cp -1237 nodes 1056 nps 264000 tbhits 0 time 4 pv c0e2 h6h1 b4a4 a0a4 a3a4 h7h4
+info depth 8 seldepth 10 multipv 1 score cp -1296 nodes 3289 nps 328900 tbhits 0 time 10 pv c0e2 h6h1 b4b6 e3e2 g0e2 h7h2 b6i6 h2e2 f0e1 a0h0
+info depth 9 seldepth 10 multipv 1 score cp -1260 nodes 4835 nps 345357 tbhits 0 time 14 pv c0e2 h6h1 b4a4 a0a4 a3a4 h7h2
+info depth 10 seldepth 13 multipv 1 score cp -1284 nodes 12131 nps 379093 tbhits 0 time 32 pv c0e2 e7g5 h0g2 h7b7 b4a4 e3f3 g2i3 a0a4 a3a4 b7b0 e0e1
+bestmove c0e2 score cp -1284 wdl 0 0 1000 pv c0e2 e7g5 h0g2 h7b7 b4a4 e3f3 g2i3 a0a4 a3a4 b7b0 e0e1
+
+# 040
+position fen r1ba1ab2/2n1k4/9/p3p1p1p/2p6/2B6/P1P1P1r2/4N3C/8R/Rc1K2B2 w - - 0 14
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 900 nodes 36 nps 36000 tbhits 0 time 1 pv e2g3
+info depth 2 seldepth 2 multipv 1 score cp 946 nodes 65 nps 65000 tbhits 0 time 1 pv e2g3 b0g0
+info depth 3 seldepth 3 multipv 1 score cp 908 nodes 107 nps 107000 tbhits 0 time 1 pv e2g3 b0g0 a0a2
+info depth 4 seldepth 4 multipv 1 score cp 1032 nodes 147 nps 147000 tbhits 0 time 1 pv e2g3 b0g0 a0a2
+info depth 5 seldepth 5 multipv 1 score cp 951 nodes 255 nps 127500 tbhits 0 time 2 pv e2g3 b0g0 a0a2 c5c4 i1d1
+info depth 6 seldepth 6 multipv 1 score cp 1032 nodes 359 nps 179500 tbhits 0 time 2 pv e2g3 b0g0 a0a2
+info depth 7 seldepth 7 multipv 1 score cp 1025 nodes 1587 nps 396750 tbhits 0 time 4 pv e2g3 b0g0 d0d1 a9b9
+info depth 8 seldepth 9 multipv 1 score cp 400 nodes 2828 nps 565600 tbhits 0 time 5 pv e2g3 b0g0 d0d1 a9b9 d1d2 g0g2 d2e2 e8e9 a0a1
+info depth 9 seldepth 13 multipv 1 score cp 472 nodes 3366 nps 480857 tbhits 0 time 7 pv e2g3 b0g0 d0d1 a9b9 i1f1 c5c4
+info depth 10 seldepth 10 multipv 1 score cp 593 nodes 3849 nps 481125 tbhits 0 time 8 pv e2g3 b0g0 a0a1 a9b9 a1b1
+bestmove e2g3 score cp 593 wdl 1000 0 0 pv e2g3 b0g0 a0a1 a9b9 a1b1
+
+# 041
+position fen 2b3bn1/3k5/8r/p1p1p1p2/9/3cP4/P1P3P2/2N1B4/5NC2/R1c1KA2R w - - 10 19
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1380 nodes 44 nps 44000 tbhits 0 time 1 pv i0i7
+info depth 2 seldepth 2 multipv 1 score cp 1387 nodes 84 nps 84000 tbhits 0 time 1 pv i0i7 h9i7
+info depth 3 seldepth 3 multipv 1 score cp 1387 nodes 125 nps 125000 tbhits 0 time 1 pv i0i7 h9i7 a0c0
+info depth 4 seldepth 4 multipv 1 score cp 1578 nodes 176 nps 176000 tbhits 0 time 1 pv i0i7 h9i7 a0c0
+info depth 5 seldepth 5 multipv 1 score cp 1578 nodes 229 nps 114500 tbhits 0 time 2 pv i0i7 h9i7 a0c0 d4d0 c0d0 d8e8
+info depth 6 seldepth 6 multipv 1 score cp 1478 nodes 385 nps 192500 tbhits 0 time 2 pv i0i7 g9i7 a0c0 d8e8 c0b0 d4d3 g1g6
+info depth 7 seldepth 7 multipv 1 score cp 1388 nodes 1583 nps 316600 tbhits 0 time 5 pv i0i7 g9i7 a0c0 h9g7 c0d0 d4d7 d0d6
+info depth 8 seldepth 10 multipv 1 score cp 1403 nodes 2735 nps 390714 tbhits 0 time 7 pv i0i7 g9i7 a0c0 d4d7 c0d0 h9g7 d0d6 c6c5
+info depth 9 seldepth 11 multipv 1 score cp 1419 nodes 4686 nps 426000 tbhits 0 time 11 pv i0i7 h9i7 a0c0 d4d3 c0d0 d3d7 d0d6 i7h5 d6c6
+info depth 10 seldepth 13 multipv 1 score cp 1327 nodes 11091 nps 504136 tbhits 0 time 22 pv i0i7 h9i7 a0c0 d4d7 c0d0 i7h5 d0d2 h5f4 c3c4 f4h3 g1g6 h3g5 g6c6
+bestmove i0i7 score cp 1327 wdl 1000 0 0 pv i0i7 h9i7 a0c0 d4d7 c0d0 i7h5 d0d2 h5f4 c3c4 f4h3 g1g6 h3g5 g6c6
+
+# 042
+position fen 3aka3/9/b8/1cp3p2/P3p1b1p/2B6/2P1P4/8B/3NK1N2/3A1A3 w - - 0 29
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 722 nodes 46 nps 46000 tbhits 0 time 1 pv g1f3
+info depth 2 seldepth 2 multipv 1 score cp 852 nodes 77 nps 38500 tbhits 0 time 2 pv a5a6 d9e8
+info depth 3 seldepth 3 multipv 1 score cp 753 nodes 144 nps 72000 tbhits 0 time 2 pv g1f3 d9e8 f3e5
+info depth 4 seldepth 4 multipv 1 score cp 785 nodes 187 nps 93500 tbhits 0 time 2 pv g1f3 d9e8 f3e5
+info depth 5 seldepth 5 multipv 1 score cp 810 nodes 255 nps 127500 tbhits 0 time 2 pv g1f3 d9e8 f3e5
+info depth 6 seldepth 6 multipv 1 score cp 747 nodes 869 nps 289666 tbhits 0 time 3 pv g1f3 f9e8 f3e5 c6c5 e5c6 b6b7
+info depth 7 seldepth 7 multipv 1 score cp 730 nodes 1609 nps 321800 tbhits 0 time 5 pv g1f3 f9e8 f3e5 c6c5 c4e2 e9f9 e5g6
+info depth 8 seldepth 9 multipv 1 score cp 731 nodes 2626 nps 437666 tbhits 0 time 6 pv g1f3 e5e4 e3e4 b6b7 f3e5 b7e7
+info depth 9 seldepth 10 multipv 1 score cp 772 nodes 3666 nps 458250 tbhits 0 time 8 pv g1f3 e5e4 e3e4 b6b7 c4e2 b7b1 d1b2
+info depth 10 seldepth 14 multipv 1 score cp 762 nodes 14006 nps 437687 tbhits 0 time 32 pv g1f3 e5e4 e3e4 c6c5 c4e2 b6e6 a5a6 a7c9 f3h4 e6d6
+bestmove g1f3 score cp 762 wdl 1000 0 0 pv g1f3 e5e4 e3e4 c6c5 c4e2 b6e6 a5a6 a7c9 f3h4 e6d6
+
+# 043
+position fen 6C2/4k4/4b3n/4p1p2/R8/2p3BrC/2P3P2/N8/9/2BAKA1NR w - - 1 18
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 2050 nodes 98 nps 98000 tbhits 0 time 1 pv g9b9
+info depth 2 seldepth 2 multipv 1 score cp 2111 nodes 193 nps 193000 tbhits 0 time 1 pv g9a9 c4c3
+info depth 3 seldepth 3 multipv 1 score cp 2111 nodes 287 nps 287000 tbhits 0 time 1 pv g9a9 c4c3 a5a8 e8e9 a2c3
+info depth 4 seldepth 4 multipv 1 score cp 2088 nodes 815 nps 407500 tbhits 0 time 2 pv g9i9 c4c3 a5a8 e8e9
+info depth 5 seldepth 5 multipv 1 score cp 2088 nodes 1129 nps 376333 tbhits 0 time 3 pv g9i9 c4c3 a5a8 e8e9 a2c3
+info depth 6 seldepth 6 multipv 1 score cp 1920 nodes 3606 nps 515142 tbhits 0 time 7 pv g9a9 c4d4 d0e1 e8e9 i0i1 d4d3
+info depth 7 seldepth 7 multipv 1 score cp 1895 nodes 9832 nps 546222 tbhits 0 time 18 pv g9f9 c4d4 f9f2 i7h5 f2f1 e8f8 i4i8
+info depth 8 seldepth 10 multipv 1 score cp 1890 nodes 11409 nps 518590 tbhits 0 time 22 pv g9f9 c4d4 f9f4 h4h5 a5a8 e8e9 i4h4
+info depth 9 seldepth 12 multipv 1 score cp 1894 nodes 14208 nps 526222 tbhits 0 time 27 pv g9f9 c4d4 f9f2 e8e9 f2e2 i7g8 i4i1
+info depth 10 seldepth 11 multipv 1 score cp 1926 nodes 20815 nps 473068 tbhits 0 time 44 pv g9f9 c4d4 f9f2 e8e9 f2e2 i7g8 i4i1
+bestmove g9f9 score cp 1926 wdl 1000 0 0 pv g9f9 c4d4 f9f2 e8e9 f2e2 i7g8 i4i1
+
+# 044
+position fen 3a1ab2/5k1c1/b8/p1p1p4/6P1p/9/P1P1P3P/B6R1/2R1A4/4K1BN1 w - - 5 17
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 2044 nodes 40 nps 40000 tbhits 0 time 1 pv h2h8 f8f7
+info depth 2 seldepth 2 multipv 1 score cp 2044 nodes 82 nps 41000 tbhits 0 time 2 pv h2h8 f8f7
+info depth 3 seldepth 3 multipv 1 score cp 2107 nodes 126 nps 63000 tbhits 0 time 2 pv h2h8 f8f7 g5h5
+info depth 4 seldepth 4 multipv 1 score cp 2112 nodes 233 nps 116500 tbhits 0 time 2 pv h2h8 f8f7 h8h6
+info depth 5 seldepth 5 multipv 1 score cp 2112 nodes 328 nps 164000 tbhits 0 time 2 pv h2h8 f8f7 h8h6 d9e8 h6e6
+info depth 6 seldepth 6 multipv 1 score cp 2094 nodes 711 nps 237000 tbhits 0 time 3 pv h2h8 f8f7 h8h6 c6c5 h6e6 d9e8 e6f6 f7e7 f6a6
+info depth 7 seldepth 10 multipv 1 score cp 2077 nodes 3193 nps 456142 tbhits 0 time 7 pv h2h8 f8f7 g5g6 d9e8 g6f6 f7e7
+info depth 8 seldepth 10 multipv 1 score cp 2096 nodes 4072 nps 509000 tbhits 0 time 8 pv h2h8 f8f7 g5g6 f7e7 e0f0 d9e8 c1d1
+info depth 9 seldepth 10 multipv 1 score cp 2137 nodes 5288 nps 528800 tbhits 0 time 10 pv h2h8 f8f7 g5g6 f9e8 g6f6 f7e7
+info depth 10 seldepth 12 multipv 1 score cp 2181 nodes 6322 nps 526833 tbhits 0 time 12 pv h2h8 f8f7 g5g6 f9e8 g6f6 f7e7 e0f0 e6e5 c1d1
+bestmove h2h8 score cp 2181 wdl 1000 0 0 pv h2h8 f8f7 g5g6 f9e8 g6f6 f7e7 e0f0 e6e5 c1d1
+
+# 045
+position fen 4kCb2/6n2/4bc3/p1p3p2/9/2P3p1p/P5P2/9/5K3/3N3NR w - - 0 37
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 749 nodes 34 nps 34000 tbhits 0 time 1 pv f1e1
+info depth 2 seldepth 2 multipv 1 score cp 855 nodes 56 nps 56000 tbhits 0 time 1 pv f1e1 e9f9
+info depth 3 seldepth 3 multipv 1 score cp 793 nodes 79 nps 79000 tbhits 0 time 1 pv f1e1 e9f9 i0i4
+info depth 4 seldepth 4 multipv 1 score cp 932 nodes 115 nps 115000 tbhits 0 time 1 pv f1e1 e9f9
+info depth 5 seldepth 5 multipv 1 score cp 751 nodes 456 nps 228000 tbhits 0 time 2 pv f1e1 f7f8 i0i4 f8e8 e1d1
+info depth 6 seldepth 6 multipv 1 score cp 805 nodes 640 nps 320000 tbhits 0 time 2 pv f1e1 f7f8 h0f1 e9f9
+info depth 7 seldepth 7 multipv 1 score cp 775 nodes 1339 nps 334750 tbhits 0 time 4 pv f1e1 f7f8 h0f1 g4g3 e1d1 g3g2 i0i4
+info depth 8 seldepth 11 multipv 1 score cp 772 nodes 2232 nps 446400 tbhits 0 time 5 pv f1e1 f7f8 i0i4 e9f9 i4i6 g4g3 i6g6 f8e8 e1d1
+info depth 9 seldepth 13 multipv 1 score cp 800 nodes 4472 nps 496888 tbhits 0 time 9 pv f1e1 f7f8 i0i2 f8e8 e1d1 e8d8 i2b2
+info depth 10 seldepth 12 multipv 1 score cp 822 nodes 6181 nps 515083 tbhits 0 time 12 pv f1e1 f7f8 i0i2 f8e8 e1d1 e8d8 i2b2
+bestmove f1e1 score cp 822 wdl 1000 0 0 pv f1e1 f7f8 i0i2 f8e8 e1d1 e8d8 i2b2
+
+# 046
+position fen 2bk2bn1/9/9/p1p1p1p2/9/3cP1B1r/P1P3P2/9/5NC2/RNc1KA2R w - - 6 17
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1079 nodes 33 nps 16500 tbhits 0 time 2 pv i0i4 c0a0 b0d1
+info depth 2 seldepth 2 multipv 1 score cp 1079 nodes 76 nps 38000 tbhits 0 time 2 pv i0i4 c0a0 b0d1
+info depth 3 seldepth 3 multipv 1 score cp 1079 nodes 127 nps 63500 tbhits 0 time 2 pv i0i4 c0a0 b0d1
+info depth 4 seldepth 4 multipv 1 score cp 1056 nodes 193 nps 96500 tbhits 0 time 2 pv i0i4 c0a0 b0d1 a0a1
+info depth 5 seldepth 5 multipv 1 score cp 887 nodes 401 nps 200500 tbhits 0 time 2 pv i0i4 c0a0 b0d1 a0a1 i4i2 a1f1
+info depth 6 seldepth 6 multipv 1 score cp 1056 nodes 474 nps 237000 tbhits 0 time 2 pv i0i4 c0a0 b0d1 a0a1
+info depth 7 seldepth 7 multipv 1 score cp 1036 nodes 855 nps 285000 tbhits 0 time 3 pv i0i4 c0a0 b0d1 a0a1 i4h4 a1f1 h4h9
+info depth 8 seldepth 10 multipv 1 score cp 897 nodes 2291 nps 458200 tbhits 0 time 5 pv i0i4 c0a0 b0d1 a0a1 i4i8 d9e9 i8c8 a1f1 c8c9 d4d9 c9c6
+info depth 9 seldepth 13 multipv 1 score cp 905 nodes 3014 nps 430571 tbhits 0 time 7 pv i0i4 c0a0 b0d1 a0a1 i4i8 d4b4 i8c8
+info depth 10 seldepth 12 multipv 1 score cp 942 nodes 3842 nps 480250 tbhits 0 time 8 pv i0i4 c0a0 b0d1 a0a1 i4i8 a1f1 i8f8
+bestmove i0i4 score cp 942 wdl 1000 0 0 pv i0i4 c0a0 b0d1 a0a1 i4i8 a1f1 i8f8
+
+# 047
+position fen 3akab2/9/3cb4/2p3p2/1P2p3p/6B2/2P1P4/B1N6/9/3AKA2N w - - 18 38
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 550 nodes 18 nps 18000 tbhits 0 time 1 pv i0h2
+info depth 2 seldepth 2 multipv 1 score cp 672 nodes 47 nps 47000 tbhits 0 time 1 pv b5b6 d9e8 b6c6
+info depth 3 seldepth 3 multipv 1 score cp 672 nodes 71 nps 35500 tbhits 0 time 2 pv b5b6 d9e8 b6c6
+info depth 4 seldepth 4 multipv 1 score cp 694 nodes 123 nps 61500 tbhits 0 time 2 pv b5b6 d7d5 b6c6
+info depth 5 seldepth 5 multipv 1 score cp 662 nodes 564 nps 282000 tbhits 0 time 2 pv i0h2 g6g5 h2f3 g5g4 f3e5
+info depth 6 seldepth 6 multipv 1 score cp 681 nodes 1972 nps 394400 tbhits 0 time 5 pv i0h2 d7d8 b5b6 d8e8 b6c6
+info depth 7 seldepth 7 multipv 1 score cp 520 nodes 3599 nps 514142 tbhits 0 time 7 pv c3c4 d7d5 i0h2 d5d8 b5b6
+info depth 8 seldepth 9 multipv 1 score cp 648 nodes 4546 nps 505111 tbhits 0 time 9 pv c3c4 d7d5 i0h2
+info depth 9 seldepth 10 multipv 1 score cp 632 nodes 10892 nps 544600 tbhits 0 time 20 pv i0h2 d7d8 c3c4 g6g5 c2d4 d8d5 b5b6 c6c5 c4c5
+info depth 10 seldepth 12 multipv 1 score cp 561 nodes 18940 nps 526111 tbhits 0 time 36 pv c3c4 d7d8 c2d4 c6c5 b5c5 e7c5 g4e2 d8e8 d4f5 c5e7
+bestmove c3c4 score cp 561 wdl 1000 0 0 pv c3c4 d7d8 c2d4 c6c5 b5c5 e7c5 g4e2 d8e8 d4f5 c5e7
+
+# 048
+position fen r2akab2/3n5/4b4/2P1N1p2/p7p/6B2/P5P1P/4B4/4K4/R2A3NR w - - 5 24
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1015 nodes 45 nps 22500 tbhits 0 time 2 pv i3i4 d8e6
+info depth 2 seldepth 2 multipv 1 score cp 1060 nodes 85 nps 42500 tbhits 0 time 2 pv a0c0 d8e6
+info depth 3 seldepth 3 multipv 1 score cp 969 nodes 229 nps 114500 tbhits 0 time 2 pv e6f4 d8c6 f4g6
+info depth 4 seldepth 4 multipv 1 score cp 850 nodes 662 nps 220666 tbhits 0 time 3 pv e1f1 d8e6 f1f0 a9b9
+info depth 5 seldepth 5 multipv 1 score cp 1495 nodes 981 nps 327000 tbhits 0 time 3 pv e6c7 d8c6 a0c0
+info depth 6 seldepth 6 multipv 1 score cp 1054 nodes 1204 nps 301000 tbhits 0 time 4 pv e6c7 d8c6 a0b0 c6d4 b0c0 a5a4
+info depth 7 seldepth 7 multipv 1 score cp 920 nodes 2350 nps 470000 tbhits 0 time 5 pv e6f4 a9b9 a0a1 d8c6 a1d1 c6d4 d1d4
+info depth 8 seldepth 11 multipv 1 score cp 1120 nodes 2696 nps 449333 tbhits 0 time 6 pv e6f4 a9b9 a0a1
+info depth 9 seldepth 11 multipv 1 score cp 993 nodes 4384 nps 548000 tbhits 0 time 8 pv e6f4 a9b9 a0a1 g6g5 i3i4 g5g4 g3g4
+info depth 10 seldepth 12 multipv 1 score cp 1087 nodes 8131 nps 580785 tbhits 0 time 14 pv e6f4 a9b9 a0a1 g6g5 h0g2 g5g4 g3g4
+bestmove e6f4 score cp 1087 wdl 1000 0 0 pv e6f4 a9b9 a0a1 g6g5 h0g2 g5g4 g3g4
+
+# 049
+position fen 4kab2/9/b2a5/p1p3p2/3P3rp/6B1r/P8/B2AN4/4R4/4K2N1 w - - 1 24
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -775 nodes 130 nps 65000 tbhits 0 time 2 pv e2f4 f9e8
+info depth 2 seldepth 2 multipv 1 score cp -775 nodes 168 nps 84000 tbhits 0 time 2 pv e2f4 f9e8
+info depth 3 seldepth 3 multipv 1 score cp -752 nodes 250 nps 125000 tbhits 0 time 2 pv e2f4 d7e8 h0g2 i4g4
+info depth 4 seldepth 4 multipv 1 score cp -752 nodes 319 nps 159500 tbhits 0 time 2 pv e2f4 d7e8 h0g2 i4g4
+info depth 5 seldepth 5 multipv 1 score cp -701 nodes 361 nps 180500 tbhits 0 time 2 pv e2f4 d7e8 h0g2 i4g4
+info depth 6 seldepth 6 multipv 1 score cp -629 nodes 422 nps 211000 tbhits 0 time 2 pv e2f4 d7e8 h0g2 i4g4 a2c0
+info depth 7 seldepth 9 multipv 1 score cp -796 nodes 3461 nps 432625 tbhits 0 time 8 pv e2f4 d7e8 h0g2 i4i0 g2f0 h5f5 e1b1 g9e7 b1b9 a7c9
+info depth 8 seldepth 13 multipv 1 score cp -750 nodes 6417 nps 493615 tbhits 0 time 13 pv e2f4 d7e8 h0g2 i4g4 e1b1
+info depth 9 seldepth 10 multipv 1 score cp -716 nodes 8928 nps 469894 tbhits 0 time 19 pv e2f4 d7e8 h0g2 i4g4 e1e5 h5e5 d5e5
+info depth 10 seldepth 11 multipv 1 score cp -726 nodes 17521 nps 500600 tbhits 0 time 35 pv e2f4 d7e8 h0g2 i4i0 g2f0 h5f5 e1b1 g9e7 b1b4 a7c9 g4e2
+bestmove e2f4 score cp -726 wdl 0 0 1000 pv e2f4 d7e8 h0g2 i4i0 g2f0 h5f5 e1b1 g9e7 b1b4 a7c9 g4e2
+
+# 050
+position fen 2b3b2/3k5/8n/2p1p4/p5p2/2B1P4/2P3P2/9/5N2r/2N1KA3 w - - 0 27
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -842 nodes 33 nps 33000 tbhits 0 time 1 pv c0d2
+info depth 2 seldepth 2 multipv 1 score cp -797 nodes 52 nps 52000 tbhits 0 time 1 pv c0d2 i1i2
+info depth 3 seldepth 3 multipv 1 score cp -852 nodes 107 nps 107000 tbhits 0 time 1 pv c0d2 i1i2 d2f3
+info depth 4 seldepth 4 multipv 1 score cp -797 nodes 160 nps 160000 tbhits 0 time 1 pv c0d2
+info depth 5 seldepth 5 multipv 1 score cp -883 nodes 696 nps 348000 tbhits 0 time 2 pv c0d2 i7h5 d2b3 i1f1 b3a5 h5g3
+info depth 6 seldepth 6 multipv 1 score cp -802 nodes 822 nps 274000 tbhits 0 time 3 pv c0d2 i7h5 c4a2
+info depth 7 seldepth 7 multipv 1 score cp -879 nodes 1271 nps 317750 tbhits 0 time 4 pv c0d2 i7h5 c4a2 i1g1 c3c4 g1g2 f0e1
+info depth 8 seldepth 11 multipv 1 score cp -826 nodes 2389 nps 398166 tbhits 0 time 6 pv c0d2 i7h5 c4a2 i1g1 a2c0
+info depth 9 seldepth 9 multipv 1 score cp -849 nodes 4049 nps 449888 tbhits 0 time 9 pv c0d2 i1g1 c4a2 i7h5 a2c0 a5a4 f0e1
+info depth 10 seldepth 11 multipv 1 score cp -849 nodes 7245 nps 517500 tbhits 0 time 14 pv c0d2 i7h5 c4a2 i1g1 a2c0 a5a4 f0e1 g5g4 g3g4 h5i3 f1e3
+bestmove c0d2 score cp -849 wdl 0 0 1000 pv c0d2 i7h5 c4a2 i1g1 a2c0 a5a4 f0e1 g5g4 g3g4 h5i3 f1e3
+
+# 051
+position fen 3k5/4a4/8n/2p1p4/Rr6p/P3P1P2/2P5N/B4K3/N2c5/2B2AR2 b - - 2 35
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -785 nodes 81 nps 40500 tbhits 0 time 2 pv b5b2 f2f1
+info depth 2 seldepth 2 multipv 1 score cp -785 nodes 126 nps 63000 tbhits 0 time 2 pv b5b2 f2f1
+info depth 3 seldepth 3 multipv 1 score cp -955 nodes 324 nps 162000 tbhits 0 time 2 pv b5b7 g0g3 b7b2 f2f1
+info depth 4 seldepth 4 multipv 1 score cp -780 nodes 405 nps 202500 tbhits 0 time 2 pv b5b7 g0g3
+info depth 5 seldepth 5 multipv 1 score cp -1045 nodes 1035 nps 345000 tbhits 0 time 3 pv b5b1 a5a9 d9d8 a9a5 d1a1
+info depth 6 seldepth 6 multipv 1 score cp -989 nodes 1263 nps 315750 tbhits 0 time 4 pv b5b1 a5a9 d9d8 a9a8 d8d7
+info depth 7 seldepth 7 multipv 1 score cp -859 nodes 1861 nps 372200 tbhits 0 time 5 pv b5b1 a5a9 d9d8
+info depth 8 seldepth 10 multipv 1 score cp -910 nodes 6420 nps 493846 tbhits 0 time 13 pv b5b2 f2f1 b2b1 g0g3 d1a1 f1f2 b1d1 a5a9 d9d8 a9a8 d8d9
+info depth 9 seldepth 15 multipv 1 score cp -900 nodes 10334 nps 492095 tbhits 0 time 21 pv b5b2 f2f1 b2b1 g0g3 d1a1 f1f2
+info depth 10 seldepth 12 multipv 1 score cp -860 nodes 12472 nps 498880 tbhits 0 time 25 pv b5b2 f2f1 b2b1 a5d5 d9e9 g0g3 d1a1 f1f2
+bestmove b5b2 score cp -860 wdl 0 0 1000 pv b5b2 f2f1 b2b1 a5d5 d9e9 g0g3 d1a1 f1f2
+
+# 052
+position fen C2a2br1/3k5/4b2C1/p5p1p/2p1p4/1N7/P3P3P/4B4/4A2R1/R1BAK2N1 b - - 2 18
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -2226 nodes 44 nps 44000 tbhits 0 time 1 pv d8e8
+info depth 2 seldepth 2 multipv 1 score cp -2260 nodes 60 nps 60000 tbhits 0 time 1 pv d8e8 a0b0
+info depth 3 seldepth 3 multipv 1 score cp -2283 nodes 159 nps 79500 tbhits 0 time 2 pv a6a5 a9a6 g6g5
+info depth 4 seldepth 4 multipv 1 score cp -2327 nodes 335 nps 167500 tbhits 0 time 2 pv e5e4 e3e4 d8e8 a0b0
+info depth 5 seldepth 5 multipv 1 score cp -2361 nodes 668 nps 222666 tbhits 0 time 3 pv a6a5 b4c6 d8e8 c6e5 g6g5
+info depth 6 seldepth 6 multipv 1 score cp -2424 nodes 1411 nps 282200 tbhits 0 time 5 pv e5e4 e3e4 d8e8 a0b0 e7g5 b4a6
+info depth 7 seldepth 7 multipv 1 score cp -2413 nodes 4537 nps 412454 tbhits 0 time 11 pv d8e8 a0b0 e7c9 b4a6 h9h7 b0b8 e8e9
+info depth 8 seldepth 10 multipv 1 score cp -2422 nodes 11649 nps 448038 tbhits 0 time 26 pv d8e8 a0b0 e7c9 b4a6 c5c4 e2c4
+info depth 9 seldepth 11 multipv 1 score cp -2546 nodes 28431 nps 481881 tbhits 0 time 59 pv e5e4 a0b0 d8e8 b4a6 e7c9 b0b8 e8e9 a6c5 h9h7
+info depth 10 seldepth 14 multipv 1 score cp -2644 nodes 176741 nps 488234 tbhits 0 time 362 pv e5e4 a0b0 d8e8 b4a6 e7c9 b0b8 e8e9 a6c5 h9h8 b8h8
+bestmove e5e4 score cp -2644 wdl 0 0 1000 pv e5e4 a0b0 d8e8 b4a6 e7c9 b0b8 e8e9 a6c5 h9h8 b8h8
+
+# 053
+position fen 6b2/3k5/4b2r1/p1p4cp/4p4/2P5P/P8/1C2p1N2/9/2c1KA3 b - - 3 22
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1324 nodes 41 nps 20500 tbhits 0 time 2 pv h6e6
+info depth 2 seldepth 2 multipv 1 score cp 1574 nodes 133 nps 66500 tbhits 0 time 2 pv e2f2 f0e1
+info depth 3 seldepth 3 multipv 1 score cp 1483 nodes 188 nps 94000 tbhits 0 time 2 pv e2f2 b2d2 f2g2
+info depth 4 seldepth 4 multipv 1 score cp 1491 nodes 245 nps 122500 tbhits 0 time 2 pv e2f2 b2d2 f2g2
+info depth 5 seldepth 5 multipv 1 score cp 1580 nodes 460 nps 153333 tbhits 0 time 3 pv e2f2 b2b7 h6e6 f0e1
+info depth 6 seldepth 6 multipv 1 score cp 1408 nodes 2052 nps 342000 tbhits 0 time 6 pv e5e4 b2b1 h6e6 b1c1 h7h1
+info depth 7 seldepth 7 multipv 1 score cp 1544 nodes 2762 nps 394571 tbhits 0 time 7 pv h6e6 i4i5 e2f2 b2e2 e6e2 i5i6 e2g2
+info depth 8 seldepth 10 multipv 1 score cp 1421 nodes 4637 nps 463700 tbhits 0 time 10 pv h6e6 i4i5 i6i5 g2h4 h7h4 b2b8 h4c4
+info depth 9 seldepth 11 multipv 1 score cp 1444 nodes 6842 nps 488714 tbhits 0 time 14 pv h6e6 i4i5 i6i5 b2a2 h7h1 a2a6 h1d1
+info depth 10 seldepth 11 multipv 1 score cp 1492 nodes 10440 nps 474545 tbhits 0 time 22 pv h6e6 i4i5 h7h1 i5i6 h1d1 b2d2 d1d2
+bestmove h6e6 score cp 1492 wdl 1000 0 0 pv h6e6 i4i5 h7h1 i5i6 h1d1 b2d2 d1d2
+
+# 054
+position fen 3ak1b1r/1C7/9/8p/1n2p1R2/2B4c1/6P2/3C1A3/9/c1NAK1BN1 b - - 1 27
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -810 nodes 117 nps 117000 tbhits 0 time 1 pv i9i7 g5g9 e9e8
+info depth 2 seldepth 2 multipv 1 score cp -810 nodes 163 nps 163000 tbhits 0 time 1 pv i9i7 g5g9 e9e8
+info depth 3 seldepth 3 multipv 1 score cp -810 nodes 247 nps 123500 tbhits 0 time 2 pv i9i7 g5g9 e9e8
+info depth 4 seldepth 4 multipv 1 score cp -787 nodes 324 nps 162000 tbhits 0 time 2 pv i9i7 g5g9 e9e8 g9g8 e8e9
+info depth 5 seldepth 5 multipv 1 score cp -787 nodes 560 nps 280000 tbhits 0 time 2 pv i9i7 g5g9 e9e8 g9g8 e8e9
+info depth 6 seldepth 6 multipv 1 score cp -769 nodes 1633 nps 408250 tbhits 0 time 4 pv a0a5 d2e2 d9e8 c0d2
+info depth 7 seldepth 7 multipv 1 score cp -855 nodes 2811 nps 468500 tbhits 0 time 6 pv a0a5 g5g6 i9h9 g6a6 h9h8 a6a5 h8b8
+info depth 8 seldepth 11 multipv 1 score cp -845 nodes 5846 nps 487166 tbhits 0 time 12 pv a0a5 g5g6 h4e4 g6a6 a5a4 a6a5 i9h9
+info depth 9 seldepth 11 multipv 1 score cp -730 nodes 10875 nps 472826 tbhits 0 time 23 pv a0a5 g5g6 h4e4 g6a6 a5a4 c4a2
+info depth 10 seldepth 11 multipv 1 score cp -843 nodes 16416 nps 482823 tbhits 0 time 34 pv a0a5 g5g6 h4e4 b8b9 d9e8 g6a6 a5a4 b9a9 a4a9 a6a9 e8d9
+bestmove a0a5 score cp -843 wdl 0 0 1000 pv a0a5 g5g6 h4e4 b8b9 d9e8 g6a6 a5a4 b9a9 a4a9 a6a9 e8d9
+
+# 055
+position fen 5R3/9/b3k4/2p6/p3p1b2/P1B5p/2P1P3P/9/3RA4/4K1BN1 b - - 2 24
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1753 nodes 48 nps 48000 tbhits 0 time 1 pv e7e8
+info depth 2 seldepth 2 multipv 1 score cp -1730 nodes 70 nps 70000 tbhits 0 time 1 pv e7e8 d1d0 a5a4
+info depth 3 seldepth 3 multipv 1 score cp -1633 nodes 182 nps 182000 tbhits 0 time 1 pv a5a4 d1d6 i4i3
+info depth 4 seldepth 4 multipv 1 score cp -1793 nodes 349 nps 174500 tbhits 0 time 2 pv e7e8 d1b1 c6c5 b1b8 e8e7
+info depth 5 seldepth 5 multipv 1 score cp -1793 nodes 619 nps 309500 tbhits 0 time 2 pv e7e8 d1b1 c6c5 b1b8 e8e7
+info depth 6 seldepth 6 multipv 1 score cp -1867 nodes 3331 nps 475857 tbhits 0 time 7 pv e7e8 d1b1 c6c5 b1b8 e8e7 e0d0
+info depth 7 seldepth 7 multipv 1 score cp -1964 nodes 6592 nps 549333 tbhits 0 time 12 pv e7e8 e0d0 e5e4 d1d8 e8e7 d8d9 e4d4
+info depth 8 seldepth 11 multipv 1 score mate -6 nodes 10280 nps 604705 tbhits 0 time 17 pv i4h4 d1d8 e5e4 e0f0 e4f4 f9e9 e7f7
+info depth 9 seldepth 9 multipv 1 score mate -5 nodes 10942 nps 607888 tbhits 0 time 18 pv e7e8 e0d0 e5e4 d1d8 e8e7 f9e9 e7f7 d8d6 i4i3
+info depth 10 seldepth 11 multipv 1 score mate -5 nodes 11681 nps 614789 tbhits 0 time 19 pv e7e8 e0d0 e5e4 d1d8 e8e7 f9e9 e7f7 d8d6 i4i3 d6f6
+bestmove e7e8 score mate -5 wdl 0 0 1000 pv e7e8 e0d0 e5e4 d1d8 e8e7 f9e9 e7f7 d8d6 i4i3 d6f6
+
+# 056
+position fen 3k5/4an3/9/2p1p4/R3P2Np/P5P2/2P6/B1N1K1R2/9/2B2A3 b - - 2 40
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1972 nodes 37 nps 37000 tbhits 0 time 1 pv d9e9
+info depth 2 seldepth 2 multipv 1 score cp -1673 nodes 54 nps 54000 tbhits 0 time 1 pv d9e9 g2g0
+info depth 3 seldepth 3 multipv 1 score cp -1898 nodes 76 nps 76000 tbhits 0 time 1 pv d9e9 g2g0 e6e5
+info depth 4 seldepth 4 multipv 1 score cp -1868 nodes 126 nps 63000 tbhits 0 time 2 pv d9e9 g2g0 e6e5 a5a9 e8d9
+info depth 5 seldepth 5 multipv 1 score cp -1857 nodes 264 nps 132000 tbhits 0 time 2 pv d9e9 a5a9 e8d9 e2e1 e6e5
+info depth 6 seldepth 6 multipv 1 score cp -1965 nodes 366 nps 183000 tbhits 0 time 2 pv d9e9 a5a9 e8d9 e2e1 e6e5 g2d2
+info depth 7 seldepth 7 multipv 1 score cp -1857 nodes 425 nps 212500 tbhits 0 time 2 pv d9e9 a5a9 e8d9 e2e1
+info depth 8 seldepth 9 multipv 1 score cp -1884 nodes 1287 nps 321750 tbhits 0 time 4 pv d9e9 a5a9 e8d9 g2g3 e6e5 g3d3 e5e4
+info depth 9 seldepth 11 multipv 1 score cp -1849 nodes 3652 nps 405777 tbhits 0 time 9 pv d9e9 a5a9 e8d9 g2g3 e6e5 h5f6
+info depth 10 seldepth 12 multipv 1 score cp -1829 nodes 9779 nps 488950 tbhits 0 time 20 pv e6e5 g2h2 d9e9 a5a9 e8d9 h2h0 f8e6
+bestmove e6e5 score cp -1829 wdl 0 0 1000 pv e6e5 g2h2 d9e9 a5a9 e8d9 h2h0 f8e6
+
+# 057
+position fen 2bakabr1/9/6cR1/p1p1p4/6p1p/6P2/P1P1P3P/B8/2R1A4/4K1BN1 b - - 2 12
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 710 nodes 26 nps 13000 tbhits 0 time 2 pv h9h7
+info depth 2 seldepth 2 multipv 1 score cp 900 nodes 56 nps 28000 tbhits 0 time 2 pv h9h7 g4g5
+info depth 3 seldepth 3 multipv 1 score cp 900 nodes 87 nps 43500 tbhits 0 time 2 pv h9h7 g4g5 h7h0
+info depth 4 seldepth 4 multipv 1 score cp 921 nodes 150 nps 75000 tbhits 0 time 2 pv h9h7 g4g5 h7h0
+info depth 5 seldepth 5 multipv 1 score cp 917 nodes 274 nps 137000 tbhits 0 time 2 pv h9h7 h0g2 g5g4 g2f0 g7g0 f0e2
+info depth 6 seldepth 6 multipv 1 score cp 903 nodes 448 nps 224000 tbhits 0 time 2 pv h9h7 g4g5 h7h0 g5f5 h0g0 e1f0
+info depth 7 seldepth 7 multipv 1 score cp 937 nodes 624 nps 208000 tbhits 0 time 3 pv h9h7 g4g5 h7h0 g5f5
+info depth 8 seldepth 9 multipv 1 score cp 892 nodes 3181 nps 454428 tbhits 0 time 7 pv h9h7 h0g2 g5g4 c1c2 g4g3 c2d2 g7g2 d2d9 e9e8
+info depth 9 seldepth 13 multipv 1 score cp 705 nodes 7330 nps 488666 tbhits 0 time 15 pv h9h7 h0i2 h7h2 a2c0 g5g4 c0e2 h2h3 c1d1 h3e3 d1d4
+info depth 10 seldepth 14 multipv 1 score cp 769 nodes 9277 nps 515388 tbhits 0 time 18 pv h9h7 h0i2 g5g4 g0e2 h7h3 c1d1 h3i3
+bestmove h9h7 score cp 769 wdl 1000 0 0 pv h9h7 h0i2 g5g4 g0e2 h7h3 c1d1 h3i3
+
+# 058
+position fen 2bakab2/8r/8n/C1p3p1p/9/6P2/P1P1c3P/9/4K4/RrBA1ABR1 b - - 1 8
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 908 nodes 41 nps 41000 tbhits 0 time 1 pv b0b1 e1e0
+info depth 2 seldepth 2 multipv 1 score cp 908 nodes 85 nps 85000 tbhits 0 time 1 pv b0b1 e1e0
+info depth 3 seldepth 3 multipv 1 score cp 1028 nodes 157 nps 78500 tbhits 0 time 2 pv b0b6 e1e0 b6a6
+info depth 4 seldepth 4 multipv 1 score cp 835 nodes 752 nps 376000 tbhits 0 time 2 pv b0a0 a6a0 i8b8 h0h5
+info depth 5 seldepth 5 multipv 1 score cp 798 nodes 1309 nps 436333 tbhits 0 time 3 pv b0b3 e1e0 b3b5 a6a4
+info depth 6 seldepth 6 multipv 1 score cp 730 nodes 1977 nps 494250 tbhits 0 time 4 pv b0a0 a6a0 i8b8 h0h3 b8b1 e1e0
+info depth 7 seldepth 7 multipv 1 score cp 777 nodes 2341 nps 468200 tbhits 0 time 5 pv b0b3 e1e0 i8b8 h0h3
+info depth 8 seldepth 8 multipv 1 score cp 910 nodes 2822 nps 470333 tbhits 0 time 6 pv b0b3 e1e0 i8e8 a6a4
+info depth 9 seldepth 10 multipv 1 score cp 939 nodes 9082 nps 504555 tbhits 0 time 18 pv b0b6 a6a4 e3e7 a0a2 i8f8 e1e0 f8f3
+info depth 10 seldepth 11 multipv 1 score cp 876 nodes 16309 nps 494212 tbhits 0 time 33 pv b0b6 a6a4 e3e7 h0h3 i8d8 e1e0 b6b4 h3f3 b4b5
+bestmove b0b6 score cp 876 wdl 1000 0 0 pv b0b6 a6a4 e3e7 h0h3 i8d8 e1e0 b6b4 h3f3 b4b5
+
+# 059
+position fen 2b1ka1nr/4a4/4b3c/9/pn4p2/2Bp4P/P3P1P2/8R/9/1r1AKN3 b - - 3 20
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 2042 nodes 36 nps 36000 tbhits 0 time 1 pv h9f8
+info depth 2 seldepth 2 multipv 1 score cp 2330 nodes 80 nps 40000 tbhits 0 time 2 pv h9f8 i2i0 i7i0 f0e2
+info depth 3 seldepth 3 multipv 1 score cp 2119 nodes 162 nps 81000 tbhits 0 time 2 pv h9f8 i2a2 d4c4
+info depth 4 seldepth 4 multipv 1 score cp 2387 nodes 224 nps 112000 tbhits 0 time 2 pv i7i2
+info depth 5 seldepth 5 multipv 1 score cp 2219 nodes 678 nps 226000 tbhits 0 time 3 pv i7i2 f0e2 i9i4 e2g1 b5a3 g1i2 i4i2
+info depth 6 seldepth 6 multipv 1 score cp 2219 nodes 834 nps 278000 tbhits 0 time 3 pv i7i2 f0e2 i9i4 e2g1 b5a3 g1i2
+info depth 7 seldepth 7 multipv 1 score cp 2228 nodes 983 nps 245750 tbhits 0 time 4 pv i7i2 f0e2 b5a3 e2g1 a3c4 g1i2
+info depth 8 seldepth 8 multipv 1 score cp 2306 nodes 1115 nps 278750 tbhits 0 time 4 pv i7i2 f0e2 b5a3 e2g1 a3c4
+info depth 9 seldepth 9 multipv 1 score cp 2379 nodes 3339 nps 371000 tbhits 0 time 9 pv i7i2 f0e2 b5a3 e2g1 a3c2
+info depth 10 seldepth 11 multipv 1 score cp 2356 nodes 21395 nps 455212 tbhits 0 time 47 pv i7i2 i4i5 b5a3 c4e2 a3c2 e2c0 b0c0 f0e2
+bestmove i7i2 score cp 2356 wdl 1000 0 0 pv i7i2 i4i5 b5a3 c4e2 a3c2 e2c0 b0c0 f0e2
+
+# 060
+position fen rnb1k4/4a4/9/9/p1p1p1R2/2P6/P3P1P2/B7B/4K4/RN1A5 b - - 6 21
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1085 nodes 51 nps 51000 tbhits 0 time 1 pv c9e7
+info depth 2 seldepth 2 multipv 1 score cp -1116 nodes 81 nps 81000 tbhits 0 time 1 pv a9a6 g5g9 e8f9
+info depth 3 seldepth 3 multipv 1 score cp -1068 nodes 182 nps 182000 tbhits 0 time 1 pv c9e7 g5i5 a9a6
+info depth 4 seldepth 4 multipv 1 score cp -1112 nodes 322 nps 161000 tbhits 0 time 2 pv c9e7 g5g6 b9c7 c4c5
+info depth 5 seldepth 5 multipv 1 score cp -1112 nodes 499 nps 249500 tbhits 0 time 2 pv c9e7 g5g6 b9c7 c4c5 e7c5
+info depth 6 seldepth 6 multipv 1 score cp -1017 nodes 583 nps 291500 tbhits 0 time 2 pv c9e7 g5g6 b9c7 c4c5
+info depth 7 seldepth 7 multipv 1 score cp -1041 nodes 1374 nps 458000 tbhits 0 time 3 pv c9e7 g5g6 b9c7 g6c6 c7a6 c4c5 a6c5
+info depth 8 seldepth 11 multipv 1 score cp -1064 nodes 6394 nps 491846 tbhits 0 time 13 pv a9a6 b0d1 c9e7 g5i5 a6b6 i5e5 c5c4 e5e7
+info depth 9 seldepth 13 multipv 1 score cp -1046 nodes 14151 nps 505392 tbhits 0 time 28 pv a9a6 c4c5 a6i6 g5g9 e8f9 b0c2 i6i2
+info depth 10 seldepth 12 multipv 1 score cp -1036 nodes 20713 nps 517825 tbhits 0 time 40 pv a9a6 g5g9 e8f9 b0c2 b9a7 c4c5 a6h6
+bestmove a9a6 score cp -1036 wdl 0 0 1000 pv a9a6 g5g9 e8f9 b0c2 b9a7 c4c5 a6h6
+
+# 061
+position fen r1ba1ab2/2n1k4/9/p3p1p1p/2p6/2B6/P1P1P1r2/4N3C/8R/1R1K2B2 b - - 0 14
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1087 nodes 35 nps 35000 tbhits 0 time 1 pv g3g0 d0d1 g0b0
+info depth 2 seldepth 2 multipv 1 score cp 1087 nodes 67 nps 67000 tbhits 0 time 1 pv g3g0 d0d1
+info depth 3 seldepth 3 multipv 1 score cp 1087 nodes 98 nps 98000 tbhits 0 time 1 pv g3g0 d0d1 g0b0
+info depth 4 seldepth 4 multipv 1 score cp 1250 nodes 134 nps 134000 tbhits 0 time 1 pv g3g0 d0d1 g0b0
+info depth 5 seldepth 5 multipv 1 score cp 1128 nodes 218 nps 218000 tbhits 0 time 1 pv g3g0 d0d1 g0b0 i1f1 a9b9 f1f9
+info depth 6 seldepth 6 multipv 1 score cp 1318 nodes 343 nps 171500 tbhits 0 time 2 pv g3g0 d0d1 g0b0
+info depth 7 seldepth 8 multipv 1 score cp 1321 nodes 655 nps 327500 tbhits 0 time 2 pv g3g0 d0d1 g0b0 e2c1 b0b1 d1d2
+info depth 8 seldepth 11 multipv 1 score cp 1334 nodes 2277 nps 455400 tbhits 0 time 5 pv g3g0 d0d1 g0b0 e2c1 b0b1 d1d2
+info depth 9 seldepth 11 multipv 1 score cp 1317 nodes 3444 nps 430500 tbhits 0 time 8 pv g3g0 d0d1 g0b0 e2c1 b0b1 d1d2 a9a7 i2f2 a7d7 d2e2 e8d8
+info depth 10 seldepth 18 multipv 1 score cp 1211 nodes 13049 nps 501884 tbhits 0 time 26 pv g3g0 d0d1 g0b0 e2c1 b0b1 d1d0 a9a7 i1h1 b1b0 d0d1 a7d7 d1e1
+bestmove g3g0 score cp 1211 wdl 1000 0 0 pv g3g0 d0d1 g0b0 e2c1 b0b1 d1d0 a9a7 i1h1 b1b0 d0d1 a7d7 d1e1
+
+# 062
+position fen 1nb2a3/9/3C1k3/2p3p2/prP5p/9/P3p1P2/9/3R5/R1BK1A3 b - - 0 26
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -852 nodes 54 nps 54000 tbhits 0 time 1 pv c6c5
+info depth 2 seldepth 2 multipv 1 score cp -549 nodes 81 nps 81000 tbhits 0 time 1 pv c6c5 a0a1
+info depth 3 seldepth 3 multipv 1 score cp -828 nodes 135 nps 67500 tbhits 0 time 2 pv c6c5 a0a1 b5b0
+info depth 4 seldepth 4 multipv 1 score cp -549 nodes 183 nps 91500 tbhits 0 time 2 pv c6c5
+info depth 5 seldepth 5 multipv 1 score cp -704 nodes 416 nps 208000 tbhits 0 time 2 pv b5c5 d7b7 c5f5 d1d7 f7f8
+info depth 6 seldepth 6 multipv 1 score cp -611 nodes 650 nps 325000 tbhits 0 time 2 pv b5c5 d1f1 f7e7 f1f9
+info depth 7 seldepth 7 multipv 1 score cp -392 nodes 752 nps 250666 tbhits 0 time 3 pv b5c5 d1f1 f7e7 f1f9 e7e8
+info depth 8 seldepth 9 multipv 1 score cp -749 nodes 2257 nps 376166 tbhits 0 time 6 pv b5c5 d1f1 f7e7 d7d2 e3e2 c0e2 c5d5 d0e0 d5d2
+info depth 9 seldepth 13 multipv 1 score cp -728 nodes 3879 nps 484875 tbhits 0 time 8 pv b5c5 d1f1 f7e7 f1f9 e7e8 d0e0 c5d5
+info depth 10 seldepth 14 multipv 1 score cp -786 nodes 8347 nps 521687 tbhits 0 time 16 pv b5c5 d1f1 f7e7 f1f9 c5d5 d0e0 b9c7 f0e1 d5d7 f9e9 e7f7 e9e3 d7d8 a0b0
+bestmove b5c5 score cp -786 wdl 0 0 1000 pv b5c5 d1f1 f7e7 f1f9 c5d5 d0e0 b9c7 f0e1 d5d7 f9e9 e7f7 e9e3 d7d8 a0b0
+
+# 063
+position fen 2b3bn1/3k5/9/p1p1p4/6p2/2BcP3r/P1P3P2/9/4NNC1R/R1c1KA3 b - - 15 21
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 35 nodes 42 nps 42000 tbhits 0 time 1 pv i4i1 a0c0 i1g1
+info depth 2 seldepth 2 multipv 1 score cp 35 nodes 84 nps 84000 tbhits 0 time 1 pv i4i1 a0c0
+info depth 3 seldepth 3 multipv 1 score cp 35 nodes 125 nps 125000 tbhits 0 time 1 pv i4i1 a0c0 i1g1
+info depth 4 seldepth 4 multipv 1 score cp -3 nodes 224 nps 224000 tbhits 0 time 1 pv i4i1 a0c0 i1g1 c0d0
+info depth 5 seldepth 5 multipv 1 score cp -591 nodes 822 nps 411000 tbhits 0 time 2 pv i4i1 e1f3 i1i4 f3d4 i4e4 d4e2
+info depth 6 seldepth 6 multipv 1 score cp -591 nodes 1013 nps 506500 tbhits 0 time 2 pv i4i1 e1f3 i1i4 f3d4 i4e4 d4e2
+info depth 7 seldepth 7 multipv 1 score cp -548 nodes 1226 nps 408666 tbhits 0 time 3 pv i4i1 e1f3 d8e8 a0c0 h9g7 f3d4
+info depth 8 seldepth 9 multipv 1 score cp -522 nodes 2054 nps 513500 tbhits 0 time 4 pv i4i1 e1f3 c0c2 f3d4 i1g1 f1d2 g1g3 d4c2 g3c3
+info depth 9 seldepth 11 multipv 1 score cp -425 nodes 3077 nps 512833 tbhits 0 time 6 pv i4i1 e1f3 c0c2 f3d4 i1g1 f1d2
+info depth 10 seldepth 10 multipv 1 score cp -200 nodes 3590 nps 512857 tbhits 0 time 7 pv i4i1 e1f3 d4d1 a0c0 d1g1
+bestmove i4i1 score cp -200 wdl 0 92 908 pv i4i1 e1f3 d4d1 a0c0 d1g1
+
+# 064
+position fen 2ba1R3/4k4/6r2/p8/2p5p/6N2/P3P3P/3AB2C1/5N3/R1BA1K3 b - - 0 28
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -2062 nodes 23 nps 23000 tbhits 0 time 1 pv g7g5 f9d9
+info depth 2 seldepth 2 multipv 1 score cp -2159 nodes 73 nps 73000 tbhits 0 time 1 pv g7g5 a0b0
+info depth 3 seldepth 3 multipv 1 score cp -2187 nodes 347 nps 173500 tbhits 0 time 2 pv g7g4 e2g4 e8d8 f9f8 d9e8
+info depth 4 seldepth 4 multipv 1 score cp -2194 nodes 525 nps 262500 tbhits 0 time 2 pv g7b7 a0a2 e8d8
+info depth 5 seldepth 5 multipv 1 score cp -2194 nodes 913 nps 304333 tbhits 0 time 3 pv g7b7 a0a2 e8d8 f9f8 d9e8 g4i5
+info depth 6 seldepth 6 multipv 1 score cp -2239 nodes 2411 nps 344428 tbhits 0 time 7 pv g7b7 a0a2 e8d8 g4f6 b7b6 f9f8 d9e8 f6e8
+info depth 7 seldepth 7 multipv 1 score cp -2251 nodes 4830 nps 439090 tbhits 0 time 11 pv g7b7 g4f6 e8d8 a0a2 b7b6 h2h8 c9a7
+info depth 8 seldepth 9 multipv 1 score cp -2176 nodes 6249 nps 446357 tbhits 0 time 14 pv g7b7 a0a2 b7b6 g4f6 b6f6 f9f6 c9e7 f6a6
+info depth 9 seldepth 10 multipv 1 score cp -2183 nodes 15084 nps 486580 tbhits 0 time 31 pv g7b7 f0e0 e8d8 f9f5 c9a7 f5i5 d9e8
+info depth 10 seldepth 13 multipv 1 score cp -2191 nodes 60802 nps 471333 tbhits 0 time 129 pv g7b7 g4f6 e8d8 f1g3 b7b3 f0e0 c9a7 f9f8 d9e8 f8e8 d8d9
+bestmove g7b7 score cp -2191 wdl 0 0 1000 pv g7b7 g4f6 e8d8 f1g3 b7b3 f0e0 c9a7 f9f8 d9e8 f8e8 d8d9
+
+# 065
+position fen 2bak1b2/9/1C3a3/2p1c1pr1/9/6P1p/P8/8B/R4K3/3A1A3 b - - 2 23
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1208 nodes 35 nps 35000 tbhits 0 time 1 pv h6h1 f1f2 h1a1
+info depth 2 seldepth 2 multipv 1 score cp 1208 nodes 71 nps 71000 tbhits 0 time 1 pv h6h1 f1f2
+info depth 3 seldepth 3 multipv 1 score cp 1208 nodes 105 nps 105000 tbhits 0 time 1 pv h6h1 f1f2 h1a1
+info depth 4 seldepth 4 multipv 1 score cp 1259 nodes 144 nps 144000 tbhits 0 time 1 pv h6h1 f1f2 h1a1
+info depth 5 seldepth 5 multipv 1 score cp 1238 nodes 232 nps 232000 tbhits 0 time 1 pv h6h1 f1f2 h1a1 d0e1 a1a3
+info depth 6 seldepth 6 multipv 1 score cp 1251 nodes 470 nps 470000 tbhits 0 time 1 pv h6h1 f1f2 h1a1 b7b3 a1a3
+info depth 7 seldepth 9 multipv 1 score cp 1237 nodes 3414 nps 487714 tbhits 0 time 7 pv h6h1 f1f2 h1a1 b7b4 e6e4 f2e2
+info depth 8 seldepth 11 multipv 1 score cp 1247 nodes 6510 nps 500769 tbhits 0 time 13 pv h6h1 f1f2 h1a1 b7b4 e6e4 f0e1
+info depth 9 seldepth 14 multipv 1 score cp 1254 nodes 10896 nps 518857 tbhits 0 time 21 pv h6h1 f1f2 h1a1 b7b4 e6e8 b4e4 e8f8 f2e2
+info depth 10 seldepth 14 multipv 1 score cp 1281 nodes 13479 nps 518423 tbhits 0 time 26 pv h6h1 f1f2 h1a1 b7b4 e6e8 b4e4 e8f8 f2e2
+bestmove h6h1 score cp 1281 wdl 1000 0 0 pv h6h1 f1f2 h1a1 b7b4 e6e8 b4e4 e8f8 f2e2
+
+# 066
+position fen 2ba1a3/4k4/8b/6p2/P1p1p4/2P5N/4P4/B2c5/4A4/3AK1N2 b - - 4 47
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -631 nodes 46 nps 46000 tbhits 0 time 1 pv d2e2 e1d2
+info depth 2 seldepth 2 multipv 1 score cp -631 nodes 77 nps 77000 tbhits 0 time 1 pv d2e2 e1d2
+info depth 3 seldepth 3 multipv 1 score cp -534 nodes 153 nps 153000 tbhits 0 time 1 pv d2d5 c4c5 d5a5
+info depth 4 seldepth 4 multipv 1 score cp -639 nodes 327 nps 163500 tbhits 0 time 2 pv d2d5 c4c5 d5a5 c5b5
+info depth 5 seldepth 5 multipv 1 score cp -607 nodes 509 nps 254500 tbhits 0 time 2 pv d2d5 c4c5 d5a5 g0f2
+info depth 6 seldepth 6 multipv 1 score cp -124 nodes 612 nps 306000 tbhits 0 time 2 pv d2e2 e1d2 e2a2
+info depth 7 seldepth 9 multipv 1 score cp -645 nodes 2766 nps 461000 tbhits 0 time 6 pv d2e2 e1f0 c5c4 a2c4 e2g2 e0e1 g2g4 i4h6 g4g1
+info depth 8 seldepth 13 multipv 1 score cp -623 nodes 5993 nps 544818 tbhits 0 time 11 pv d2e2 e1f2 e5e4 a2c0 e2b2 c4c5 e4e3
+info depth 9 seldepth 10 multipv 1 score cp -616 nodes 8343 nps 556200 tbhits 0 time 15 pv d2e2 e1f2 e5e4 a2c0 e2d2 e3e4 c5c4 i4h6 d2d7 e4e5
+info depth 10 seldepth 14 multipv 1 score cp -613 nodes 12091 nps 575761 tbhits 0 time 21 pv d2e2 e1f0 c5c4 a2c4 e2g2 i4h6 g2g5 a5a6 c9e7
+bestmove d2e2 score cp -613 wdl 0 0 1000 pv d2e2 e1f0 c5c4 a2c4 e2g2 i4h6 g2g5 a5a6 c9e7
+
+# 067
+position fen 3akab2/3r3R1/9/2p1pcp1p/P1b6/2B3P1P/2P1P4/8B/3N2N2/3AKA3 b - - 0 22
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 800 nodes 29 nps 29000 tbhits 0 time 1 pv d8h8
+info depth 2 seldepth 2 multipv 1 score cp 900 nodes 60 nps 60000 tbhits 0 time 1 pv d8h8 d0e1
+info depth 3 seldepth 3 multipv 1 score cp 821 nodes 95 nps 47500 tbhits 0 time 2 pv d8h8 d0e1 h8h2
+info depth 4 seldepth 4 multipv 1 score cp 900 nodes 138 nps 69000 tbhits 0 time 2 pv d8h8 d0e1
+info depth 5 seldepth 5 multipv 1 score cp 806 nodes 506 nps 253000 tbhits 0 time 2 pv d8h8 c4e2 f6f7 d1f2
+info depth 6 seldepth 6 multipv 1 score cp 778 nodes 786 nps 262000 tbhits 0 time 3 pv d8h8 g1e2 f6f4 i2g0 f4i4
+info depth 7 seldepth 7 multipv 1 score cp 847 nodes 1043 nps 347666 tbhits 0 time 3 pv d8h8 g1e2 h8h4 d0e1 h4i4
+info depth 8 seldepth 9 multipv 1 score cp 816 nodes 2530 nps 421666 tbhits 0 time 6 pv d8h8 g1e2 h8h4 e2g3 h4h3 g3e2 h3i3
+info depth 9 seldepth 10 multipv 1 score cp 793 nodes 6455 nps 496538 tbhits 0 time 13 pv d8h8 d1f2 c5e7 i2g0 h8h5 g1h3 h5a5 g0e2
+info depth 10 seldepth 12 multipv 1 score cp 813 nodes 8703 nps 511941 tbhits 0 time 17 pv d8h8 g1e2 c5e7 a5b5 h8h5 b5b6 e9e8 d1f2
+bestmove d8h8 score cp 813 wdl 1000 0 0 pv d8h8 g1e2 c5e7 a5b5 h8h5 b5b6 e9e8 d1f2
+
+# 068
+position fen 2b1ka3/6n2/r7b/p1p3p1p/4p4/2P6/P3P1P1P/2Nc4B/2C2K3/7NR b - - 12 23
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 255 nodes 38 nps 38000 tbhits 0 time 1 pv d2d8
+info depth 2 seldepth 2 multipv 1 score cp 400 nodes 84 nps 84000 tbhits 0 time 1 pv d2d8 c1c0
+info depth 3 seldepth 3 multipv 1 score cp 317 nodes 171 nps 171000 tbhits 0 time 1 pv a7b7 f1e1 b7b2
+info depth 4 seldepth 4 multipv 1 score cp 1044 nodes 285 nps 142500 tbhits 0 time 2 pv d2d0
+info depth 5 seldepth 5 multipv 1 score cp 126 nodes 1199 nps 399666 tbhits 0 time 3 pv g6g5 f1f0 a7b7 c1e1 b7b2
+info depth 6 seldepth 6 multipv 1 score cp 153 nodes 2132 nps 426400 tbhits 0 time 5 pv a7b7 c2d4 b7b4 h0g2 b4c4
+info depth 7 seldepth 7 multipv 1 score cp 265 nodes 2283 nps 456600 tbhits 0 time 5 pv a7b7 c2d4 b7b4 h0g2 b4c4
+info depth 8 seldepth 9 multipv 1 score cp 304 nodes 5183 nps 471181 tbhits 0 time 11 pv d2d8 c2b4 g8e7 b4c6 e7c6 c1c6
+info depth 9 seldepth 11 multipv 1 score cp 117 nodes 18023 nps 439585 tbhits 0 time 41 pv d2d8 f1e1 a7d7 c2b4 d7d2 b4c6 d2c2 c6d8
+info depth 10 seldepth 12 multipv 1 score cp 271 nodes 18970 nps 451666 tbhits 0 time 42 pv d2d8 c2b4 g8e7 h0g2 a7d7
+bestmove d2d8 score cp 271 wdl 989 11 0 pv d2d8 c2b4 g8e7 h0g2 a7d7
+
+# 069
+position fen 3k1nb2/8r/R2a3c1/6p2/p5N1C/P7p/2P3P2/1RC1B4/4K4/2BA1A3 b - - 2 32
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1252 nodes 90 nps 90000 tbhits 0 time 1 pv h7a7 b2b9 d9d8
+info depth 2 seldepth 2 multipv 1 score cp -1252 nodes 137 nps 137000 tbhits 0 time 1 pv h7a7 b2b9 d9d8
+info depth 3 seldepth 3 multipv 1 score cp -1267 nodes 267 nps 267000 tbhits 0 time 1 pv h7e7 g5e4 e7a7 b2b9 d9d8
+info depth 4 seldepth 4 multipv 1 score cp -1267 nodes 317 nps 317000 tbhits 0 time 1 pv h7e7 g5e4 e7a7 b2b9 d9d8
+info depth 5 seldepth 5 multipv 1 score cp -1287 nodes 632 nps 316000 tbhits 0 time 2 pv h7a7 b2b9 d9d8 b9b8 d8d9 b8i8
+info depth 6 seldepth 6 multipv 1 score cp -1287 nodes 834 nps 417000 tbhits 0 time 2 pv h7a7 b2b9 d9d8 b9b8 d8d9 b8i8
+info depth 7 seldepth 7 multipv 1 score cp -1287 nodes 1202 nps 400666 tbhits 0 time 3 pv h7a7 b2b9 d9d8 b9b8 d8d9 b8i8 g6g5
+info depth 8 seldepth 10 multipv 1 score cp -1712 nodes 4521 nps 452100 tbhits 0 time 10 pv h7a7 b2b9 d9d8 g5e6 g9e7 i5d5 d8e8 b9b8 f9d8 b8d8 e8e9 d8i8 a5a4
+info depth 9 seldepth 15 multipv 1 score cp -1494 nodes 5687 nps 473916 tbhits 0 time 12 pv h7a7 b2b9 d9d8 g5e6 g9e7 i5d5 d8e8 b9b8 e8e9 b8i8
+info depth 10 seldepth 16 multipv 1 score cp -1555 nodes 23527 nps 461313 tbhits 0 time 51 pv h7a7 b2b9 d9d8 g5e6 d8e8 i5e5 f9e7 e6g7 e8d8 g7i8 a5a4 b9b8 d8d9
+bestmove h7a7 score cp -1555 wdl 0 0 1000 pv h7a7 b2b9 d9d8 g5e6 d8e8 i5e5 f9e7 e6g7 e8d8 g7i8 a5a4 b9b8 d8d9
+
+# 070
+position fen rnbak4/9/7Rb/p5p1p/2p1p4/9/P1P1P1P2/B7B/4K4/RN1A5 b - - 5 15
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1052 nodes 41 nps 41000 tbhits 0 time 1 pv i7g9
+info depth 2 seldepth 2 multipv 1 score cp -901 nodes 61 nps 61000 tbhits 0 time 1 pv i7g9 a0a1
+info depth 3 seldepth 3 multipv 1 score cp -984 nodes 95 nps 95000 tbhits 0 time 1 pv i7g9 a0a1 a9a7
+info depth 4 seldepth 4 multipv 1 score cp -732 nodes 181 nps 181000 tbhits 0 time 1 pv i7g9 h7h9
+info depth 5 seldepth 5 multipv 1 score cp -922 nodes 475 nps 237500 tbhits 0 time 2 pv i7g9 c3c4 a9a7 h7a7 b9a7 c4c5
+info depth 6 seldepth 6 multipv 1 score cp -892 nodes 530 nps 265000 tbhits 0 time 2 pv i7g9 c3c4 a9a7 h7a7 c9a7
+info depth 7 seldepth 7 multipv 1 score cp -955 nodes 967 nps 483500 tbhits 0 time 2 pv i7g9 c3c4 c5c4 h7h9 c9e7 a2c4
+info depth 8 seldepth 10 multipv 1 score cp -864 nodes 1464 nps 488000 tbhits 0 time 3 pv i7g9 c3c4 a9a7 h7a7 c9a7 c4c5
+info depth 9 seldepth 11 multipv 1 score cp -951 nodes 4670 nps 518888 tbhits 0 time 9 pv i7g9 h7b7 a9a7 b7b9 a7h7 b9c9 h7h1 e1e2 h1h2 e2e1
+info depth 10 seldepth 13 multipv 1 score cp -1009 nodes 10158 nps 564333 tbhits 0 time 18 pv i7g9 b0d1 a9a7 h7h6 a7g7 a0b0 b9c7 c3c4 c9a7 c4c5 a7c5 b0b6
+bestmove i7g9 score cp -1009 wdl 0 0 1000 pv i7g9 b0d1 a9a7 h7h6 a7g7 a0b0 b9c7 c3c4 c9a7 c4c5 a7c5 b0b6
+
+# 071
+position fen 7P1/9/3k1a3/7P1/n8/5N3/9/3A1A3/5K3/6B2 w - - 0 67
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 542 nodes 18 nps 18000 tbhits 0 time 1 pv h6g6
+info depth 2 seldepth 2 multipv 1 score cp 593 nodes 64 nps 64000 tbhits 0 time 1 pv f4h5 a5c4
+info depth 3 seldepth 3 multipv 1 score cp 577 nodes 126 nps 126000 tbhits 0 time 1 pv f4h5 a5c4 h5f6 d7e7
+info depth 4 seldepth 4 multipv 1 score cp 611 nodes 207 nps 207000 tbhits 0 time 1 pv f4h5 a5c4
+info depth 5 seldepth 5 multipv 1 score cp 631 nodes 508 nps 254000 tbhits 0 time 2 pv f1e1 a5c6 h6g6
+info depth 6 seldepth 6 multipv 1 score cp 621 nodes 678 nps 339000 tbhits 0 time 2 pv f1e1 a5c6 h6g6 f7e8 f4d5 c6e5
+info depth 7 seldepth 7 multipv 1 score cp 649 nodes 897 nps 448500 tbhits 0 time 2 pv f1e1 a5c6 h6g6 c6a5 f4d5
+info depth 8 seldepth 9 multipv 1 score cp 612 nodes 3006 nps 501000 tbhits 0 time 6 pv h6g6 f7e8 f4e6 a5b7 e6g7 b7c9 g6f6 d7d8
+info depth 9 seldepth 12 multipv 1 score cp 662 nodes 3769 nps 538428 tbhits 0 time 7 pv h6g6 f7e8 f1e1 d7d8 g6f6 d8d9 f4d5
+info depth 10 seldepth 13 multipv 1 score cp 637 nodes 7916 nps 608923 tbhits 0 time 13 pv h6g6 f7e8 f1e1 e8d9 g6f6 a5c6 f6e6 c6d4 f4d5 d4f5 d5b6 d7d8
+bestmove h6g6 score cp 637 wdl 1000 0 0 pv h6g6 f7e8 f1e1 e8d9 g6f6 a5c6 f6e6 c6d4 f4d5 d4f5 d5b6 d7d8
+
+# 072
+position fen 2ba1a3/4k4/r8/8p/5NR2/9/Pp2P4/8C/9/3K2B2 w - - 1 25
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1011 nodes 97 nps 97000 tbhits 0 time 1 pv i2e2 e8f8
+info depth 2 seldepth 2 multipv 1 score cp 1098 nodes 167 nps 167000 tbhits 0 time 1 pv i2e2 e8f8 g5g8 f8f7
+info depth 3 seldepth 3 multipv 1 score cp 1098 nodes 341 nps 170500 tbhits 0 time 2 pv i2e2 e8f8 g5g8 f8f7
+info depth 4 seldepth 4 multipv 1 score cp 1039 nodes 832 nps 416000 tbhits 0 time 2 pv i2e2 c9e7 f5e7 a7e7
+info depth 5 seldepth 5 multipv 1 score cp 1039 nodes 1041 nps 347000 tbhits 0 time 3 pv i2e2 c9e7 f5e7 a7e7 g5g8 e8e9 e2e7
+info depth 6 seldepth 6 multipv 1 score cp 1007 nodes 1919 nps 319833 tbhits 0 time 6 pv i2e2 c9e7 f5e7 a7d7 g5d5 d7d5 e7d5 e8d8
+info depth 7 seldepth 11 multipv 1 score cp 1051 nodes 2317 nps 331000 tbhits 0 time 7 pv i2e2 c9e7 f5e7 a7d7 e7d5 e8d8 e2d2
+info depth 8 seldepth 9 multipv 1 score cp 1131 nodes 2441 nps 348714 tbhits 0 time 7 pv i2e2 c9e7 f5e7 a7e7 g5g8 e8e9
+info depth 9 seldepth 12 multipv 1 score cp 1107 nodes 9776 nps 465523 tbhits 0 time 21 pv i2e2 c9e7 f5e7 a7e7 g5g8 e8e9 e2e7 b3c3 d0e0 c3d3
+info depth 10 seldepth 19 multipv 1 score cp 1066 nodes 18631 nps 547970 tbhits 0 time 34 pv i2e2 c9e7 f5e7 a7e7 g5g8 e8e9 e2e7 b3a3 g8d8 a3a2 d8d9 e9e8
+bestmove i2e2 score cp 1066 wdl 1000 0 0 pv i2e2 c9e7 f5e7 a7e7 g5g8 e8e9 e2e7 b3a3 g8d8 a3a2 d8d9 e9e8
+
+# 073
+position fen 5a3/9/b2ak3b/9/p1p3p2/2B5p/9/3K4N/9/9 w - - 0 43
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -450 nodes 12 nps 12000 tbhits 0 time 1 pv c4e2
+info depth 2 seldepth 2 multipv 1 score cp -440 nodes 22 nps 22000 tbhits 0 time 1 pv c4e2 i4i3
+info depth 3 seldepth 3 multipv 1 score cp -491 nodes 77 nps 77000 tbhits 0 time 1 pv c4a2 e7e8 i2g1
+info depth 4 seldepth 4 multipv 1 score cp -456 nodes 105 nps 105000 tbhits 0 time 1 pv c4a2 e7e8 i2g1
+info depth 5 seldepth 5 multipv 1 score cp -420 nodes 155 nps 155000 tbhits 0 time 1 pv c4a2 e7e8 i2g1 e8e9
+info depth 6 seldepth 6 multipv 1 score cp -218 nodes 303 nps 151500 tbhits 0 time 2 pv c4a2 e7e8 i2g3
+info depth 7 seldepth 7 multipv 1 score cp -265 nodes 542 nps 271000 tbhits 0 time 2 pv c4a2 c5c4 a2c4 g5g4 i2g1 e7e8 g1e2
+info depth 8 seldepth 9 multipv 1 score cp -453 nodes 1665 nps 416250 tbhits 0 time 4 pv c4a2 e7e8 i2g3 i4h4 g3h5 g5g4 h5f6 e8d8
+info depth 9 seldepth 12 multipv 1 score cp -435 nodes 2567 nps 513400 tbhits 0 time 5 pv c4e2 e7e8 i2g3 i4h4 g3h5 e8e9 h5i7 a5a4
+info depth 10 seldepth 16 multipv 1 score cp -476 nodes 9619 nps 565823 tbhits 0 time 17 pv c4e2 a5a4 i2g3 i4h4 g3f5 e7e8 f5e3 a4b4 d2d1 e8e9 d1e1 b4b3 e1e0 g5g4 e2g4
+bestmove c4e2 score cp -476 wdl 0 0 1000 pv c4e2 a5a4 i2g3 i4h4 g3f5 e7e8 f5e3 a4b4 d2d1 e8e9 d1e1 b4b3 e1e0 g5g4 e2g4
+
+# 074
+position fen 9/4a4/N2k4P/n8/8P/3p5/9/3A1AN2/3R5/3K2B2 w - - 9 51
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1140 nodes 26 nps 26000 tbhits 0 time 1 pv g2f4
+info depth 2 seldepth 2 multipv 1 score cp 1398 nodes 61 nps 61000 tbhits 0 time 1 pv d1a1 e8f7 a1a6
+info depth 3 seldepth 3 multipv 1 score cp 1398 nodes 94 nps 94000 tbhits 0 time 1 pv d1a1 e8f7 a1a6
+info depth 4 seldepth 4 multipv 1 score cp 1237 nodes 298 nps 149000 tbhits 0 time 2 pv d2e1 a6c7 d1d4 d7e7 a7c8 e7f7
+info depth 5 seldepth 5 multipv 1 score cp 1266 nodes 366 nps 183000 tbhits 0 time 2 pv d2e1 a6c7 g2f4 e8d9
+info depth 6 seldepth 6 multipv 1 score cp 1524 nodes 452 nps 226000 tbhits 0 time 2 pv d2e1 a6c7 g2f4
+info depth 7 seldepth 7 multipv 1 score cp 1396 nodes 895 nps 298333 tbhits 0 time 3 pv d2e1 d4d3 d1d3 d7e7 a7c8 e7f7 g2f4
+info depth 8 seldepth 12 multipv 1 score cp 1500 nodes 1466 nps 293200 tbhits 0 time 5 pv d2e1 a6b4 d1d4 b4d5 d4d5 d7e7 d5e5 e7f7 e5e8
+info depth 9 seldepth 10 multipv 1 score cp 1480 nodes 3529 nps 352900 tbhits 0 time 10 pv d2e1 d7e7 a7c6 e7f7 c6e5 f7e7 e5g6 e7f7
+info depth 10 seldepth 16 multipv 1 score cp 1332 nodes 20060 nps 501500 tbhits 0 time 40 pv d2e1 d7d8 d1d4 e8d7 a7c8 a6c5 d4c4 c5b7 c8b6 b7a9 b6d7
+bestmove d2e1 score cp 1332 wdl 1000 0 0 pv d2e1 d7d8 d1d4 e8d7 a7c8 a6c5 d4c4 c5b7 c8b6 b7a9 b6d7
+
+# 075
+position fen 5a3/5k3/9/2r6/p1b3b1p/6p2/6n2/9/9/3K5 w - - 26 60
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -894 nodes 8 nps 8000 tbhits 0 time 1 pv d0d1
+info depth 2 seldepth 2 multipv 1 score cp -921 nodes 18 nps 18000 tbhits 0 time 1 pv d0e0 c6a6
+info depth 3 seldepth 3 multipv 1 score cp -879 nodes 52 nps 52000 tbhits 0 time 1 pv d0e0 c6h6 e0e1
+info depth 4 seldepth 4 multipv 1 score cp -1034 nodes 184 nps 184000 tbhits 0 time 1 pv d0e0 a5a4 e0e1 c6a6
+info depth 5 seldepth 5 multipv 1 score cp -1025 nodes 323 nps 323000 tbhits 0 time 1 pv d0e0 c6e6 e0d0 a5a4
+info depth 6 seldepth 6 multipv 1 score cp -859 nodes 370 nps 370000 tbhits 0 time 1 pv d0e0 c6e6 e0d0
+info depth 7 seldepth 7 multipv 1 score cp -991 nodes 807 nps 403500 tbhits 0 time 2 pv d0e0 c6e6 e0d0 c5a7 d0d1 a5a4 d1d0
+info depth 8 seldepth 10 multipv 1 score mate -3 nodes 941 nps 470500 tbhits 0 time 2 pv d0e0 c6e6 e0d0 c5a7 d0d1 g3f1
+info depth 9 seldepth 7 multipv 1 score mate -3 nodes 954 nps 477000 tbhits 0 time 2 pv d0e0 c6e6 e0d0 c5a7 d0d1 g3f1
+info depth 10 seldepth 7 multipv 1 score mate -3 nodes 989 nps 494500 tbhits 0 time 2 pv d0e0 c6e6 e0d0 c5a7 d0d1 g3f1
+bestmove d0e0 score mate -3 wdl 0 0 1000 pv d0e0 c6e6 e0d0 c5a7 d0d1 g3f1
+
+# 076
+position fen 3k5/4c4/3a3Cb/8C/9/P7p/2P6/B2K5/4A4/3A2B2 w - - 10 49
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 651 nodes 62 nps 62000 tbhits 0 time 1 pv c3c4
+info depth 2 seldepth 2 multipv 1 score cp 701 nodes 160 nps 80000 tbhits 0 time 2 pv i6b6 e8e3
+info depth 3 seldepth 3 multipv 1 score cp 733 nodes 269 nps 134500 tbhits 0 time 2 pv i6d6 e8d8 d6d8 d9d8
+info depth 4 seldepth 4 multipv 1 score cp 733 nodes 318 nps 159000 tbhits 0 time 2 pv i6d6 e8d8 d6d8 d9d8
+info depth 5 seldepth 5 multipv 1 score cp 663 nodes 1549 nps 387250 tbhits 0 time 4 pv i6d6 e8d8 d6d8 d9d8 c3c4
+info depth 6 seldepth 6 multipv 1 score cp 704 nodes 1667 nps 416750 tbhits 0 time 4 pv i6d6 e8d8 d6d8 d9d8 c3c4
+info depth 7 seldepth 9 multipv 1 score cp 651 nodes 6627 nps 473357 tbhits 0 time 14 pv i6d6 d9e9 c3c4 i4h4 c4c5 e8g8 c5c6 e9f9 c6c7
+info depth 8 seldepth 12 multipv 1 score cp 631 nodes 12632 nps 435586 tbhits 0 time 29 pv c3c4 d9e9 d2e2 i4h4 c4c5 h4g4 c5c6 g4f4
+info depth 9 seldepth 12 multipv 1 score cp 647 nodes 15158 nps 445823 tbhits 0 time 34 pv c3c4 d9e9 i6d6 e8g8 c4c5 i4h4 c5c6 e9f9
+info depth 10 seldepth 12 multipv 1 score cp 656 nodes 30893 nps 498274 tbhits 0 time 62 pv i6g6 d9e9 d2e2 i7g9 g6g7 i4h4 h7d7 h4g4 g7g5
+bestmove i6g6 score cp 656 wdl 1000 0 0 pv i6g6 d9e9 d2e2 i7g9 g6g7 i4h4 h7d7 h4g4 g7g5
+
+# 077
+position fen 1C2k4/9/R8/3R5/9/6B2/6P2/9/2N2K3/2BA5 w - - 29 54
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score mate 1 nodes 63 nps 31500 tbhits 0 time 2 pv a7e7
+info depth 2 seldepth 2 multipv 1 score mate 1 nodes 121 nps 60500 tbhits 0 time 2 pv a7e7
+info depth 3 seldepth 2 multipv 1 score mate 1 nodes 179 nps 89500 tbhits 0 time 2 pv a7e7
+info depth 4 seldepth 2 multipv 1 score mate 1 nodes 237 nps 118500 tbhits 0 time 2 pv a7e7
+info depth 5 seldepth 2 multipv 1 score mate 1 nodes 295 nps 147500 tbhits 0 time 2 pv a7e7
+info depth 6 seldepth 2 multipv 1 score mate 1 nodes 353 nps 176500 tbhits 0 time 2 pv a7e7
+info depth 7 seldepth 2 multipv 1 score mate 1 nodes 411 nps 205500 tbhits 0 time 2 pv a7e7
+info depth 8 seldepth 2 multipv 1 score mate 1 nodes 469 nps 234500 tbhits 0 time 2 pv a7e7
+info depth 9 seldepth 2 multipv 1 score mate 1 nodes 527 nps 263500 tbhits 0 time 2 pv a7e7
+info depth 10 seldepth 2 multipv 1 score mate 1 nodes 585 nps 292500 tbhits 0 time 2 pv a7e7
+bestmove a7e7 score mate 1 wdl 1000 0 0 pv a7e7
+
+# 078
+position fen 2ba1a3/9/5k3/r1p6/n7P/4P4/N7c/9/3KA4/1R3AB2 w - - 1 27
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -181 nodes 61 nps 61000 tbhits 0 time 1 pv a3b5
+info depth 2 seldepth 2 multipv 1 score cp -90 nodes 102 nps 102000 tbhits 0 time 1 pv a3b5 a6a8
+info depth 3 seldepth 3 multipv 1 score cp -157 nodes 215 nps 107500 tbhits 0 time 2 pv a3b5 f9e8 e4e5
+info depth 4 seldepth 4 multipv 1 score cp -141 nodes 343 nps 171500 tbhits 0 time 2 pv a3b5 i3i1 e1d2
+info depth 5 seldepth 5 multipv 1 score cp -2 nodes 506 nps 253000 tbhits 0 time 2 pv b0b5
+info depth 6 seldepth 6 multipv 1 score cp -2 nodes 1279 nps 426333 tbhits 0 time 3 pv b0b5 i3i1 d1d0 i1g1 a3c4
+info depth 7 seldepth 8 multipv 1 score cp -262 nodes 5843 nps 486916 tbhits 0 time 12 pv b0b7 f7f8 b7b8 f9e8 e4e5
+info depth 8 seldepth 10 multipv 1 score cp -177 nodes 7960 nps 497500 tbhits 0 time 16 pv e4e5 a6a7 b0b5 a5b7
+info depth 9 seldepth 12 multipv 1 score cp -156 nodes 12438 nps 518250 tbhits 0 time 24 pv b0b5 c6c5 e4e5 a6d6 e1d2 i3d3 d1e1
+info depth 10 seldepth 12 multipv 1 score cp -180 nodes 29443 nps 535327 tbhits 0 time 55 pv b0b5 c6c5 b5c5 i3i1 e1d2 a5b3 c5f5 f7e7 a3b5 a6a1 d1d0
+bestmove b0b5 score cp -180 wdl 0 131 869 pv b0b5 c6c5 b5c5 i3i1 e1d2 a5b3 c5f5 f7e7 a3b5 a6a1 d1d0
+
+# 079
+position fen 9/9/4bk3/9/1PP6/6B2/9/9/4K4/5p2p w - - 0 53
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 425 nodes 10 nps 10000 tbhits 0 time 1 pv c5c6
+info depth 2 seldepth 2 multipv 1 score cp 346 nodes 31 nps 31000 tbhits 0 time 1 pv c5d5 f0g0
+info depth 3 seldepth 3 multipv 1 score cp 250 nodes 57 nps 57000 tbhits 0 time 1 pv c5c6 f0g0 c6b6
+info depth 4 seldepth 4 multipv 1 score cp 260 nodes 74 nps 74000 tbhits 0 time 1 pv c5c6 f0g0 c6b6
+info depth 5 seldepth 5 multipv 1 score cp 359 nodes 153 nps 153000 tbhits 0 time 1 pv c5d5 f0g0 d5d6 g0h0
+info depth 6 seldepth 6 multipv 1 score cp 320 nodes 417 nps 208500 tbhits 0 time 2 pv c5d5 i0h0 d5d6 e7g5 d6d7
+info depth 7 seldepth 7 multipv 1 score cp 304 nodes 701 nps 350500 tbhits 0 time 2 pv c5d5 f0g0 d5d6 g0h0 d6d7 e7g5 e1e2
+info depth 8 seldepth 11 multipv 1 score cp 326 nodes 828 nps 414000 tbhits 0 time 2 pv c5d5 f0g0 d5d6 g0h0 d6d7 e7g5 e1e2 f7f8
+info depth 9 seldepth 11 multipv 1 score cp 354 nodes 1101 nps 367000 tbhits 0 time 3 pv c5d5 f0g0 d5d6 g0h0 d6d7 e7g5 b5c5
+info depth 10 seldepth 11 multipv 1 score cp 400 nodes 2243 nps 560750 tbhits 0 time 4 pv c5d5 f0g0 d5d6 g0h0 d6e6 e7g9 e1e2
+bestmove c5d5 score cp 400 wdl 1000 0 0 pv c5d5 f0g0 d5d6 g0h0 d6e6 e7g9 e1e2
+
+# 080
+position fen 9/4k4/3r5/p8/2p3b1p/9/P3P3P/1R2B4/2C2K3/9 w - - 4 46
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 528 nodes 95 nps 95000 tbhits 0 time 1 pv f1e1
+info depth 2 seldepth 2 multipv 1 score cp 579 nodes 143 nps 143000 tbhits 0 time 1 pv f1e1 d7d0
+info depth 3 seldepth 3 multipv 1 score cp 561 nodes 198 nps 198000 tbhits 0 time 1 pv f1e1 d7d0 c1d1
+info depth 4 seldepth 4 multipv 1 score cp 585 nodes 251 nps 125500 tbhits 0 time 2 pv f1e1 d7d0
+info depth 5 seldepth 5 multipv 1 score cp 496 nodes 634 nps 317000 tbhits 0 time 2 pv f1e1 d7d3 e3e4 d3a3 c1d1 a3i3
+info depth 6 seldepth 6 multipv 1 score cp 496 nodes 812 nps 406000 tbhits 0 time 2 pv f1e1 d7d3 e3e4 d3a3 c1d1 a3i3
+info depth 7 seldepth 7 multipv 1 score cp 499 nodes 1785 nps 446250 tbhits 0 time 4 pv c1c0 d7d1 f1f0 d1d0 f0f1 d0g0
+info depth 8 seldepth 11 multipv 1 score cp 515 nodes 3443 nps 491857 tbhits 0 time 7 pv f1e1 d7d3 e3e4 d3i3 e4e5 i3e3
+info depth 9 seldepth 12 multipv 1 score cp 382 nodes 17675 nps 589166 tbhits 0 time 30 pv b2b8 e8e9 f1e1 d7d3 e3e4 c5c4 e4e5 d3e3 b8b9 e9e8
+info depth 10 seldepth 14 multipv 1 score cp 425 nodes 26134 nps 568130 tbhits 0 time 46 pv b2c2 d7d1 f1f0 d1d0 f0f1
+bestmove b2c2 score cp 425 wdl 1000 0 0 pv b2c2 d7d1 f1f0 d1d0 f0f1
+
+# 081
+position fen 1n2k4/4a4/9/7Cp/4p4/3c5/9/4KA2N/9/2B6 w - - 1 37
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -407 nodes 36 nps 36000 tbhits 0 time 1 pv i2g3
+info depth 2 seldepth 2 multipv 1 score cp -305 nodes 65 nps 65000 tbhits 0 time 1 pv i2g3 e8f7
+info depth 3 seldepth 3 multipv 1 score cp -410 nodes 148 nps 74000 tbhits 0 time 2 pv h6e6 e8f7 i2h4
+info depth 4 seldepth 4 multipv 1 score cp -371 nodes 193 nps 96500 tbhits 0 time 2 pv h6e6 e8d7 i2h4
+info depth 5 seldepth 5 multipv 1 score cp -369 nodes 389 nps 194500 tbhits 0 time 2 pv i2h4 d4d6 h4f3 d6e6 e2d2
+info depth 6 seldepth 6 multipv 1 score cp -344 nodes 593 nps 296500 tbhits 0 time 2 pv i2h4 d4d6 h6h8 b9c7 h4i6 d6e6 e2d2
+info depth 7 seldepth 7 multipv 1 score cp -344 nodes 886 nps 295333 tbhits 0 time 3 pv i2h4 d4d6 h6h8 b9c7 h4i6 d6e6 e2d2
+info depth 8 seldepth 10 multipv 1 score cp -373 nodes 2915 nps 416428 tbhits 0 time 7 pv h6h9 b9c7 i2h4 d4d6 h4i6 d6e6 e2d2 c7b5
+info depth 9 seldepth 13 multipv 1 score cp -348 nodes 7833 nps 522200 tbhits 0 time 15 pv h6h0 d4d7 i2h4 d7e7 e2d2
+info depth 10 seldepth 10 multipv 1 score cp -280 nodes 16073 nps 554241 tbhits 0 time 29 pv h6h1 d4d6 i2h4 e9d9 e2e1 d6e6 e1f1
+bestmove h6h1 score cp -280 wdl 0 5 995 pv h6h1 d4d6 i2h4 e9d9 e2e1 d6e6 e1f1
+
+# 082
+position fen 4k4/9/4b4/9/4n1b2/2B6/P3c2p1/2R2A3/9/4KA3 w - - 2 49
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 207 nodes 16 nps 8000 tbhits 0 time 2 pv c2c3
+info depth 2 seldepth 2 multipv 1 score cp 737 nodes 29 nps 14500 tbhits 0 time 2 pv c2c3 e3e1 f0e1
+info depth 3 seldepth 3 multipv 1 score cp 271 nodes 59 nps 29500 tbhits 0 time 2 pv c2c3 e3d3 f0e1
+info depth 4 seldepth 4 multipv 1 score cp 249 nodes 140 nps 70000 tbhits 0 time 2 pv c2c3 e3e4 c3h3 e5c4
+info depth 5 seldepth 5 multipv 1 score cp 278 nodes 235 nps 117500 tbhits 0 time 2 pv c2c3 e3e4 c4a2
+info depth 6 seldepth 6 multipv 1 score cp 276 nodes 360 nps 180000 tbhits 0 time 2 pv c2c3 e3e4 c4a2 e4f4 c3h3
+info depth 7 seldepth 7 multipv 1 score cp 213 nodes 829 nps 276333 tbhits 0 time 3 pv c2c3 e3e4 c3h3 e5c4 h3h4 c4d2 e0e1
+info depth 8 seldepth 11 multipv 1 score cp 228 nodes 1412 nps 353000 tbhits 0 time 4 pv c2c3 e3e4 c4a2 e5d7 a3a4 d7c5 a4a5 e4e5
+info depth 9 seldepth 11 multipv 1 score cp 246 nodes 2398 nps 399666 tbhits 0 time 6 pv a3a4 e5d3 a4a5 e3e5 a5b5 e5e6
+info depth 10 seldepth 10 multipv 1 score cp 251 nodes 4315 nps 479444 tbhits 0 time 9 pv a3a4 e5d3 c2d2 d3c5 a4a5 h3g3 a5b5 c5e4
+bestmove a3a4 score cp 251 wdl 987 13 0 pv a3a4 e5d3 c2d2 d3c5 a4a5 h3g3 a5b5 c5e4
+
+# 083
+position fen 2b2a3/9/5k3/3P1r3/9/P6p1/9/9/4K4/9 w - - 0 45
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1078 nodes 31 nps 31000 tbhits 0 time 1 pv e1e2 f6d6
+info depth 2 seldepth 2 multipv 1 score cp -1078 nodes 40 nps 40000 tbhits 0 time 1 pv e1e2 f6d6
+info depth 3 seldepth 3 multipv 1 score cp -1118 nodes 124 nps 62000 tbhits 0 time 2 pv d6d7 f6e6 e1d1 e6d6 d1e1
+info depth 4 seldepth 4 multipv 1 score cp -1118 nodes 288 nps 144000 tbhits 0 time 2 pv d6d7 f6e6 e1d1
+info depth 5 seldepth 5 multipv 1 score cp -1118 nodes 336 nps 168000 tbhits 0 time 2 pv d6d7 f6e6 e1d1 e6d6 d1e1 d6d7
+info depth 6 seldepth 6 multipv 1 score cp -1118 nodes 388 nps 194000 tbhits 0 time 2 pv d6d7 f6e6 e1d1 e6d6 d1e1 d6d7
+info depth 7 seldepth 7 multipv 1 score cp -1149 nodes 623 nps 311500 tbhits 0 time 2 pv d6d7 f6e6 e1d1 f7f8 d1d2 e6d6 d2e2
+info depth 8 seldepth 10 multipv 1 score cp -1247 nodes 1655 nps 413750 tbhits 0 time 4 pv d6d7 f6e6 e1d1 e6d6 d1e1 d6d7 a4a5 d7d6 e1e0
+info depth 9 seldepth 13 multipv 1 score cp -1146 nodes 2140 nps 535000 tbhits 0 time 4 pv d6d7 f6e6 e1d1 f7f8 d7d8 e6d6 d1e1
+info depth 10 seldepth 13 multipv 1 score cp -1191 nodes 2909 nps 581800 tbhits 0 time 5 pv d6d7 f6e6 e1d1 f7f8 d7d8 e6d6 d1e1 d6d8 a4a5 d8d6 e1e0 d6d5 a5a6
+bestmove d6d7 score cp -1191 wdl 0 0 1000 pv d6d7 f6e6 e1d1 f7f8 d7d8 e6d6 d1e1 d6d8 a4a5 d8d6 e1e0 d6d5 a5a6
+
+# 084
+position fen 3k4C/1c1n5/3a5/9/3Np4/9/9/B4A3/3K5/9 w - - 35 60
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -20 nodes 30 nps 30000 tbhits 0 time 1 pv d5b6
+info depth 2 seldepth 2 multipv 1 score cp 8 nodes 60 nps 60000 tbhits 0 time 1 pv d5b6 d7e8
+info depth 3 seldepth 3 multipv 1 score cp -34 nodes 194 nps 97000 tbhits 0 time 2 pv d5e7 d9e9 e7g6
+info depth 4 seldepth 4 multipv 1 score cp -14 nodes 237 nps 118500 tbhits 0 time 2 pv d5e7 d9e9 e7g6
+info depth 5 seldepth 5 multipv 1 score cp 539 nodes 406 nps 203000 tbhits 0 time 2 pv d5c7 d9e9 c7a6
+info depth 6 seldepth 6 multipv 1 score cp -26 nodes 1163 nps 387666 tbhits 0 time 3 pv d5c7 d9e9 i9i0 d8f7 i0e0 e9f9
+info depth 7 seldepth 7 multipv 1 score cp -15 nodes 1408 nps 352000 tbhits 0 time 4 pv d5c7 d9e9 c7a6 b8b1 i9i0 b1a1
+info depth 8 seldepth 9 multipv 1 score cp -17 nodes 3247 nps 463857 tbhits 0 time 7 pv d5c7 d9e9 c7a6 b8b0 i9i0 b0h0 i0i1 d8f7 i1e1 d7e8
+info depth 9 seldepth 13 multipv 1 score cp -54 nodes 13159 nps 548291 tbhits 0 time 24 pv d5e7 d9e9 i9i6 e5e4 i6e6 d7e8 e6e5 e9f9
+info depth 10 seldepth 12 multipv 1 score cp -31 nodes 14154 nps 544384 tbhits 0 time 26 pv d5e7 d9e9 i9i6 e5e4 i6e6 d7e8 e7c6 d8e6 c6b8
+bestmove d5e7 score cp -31 wdl 12 914 74 pv d5e7 d9e9 i9i6 e5e4 i6e6 d7e8 e7c6 d8e6 c6b8
+
+# 085
+position fen 9/4ak3/R8/8N/9/9/4P4/3C5/p8/3K2B2 w - - 1 36
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1453 nodes 48 nps 48000 tbhits 0 time 1 pv a7a5
+info depth 2 seldepth 2 multipv 1 score cp 1609 nodes 195 nps 195000 tbhits 0 time 1 pv d2e2 e8d9 a7a1
+info depth 3 seldepth 3 multipv 1 score cp 1609 nodes 308 nps 154000 tbhits 0 time 2 pv d2e2 e8d9 a7a1
+info depth 4 seldepth 4 multipv 1 score cp 1633 nodes 840 nps 420000 tbhits 0 time 2 pv a7a1 e8d7
+info depth 5 seldepth 5 multipv 1 score mate 5 nodes 1464 nps 488000 tbhits 0 time 3 pv a7a1 e8f7 d2e2
+info depth 6 seldepth 6 multipv 1 score mate 5 nodes 1588 nps 529333 tbhits 0 time 3 pv a7a1 e8f7 d2e2 f7e8 i6h8 e8f7 a1a8 f7e8 a8e8
+info depth 7 seldepth 7 multipv 1 score mate 5 nodes 1722 nps 574000 tbhits 0 time 3 pv a7a1 e8f7 d2e2 f7e8 i6h8 e8f7 a1a8 f7e8
+info depth 8 seldepth 8 multipv 1 score mate 5 nodes 1852 nps 617333 tbhits 0 time 3 pv a7a1 e8f7 d2e2 f7e8 i6h8 e8f7 a1a8 f7e8
+info depth 9 seldepth 9 multipv 1 score mate 5 nodes 2006 nps 501500 tbhits 0 time 4 pv a7a1 e8f7 d2e2 f7e8 i6h8 e8f7 a1a8 f7e8 a8e8
+info depth 10 seldepth 10 multipv 1 score mate 5 nodes 2159 nps 539750 tbhits 0 time 4 pv a7a1 e8f7 d2e2 f7e8 i6h8 e8f7 a1a8 f7e8 a8e8
+bestmove a7a1 score mate 5 wdl 1000 0 0 pv a7a1 e8f7 d2e2 f7e8 i6h8 e8f7 a1a8 f7e8 a8e8
+
+# 086
+position fen 3ak4/8C/5a2b/2p6/2b3P2/9/P8/5K3/9/5A1p1 b - - 4 40
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -19 nodes 10 nps 10000 tbhits 0 time 1 pv i7g5
+info depth 2 seldepth 2 multipv 1 score cp -23 nodes 23 nps 23000 tbhits 0 time 1 pv i7g5 f0e1
+info depth 3 seldepth 3 multipv 1 score cp -13 nodes 53 nps 53000 tbhits 0 time 1 pv i7g5 i8i3 c5a7
+info depth 4 seldepth 4 multipv 1 score cp -17 nodes 140 nps 140000 tbhits 0 time 1 pv i7g5 i8b8 c5a7 b8b0
+info depth 5 seldepth 5 multipv 1 score cp -24 nodes 408 nps 408000 tbhits 0 time 1 pv i7g5 f2f1 e9f9 i8i5 c5a7
+info depth 6 seldepth 6 multipv 1 score cp -19 nodes 713 nps 356500 tbhits 0 time 2 pv i7g5 i8a8 c5a7 a8g8 g5e7 g8d8
+info depth 7 seldepth 7 multipv 1 score cp -24 nodes 1232 nps 410666 tbhits 0 time 3 pv i7g5 f2f1 c5a7 i8b8 e9e8 b8b6 c6c5
+info depth 8 seldepth 9 multipv 1 score cp -21 nodes 3320 nps 553333 tbhits 0 time 6 pv i7g5 i8b8 c5a7 b8b0 h0i0 f0e1 d9e8 f2f1
+info depth 9 seldepth 9 multipv 1 score cp -19 nodes 9752 nps 609500 tbhits 0 time 16 pv i7g5 f2f1 d9e8 a3a4 c5e7 a4a5 e8f9 i8i2 f9e8
+info depth 10 seldepth 11 multipv 1 score cp -20 nodes 14810 nps 617083 tbhits 0 time 24 pv i7g5 f2f1 d9e8 a3a4 c5e7 i8i2 c6c5 a4a5 c5c4 i2f2 c4b4 f2f4
+bestmove i7g5 score cp -20 wdl 13 940 47 pv i7g5 f2f1 d9e8 a3a4 c5e7 i8i2 c6c5 a4a5 c5c4 i2f2 c4b4 f2f4
+
+# 087
+position fen cn2k4/4a4/9/9/4p3C/9/9/3K1A3/6N2/2B6 b - - 0 42
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 239 nodes 22 nps 22000 tbhits 0 time 1 pv b9c7
+info depth 2 seldepth 2 multipv 1 score cp 214 nodes 42 nps 42000 tbhits 0 time 1 pv b9c7 i5i0
+info depth 3 seldepth 3 multipv 1 score cp 376 nodes 73 nps 73000 tbhits 0 time 1 pv b9c7 i5i0 e5e4
+info depth 4 seldepth 4 multipv 1 score cp 293 nodes 153 nps 153000 tbhits 0 time 1 pv b9c7 i5i0 e5e4 i0e0
+info depth 5 seldepth 5 multipv 1 score cp 304 nodes 346 nps 346000 tbhits 0 time 1 pv b9c7 d2d1 e5e4 g1h3 c7d5
+info depth 6 seldepth 6 multipv 1 score cp 279 nodes 469 nps 234500 tbhits 0 time 2 pv b9c7 d2d1 e5e4 i5e5 e8d7 g1h3
+info depth 7 seldepth 7 multipv 1 score cp 322 nodes 580 nps 290000 tbhits 0 time 2 pv b9c7 d2d1 e5e4 i5e5 e8d7
+info depth 8 seldepth 9 multipv 1 score cp 218 nodes 2584 nps 516800 tbhits 0 time 5 pv b9c7 d2d1 c7e6 g1h3 e5e4 d1d0 e9f9 d0e0 e6c5
+info depth 9 seldepth 13 multipv 1 score cp 224 nodes 4892 nps 489200 tbhits 0 time 10 pv b9c7 d2d1 e5e4 g1h3 e4e3 d1d0 c7d5 h3g5
+info depth 10 seldepth 12 multipv 1 score cp 253 nodes 8445 nps 527812 tbhits 0 time 16 pv b9c7 d2d1 a9c9 g1f3 e5e4 f3g5 e4e3
+bestmove b9c7 score cp 253 wdl 989 11 0 pv b9c7 d2d1 a9c9 g1f3 e5e4 f3g5 e4e3
+
+# 088
+position fen 3k1a3/7r1/9/9/9/P8/3c5/4BA3/9/3K2R2 b - - 28 57
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 169 nodes 28 nps 28000 tbhits 0 time 1 pv h8d8
+info depth 2 seldepth 2 multipv 1 score cp 287 nodes 59 nps 59000 tbhits 0 time 1 pv h8d8 g0e0
+info depth 3 seldepth 3 multipv 1 score cp 305 nodes 126 nps 126000 tbhits 0 time 1 pv h8h4 g0g2 h4a4
+info depth 4 seldepth 4 multipv 1 score cp 81 nodes 803 nps 401500 tbhits 0 time 2 pv h8h6 g0g4 h6d6 g4c4
+info depth 5 seldepth 5 multipv 1 score cp 79 nodes 1591 nps 397750 tbhits 0 time 4 pv h8h5 g0g9 d9e9 g9g4 h5d5
+info depth 6 seldepth 6 multipv 1 score cp 113 nodes 2222 nps 444400 tbhits 0 time 5 pv h8d8 d0e0 d3e3 e2g4
+info depth 7 seldepth 7 multipv 1 score cp 881 nodes 2327 nps 465400 tbhits 0 time 5 pv h8d8 d0e0 d3e3 e2c0 d8d0 e0e1 d0g0
+info depth 8 seldepth 8 multipv 1 score cp 1167 nodes 2410 nps 482000 tbhits 0 time 5 pv h8d8 d0e0 d3e3 e2c0 d8d0 e0e1 d0g0
+info depth 9 seldepth 11 multipv 1 score cp 1135 nodes 2988 nps 498000 tbhits 0 time 6 pv h8d8 d0e0 d3e3 e2c4 d8d0 e0e1 d0g0 c4a2 g0d0 e1f1 d0d1 f1f0
+info depth 10 seldepth 14 multipv 1 score cp 1150 nodes 5264 nps 584888 tbhits 0 time 9 pv h8d8 d0e0 d3e3 e2c4 d8d0 e0e1 d0g0 c4a2 g0g4 e1f1
+bestmove h8d8 score cp 1150 wdl 1000 0 0 pv h8d8 d0e0 d3e3 e2c4 d8d0 e0e1 d0g0 c4a2 g0g4 e1f1
+
+# 089
+position fen 5k3/9/9/6p2/2C1p4/R1P2nB2/6P1R/9/2N6/2BAKA3 b - - 4 26
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1388 nodes 18 nps 18000 tbhits 0 time 1 pv e5e4
+info depth 2 seldepth 2 multipv 1 score cp -1363 nodes 34 nps 34000 tbhits 0 time 1 pv f4g2 i3i2
+info depth 3 seldepth 3 multipv 1 score cp -1523 nodes 105 nps 105000 tbhits 0 time 1 pv g6g5 c5g5 e5e4
+info depth 4 seldepth 4 multipv 1 score cp -1374 nodes 524 nps 262000 tbhits 0 time 2 pv f4g2 i3i5 e5e4
+info depth 5 seldepth 5 multipv 1 score mate -3 nodes 1359 nps 453000 tbhits 0 time 3 pv f4g2 i3i9 f9f8 i9i8 f8f7
+info depth 6 seldepth 6 multipv 1 score mate -3 nodes 1486 nps 495333 tbhits 0 time 3 pv f4g2 i3i9 f9f8 i9i8 f8f7 a4a7
+info depth 7 seldepth 7 multipv 1 score mate -3 nodes 1599 nps 533000 tbhits 0 time 3 pv f4g2 i3i9 f9f8 i9i8 f8f7 a4a7
+info depth 8 seldepth 7 multipv 1 score mate -3 nodes 1710 nps 570000 tbhits 0 time 3 pv f4g2 i3i9 f9f8 i9i8 f8f7 a4a7
+info depth 9 seldepth 7 multipv 1 score mate -3 nodes 1832 nps 610666 tbhits 0 time 3 pv f4g2 i3i9 f9f8 i9i8 f8f7 a4a7
+info depth 10 seldepth 7 multipv 1 score mate -3 nodes 2004 nps 501000 tbhits 0 time 4 pv g6g5 a4a9 f9f8 i3i8 f8f7 a9a7
+bestmove g6g5 score mate -3 wdl 0 0 1000 pv g6g5 a4a9 f9f8 i3i8 f8f7 a9a7
+
+# 090
+position fen 9/5k3/9/9/4p1C2/R1P2nB2/6P2/9/2N5R/2BAKA3 b - - 2 28
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1535 nodes 33 nps 33000 tbhits 0 time 1 pv f4g2 i1f1 f8e8
+info depth 2 seldepth 2 multipv 1 score cp -1535 nodes 48 nps 48000 tbhits 0 time 1 pv f4g2 i1f1 f8e8
+info depth 3 seldepth 3 multipv 1 score cp -1604 nodes 282 nps 141000 tbhits 0 time 2 pv e5e4 i1e1 f4g2 e1e4 g2f0
+info depth 4 seldepth 4 multipv 1 score cp -1590 nodes 470 nps 235000 tbhits 0 time 2 pv f4g6 i1i8 f8f7 a4a9
+info depth 5 seldepth 5 multipv 1 score cp -1868 nodes 714 nps 357000 tbhits 0 time 2 pv f4g6 i1i8 f8f7 a4a7 g6e7
+info depth 6 seldepth 6 multipv 1 score cp -1868 nodes 778 nps 389000 tbhits 0 time 2 pv f4g6 i1i8 f8f7 a4a7 g6e7 i8i7 f7f8 a7e7
+info depth 7 seldepth 7 multipv 1 score cp -1868 nodes 903 nps 451500 tbhits 0 time 2 pv f4g6 i1i8 f8f7 a4a7 g6e7 i8i7 f7f8
+info depth 8 seldepth 11 multipv 1 score mate -5 nodes 1253 nps 417666 tbhits 0 time 3 pv f4g6 i1i8 f8f7 a4a7 g6e7 i8i7 f7f8 a7e7 e5e4 i7f7
+info depth 9 seldepth 11 multipv 1 score mate -5 nodes 1385 nps 461666 tbhits 0 time 3 pv f4g6 i1i8 f8f7 a4a7 g6e7 i8i7 f7f8 a7e7 e5e4 i7f7
+info depth 10 seldepth 11 multipv 1 score mate -5 nodes 1609 nps 536333 tbhits 0 time 3 pv f4g6 i1i8 f8f7 a4a7 g6e7 i8i7 f7f8 a7e7 e5e4 i7f7
+bestmove f4g6 score mate -5 wdl 0 0 1000 pv f4g6 i1i8 f8f7 a4a7 g6e7 i8i7 f7f8 a7e7 e5e4 i7f7
+
+# 091
+position fen 2b2a3/9/3r1k3/2P6/p5P1p/9/P8/3R5/9/1R1K1A3 b - - 6 37
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -226 nodes 19 nps 19000 tbhits 0 time 1 pv d7d2 d0e0
+info depth 2 seldepth 2 multipv 1 score cp -124 nodes 41 nps 41000 tbhits 0 time 1 pv d7d2 d0e0 d2e2 e0d0
+info depth 3 seldepth 3 multipv 1 score cp -124 nodes 63 nps 63000 tbhits 0 time 1 pv d7d2 d0e0 d2e2 e0d0
+info depth 4 seldepth 4 multipv 1 score cp -124 nodes 88 nps 88000 tbhits 0 time 1 pv d7d2 d0e0 d2e2 e0d0
+info depth 5 seldepth 5 multipv 1 score cp -332 nodes 356 nps 178000 tbhits 0 time 2 pv d7d2 d0e0 d2e2 e0d0 e2f2 b0b7 f7f8
+info depth 6 seldepth 6 multipv 1 score cp -235 nodes 418 nps 209000 tbhits 0 time 2 pv d7d2 d0e0 d2e2 e0d0 e2e5 b0b7 f7f8
+info depth 7 seldepth 11 multipv 1 score cp -222 nodes 1387 nps 346750 tbhits 0 time 4 pv d7d2 d0e0 d2e2 e0d0 e2e5 b0b7 f7f8
+info depth 8 seldepth 11 multipv 1 score cp -104 nodes 2004 nps 400800 tbhits 0 time 5 pv d7d2 d0e0 d2e2 e0d0
+info depth 9 seldepth 16 multipv 1 score cp -300 nodes 14528 nps 605333 tbhits 0 time 24 pv d7d2 d0e0 d2e2 f0e1 f7e7 b0b5 e2e1 e0f0 i5i4 b5f5 i4h4 c6d6 e1e4 g5g6 h4g4 f5f9 e4f4 f9f4 g4f4
+info depth 10 seldepth 20 multipv 1 score cp -215 nodes 17739 nps 611689 tbhits 0 time 29 pv d7d2 d0e0 d2e2 f0e1 f7e7 b0b5 e2e1 e0f0
+bestmove d7d2 score cp -215 wdl 0 37 963 pv d7d2 d0e0 d2e2 f0e1 f7e7 b0b5 e2e1 e0f0
+
+# 092
+position fen 7P1/1n2a4/3k5/2N6/8P/5N3/9/3A1A3/5K2R/6B2 b - - 2 62
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1122 nodes 11 nps 11000 tbhits 0 time 1 pv b8c6
+info depth 2 seldepth 2 multipv 1 score cp -1129 nodes 21 nps 21000 tbhits 0 time 1 pv b8c6 i1h1
+info depth 3 seldepth 3 multipv 1 score cp -1121 nodes 46 nps 46000 tbhits 0 time 1 pv b8c6 i1h1 e8d9
+info depth 4 seldepth 4 multipv 1 score cp -1113 nodes 105 nps 105000 tbhits 0 time 1 pv b8c6 i1h1 c6e5 h1h0
+info depth 5 seldepth 5 multipv 1 score cp -1124 nodes 420 nps 210000 tbhits 0 time 2 pv b8c6 f1f0 c6b8 i1c1 b8a6
+info depth 6 seldepth 6 multipv 1 score cp -1090 nodes 546 nps 273000 tbhits 0 time 2 pv b8c6 f1f0 c6a5 i1c1
+info depth 7 seldepth 7 multipv 1 score cp -1093 nodes 919 nps 306333 tbhits 0 time 3 pv b8c6 f1f0 e8d9 f4d3 c6e7 i1e1 e7f5
+info depth 8 seldepth 10 multipv 1 score cp -1072 nodes 3552 nps 444000 tbhits 0 time 8 pv b8c6 f1f0 e8d9 f4d3 c6e7 i1e1
+info depth 9 seldepth 11 multipv 1 score cp -1086 nodes 8873 nps 521941 tbhits 0 time 17 pv b8c6 f1f0 c6e5 i1e1 e5c4 e1e8 c4d2 e8e1
+info depth 10 seldepth 13 multipv 1 score cp -1141 nodes 27633 nps 575687 tbhits 0 time 48 pv b8c6 i1i3 c6e5 f1e1 d7d8 i3e3 e5c4 f4e6 d8d9 e6c7 d9e9 e3e8 e9f9
+bestmove b8c6 score cp -1141 wdl 0 0 1000 pv b8c6 i1i3 c6e5 f1e1 d7d8 i3e3 e5c4 f4e6 d8d9 e6c7 d9e9 e3e8 e9f9
+
+# 093
+position fen 3R2b2/5k3/9/9/P1PR2b2/9/9/4B4/6p2/4KA2p b - - 9 45
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1103 nodes 83 nps 83000 tbhits 0 time 1 pv g9i7
+info depth 2 seldepth 2 multipv 1 score cp -1124 nodes 97 nps 97000 tbhits 0 time 1 pv g9i7 d5d3
+info depth 3 seldepth 3 multipv 1 score cp -1236 nodes 265 nps 132500 tbhits 0 time 2 pv g9i7 d5d1 g5e7 d9d8 f8f7 d1g1
+info depth 4 seldepth 4 multipv 1 score cp -1236 nodes 346 nps 173000 tbhits 0 time 2 pv g9i7 d5d1 g5e7 d9d8 f8f7
+info depth 5 seldepth 5 multipv 1 score cp -1361 nodes 1446 nps 482000 tbhits 0 time 3 pv g1f1 d5d8 f8f7 d9g9 f1f0 e0e1
+info depth 6 seldepth 6 multipv 1 score cp -1361 nodes 1714 nps 428500 tbhits 0 time 4 pv g1f1 d5d8 f8f7 d9g9 f1f0 e0e1
+info depth 7 seldepth 7 multipv 1 score mate -4 nodes 2594 nps 518800 tbhits 0 time 5 pv g1f1 d5d8 f8f7 d9g9 f1f0 e0e1 i0h0
+info depth 8 seldepth 9 multipv 1 score mate -4 nodes 2892 nps 578400 tbhits 0 time 5 pv g1f1 d5d8 f8f7 d9g9 f1f0 e0e1 i0h0 g9g7
+info depth 9 seldepth 9 multipv 1 score mate -4 nodes 3125 nps 625000 tbhits 0 time 5 pv g1f1 d5d8 f8f7 d9g9 f1f0 e0e1 i0h0 g9g7
+info depth 10 seldepth 9 multipv 1 score mate -4 nodes 3345 nps 557500 tbhits 0 time 6 pv g1f1 d5d8 f8f7 d9g9 f1f0 e0e1 i0h0 g9g7
+bestmove g1f1 score mate -4 wdl 0 0 1000 pv g1f1 d5d8 f8f7 d9g9 f1f0 e0e1 i0h0 g9g7
+
+# 094
+position fen 3k1nb2/9/2C6/6p2/2b6/9/P3c1P2/5AR2/9/2B1KAr2 b - - 1 24
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 1162 nodes 29 nps 29000 tbhits 0 time 1 pv g0g2
+info depth 2 seldepth 2 multipv 1 score cp 1158 nodes 62 nps 62000 tbhits 0 time 1 pv g0g2 c7c6 g2g3
+info depth 3 seldepth 3 multipv 1 score cp 1091 nodes 99 nps 99000 tbhits 0 time 1 pv g0g2 c7b7 g2g3
+info depth 4 seldepth 4 multipv 1 score cp 1113 nodes 166 nps 166000 tbhits 0 time 1 pv g0g2 c7d7 g2f2
+info depth 5 seldepth 5 multipv 1 score cp 1142 nodes 269 nps 269000 tbhits 0 time 1 pv g0g2 c7d7 d9e9 d7d1
+info depth 6 seldepth 6 multipv 1 score cp 1147 nodes 569 nps 284500 tbhits 0 time 2 pv g0g2 c7d7 f9g7 d7d0 g2f2 a3a4
+info depth 7 seldepth 7 multipv 1 score cp 1167 nodes 687 nps 343500 tbhits 0 time 2 pv g0g2 c7d7 f9g7 d7d0 g2f2 a3a4
+info depth 8 seldepth 8 multipv 1 score cp 1189 nodes 2086 nps 521500 tbhits 0 time 4 pv g0g2 g3g4 f9g7 c7b7 g2f2 g4g5
+info depth 9 seldepth 10 multipv 1 score cp 1152 nodes 11106 nps 555300 tbhits 0 time 20 pv g0g2 c7c6 f9e7 c6d6 d9d8 e0d0 g2f2 f0e1 f2c2
+info depth 10 seldepth 13 multipv 1 score cp 1166 nodes 21387 nps 548384 tbhits 0 time 39 pv g0g2 g3g4 g2f2 a3a4 f2d2 c7f7 e3e8 f7c7 f9e7 f0e1
+bestmove g0g2 score cp 1166 wdl 1000 0 0 pv g0g2 g3g4 g2f2 a3a4 f2d2 c7f7 e3e8 f7c7 f9e7 f0e1
+
+# 095
+position fen 5k3/9/3a5/8C/6b2/P1PC2B2/9/B4A3/3K5/7p1 b - - 22 65
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -747 nodes 7 nps 3500 tbhits 0 time 2 pv f9e9
+info depth 2 seldepth 2 multipv 1 score cp -778 nodes 21 nps 10500 tbhits 0 time 2 pv f9e9 d4d2
+info depth 3 seldepth 3 multipv 1 score cp -738 nodes 121 nps 60500 tbhits 0 time 2 pv d7e8 d4d2 f9e9
+info depth 4 seldepth 4 multipv 1 score cp -781 nodes 404 nps 202000 tbhits 0 time 2 pv f9e9 c4c5 h0i0 d4d2
+info depth 5 seldepth 5 multipv 1 score cp -770 nodes 513 nps 256500 tbhits 0 time 2 pv f9e9 c4c5 g5i7 c5d5
+info depth 6 seldepth 6 multipv 1 score cp -753 nodes 1661 nps 415250 tbhits 0 time 4 pv f9f8 c4c5 f8f7 d4d2
+info depth 7 seldepth 7 multipv 1 score cp -775 nodes 3247 nps 463857 tbhits 0 time 7 pv g5i7 d4e4 f9e9 c4c5 h0i0 e4e1 i7g9
+info depth 8 seldepth 10 multipv 1 score cp -768 nodes 5703 nps 518454 tbhits 0 time 11 pv g5i7 c4c5 f9f8 c5d5 d7e8 i6f6 i7g9 d4e4
+info depth 9 seldepth 12 multipv 1 score cp -791 nodes 18180 nps 586451 tbhits 0 time 31 pv d7e8 i6i1 g5i7 c4c5 e8d7 c5c6 d7e8 d4e4 e8d7
+info depth 10 seldepth 14 multipv 1 score cp -775 nodes 27351 nps 525980 tbhits 0 time 52 pv h0g0 c4c5 f9e9 d4e4 e9f9 g4e2 g0h0 c5c6
+bestmove h0g0 score cp -775 wdl 0 0 1000 pv h0g0 c4c5 f9e9 d4e4 e9f9 g4e2 g0h0 c5c6
+
+# 096
+position fen 9/4k4/3a1a2b/9/2b6/9/9/3A5/9/3K3p1 b - - 5 66
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp 12 nodes 10 nps 10000 tbhits 0 time 1 pv h0g0
+info depth 2 seldepth 2 multipv 1 score cp 2 nodes 34 nps 34000 tbhits 0 time 1 pv e8f8 d0d1
+info depth 3 seldepth 3 multipv 1 score cp 11 nodes 116 nps 116000 tbhits 0 time 1 pv i7g5 d0d1 h0g0
+info depth 4 seldepth 4 multipv 1 score cp 3 nodes 247 nps 247000 tbhits 0 time 1 pv c5a7 d0d1 h0g0 d2e1
+info depth 5 seldepth 5 multipv 1 score cp 10 nodes 524 nps 262000 tbhits 0 time 2 pv e8e7 d0d1 d7e8 d1d0 e8d9
+info depth 6 seldepth 6 multipv 1 score cp 10 nodes 1128 nps 564000 tbhits 0 time 2 pv e8d8 d2e1 h0g0 e1d2 d7e8 d0d1
+info depth 7 seldepth 7 multipv 1 score cp 9 nodes 2050 nps 512500 tbhits 0 time 4 pv c5e7 d0d1 e7c9 d1d0 e8d8 d0d1 h0g0
+info depth 8 seldepth 8 multipv 1 score cp 8 nodes 3146 nps 629200 tbhits 0 time 5 pv c5e7 d2e1 h0g0 d0d1 e7c9 e1d0 e8d8 d0e1
+info depth 9 seldepth 10 multipv 1 score cp 7 nodes 6025 nps 753125 tbhits 0 time 8 pv i7g5 d2e1 e8e7 d0d1 h0i0 e1d0 d7e8 d0e1 e8d9 e1f0 f7e8
+info depth 10 seldepth 10 multipv 1 score cp 7 nodes 10559 nps 754214 tbhits 0 time 14 pv c5e7 d2e1 e7c9 d0d1 h0i0 d1d2 i7g5 e1f0 e8e7 d2d1 d7e8
+bestmove c5e7 score cp 7 wdl 41 932 27 pv c5e7 d2e1 e7c9 d0d1 h0i0 d1d2 i7g5 e1f0 e8e7 d2d1 d7e8
+
+# 097
+position fen 4k4/9/8b/8R/8P/2B1P4/P8/9/9/5K3 b - - 4 60
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1068 nodes 16 nps 16000 tbhits 0 time 1 pv i7g9
+info depth 2 seldepth 2 multipv 1 score cp -1112 nodes 27 nps 27000 tbhits 0 time 1 pv i7g9 i6d6
+info depth 3 seldepth 3 multipv 1 score cp -1028 nodes 75 nps 75000 tbhits 0 time 1 pv i7g9 i6a6 e9e8
+info depth 4 seldepth 4 multipv 1 score cp -1096 nodes 238 nps 238000 tbhits 0 time 1 pv i7g5 i6i9 e9e8 e4e5
+info depth 5 seldepth 5 multipv 1 score cp -1091 nodes 347 nps 347000 tbhits 0 time 1 pv i7g5 i6i9 e9e8 c4e2
+info depth 6 seldepth 6 multipv 1 score cp -906 nodes 431 nps 431000 tbhits 0 time 1 pv i7g5 i6i9 e9e8 i9i8 e8e7
+info depth 7 seldepth 7 multipv 1 score cp -1053 nodes 664 nps 332000 tbhits 0 time 2 pv i7g5 i6i9 e9e8 i9i8 e8e7 e4e5 e7d7
+info depth 8 seldepth 11 multipv 1 score cp -1110 nodes 4238 nps 605428 tbhits 0 time 7 pv i7g5 i6e6 e9d9 i5i6 g5e7 e6e7 d9d8 e7a7 d8d9
+info depth 9 seldepth 11 multipv 1 score cp -1113 nodes 5239 nps 654875 tbhits 0 time 8 pv i7g5 i6e6 e9d9 i5i6 g5i7 i6i7 d9d8 i7i8 d8d9 i8h8 d9d8
+info depth 10 seldepth 15 multipv 1 score cp -1121 nodes 7356 nps 668727 tbhits 0 time 11 pv i7g5 i6e6 e9d9 i5i6 d9d8 e6e5 d8d7 e5g5 d7e7 g5g8 e7d7 g8a8 d7e7
+bestmove i7g5 score cp -1121 wdl 0 0 1000 pv i7g5 i6e6 e9d9 i5i6 d9d8 e6e5 d8d7 e5g5 d7e7 g5g8 e7d7 g8a8 d7e7
+
+# 098
+position fen 4k4/9/3a4b/7CC/9/P7p/2P6/B3B4/3KA4/9 b - - 0 54
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -921 nodes 9 nps 9000 tbhits 0 time 1 pv i4i3
+info depth 2 seldepth 2 multipv 1 score cp -921 nodes 20 nps 20000 tbhits 0 time 1 pv i4i3 e1d0
+info depth 3 seldepth 3 multipv 1 score cp -900 nodes 94 nps 94000 tbhits 0 time 1 pv i4i3 h6h0 i3h3
+info depth 4 seldepth 4 multipv 1 score cp -981 nodes 415 nps 415000 tbhits 0 time 1 pv e9d9 c3c4 i4i3 e2g4
+info depth 5 seldepth 5 multipv 1 score cp -975 nodes 642 nps 321000 tbhits 0 time 2 pv e9d9 h6h7 i4h4 c3c4
+info depth 6 seldepth 6 multipv 1 score cp -906 nodes 829 nps 414500 tbhits 0 time 2 pv e9d9 i6i5 d9e9
+info depth 7 seldepth 7 multipv 1 score cp -902 nodes 1786 nps 446500 tbhits 0 time 4 pv i4i3 c3c4 i3h3 c4c5 h3g3 e2g0 d7e8
+info depth 8 seldepth 10 multipv 1 score cp -939 nodes 5583 nps 558300 tbhits 0 time 10 pv i4i3 c3c4 e9f9 c4c5 i3h3 c5c6 h3h2 h6h9 h2h1
+info depth 9 seldepth 12 multipv 1 score cp -943 nodes 10675 nps 533750 tbhits 0 time 20 pv i4i3 c3c4 i3h3 c4c5 d7e8 e2g0 e8d7 c5c6 h3g3 g0i2
+info depth 10 seldepth 13 multipv 1 score cp -922 nodes 16526 nps 569862 tbhits 0 time 29 pv i4i3 c3c4 i3h3 c4c5 h3g3 c5c6 d7e8 c6c7 g3g2
+bestmove i4i3 score cp -922 wdl 0 0 1000 pv i4i3 c3c4 i3h3 c4c5 h3g3 c5c6 d7e8 c6c7 g3g2
+
+# 099
+position fen 4C4/9/4k3b/R8/8p/2B6/P3P3P/9/9/5K3 b - - 6 56
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1062 nodes 31 nps 31000 tbhits 0 time 1 pv i7g9
+info depth 2 seldepth 2 multipv 1 score cp -928 nodes 40 nps 40000 tbhits 0 time 1 pv i7g9 a6b6
+info depth 3 seldepth 3 multipv 1 score cp -1051 nodes 113 nps 113000 tbhits 0 time 1 pv i7g9 a6b6 e7e8
+info depth 4 seldepth 4 multipv 1 score cp -1127 nodes 244 nps 244000 tbhits 0 time 1 pv i7g5 a6i6 g5i7 i6i7 e7e8 i7i5
+info depth 5 seldepth 5 multipv 1 score cp -1128 nodes 468 nps 234000 tbhits 0 time 2 pv e7e8 a6i6 i7g9 i6i5 e8e9
+info depth 6 seldepth 6 multipv 1 score cp -1142 nodes 802 nps 401000 tbhits 0 time 2 pv e7e8 a6i6 i7g9 i6i5 g9e7 i5a5 e8e9
+info depth 7 seldepth 7 multipv 1 score cp -1167 nodes 1548 nps 516000 tbhits 0 time 3 pv e7e8 a6e6 e8d8 i3i4 d8d7 i4i5 d7d8 e6i6
+info depth 8 seldepth 11 multipv 1 score cp -1147 nodes 3098 nps 619600 tbhits 0 time 5 pv e7e8 a6e6 e8d8 i3i4 i7g9 i4i5 d8d9
+info depth 9 seldepth 14 multipv 1 score cp -1141 nodes 7336 nps 666909 tbhits 0 time 11 pv e7e8 a6e6 e8d8 i3i4 i7g9 i4i5 d8d9 e6g6 d9e9 g6d6 e9e8
+info depth 10 seldepth 14 multipv 1 score cp -1155 nodes 18457 nps 683592 tbhits 0 time 27 pv e7e8 a6e6 e8d8 i3i4 i7g9 e6i6 g9e7 i4i5 d8d9 i6e6 e7c5 a3a4
+bestmove e7e8 score cp -1155 wdl 0 0 1000 pv e7e8 a6e6 e8d8 i3i4 i7g9 e6i6 g9e7 i4i5 d8d9 i6e6 e7c5 a3a4
+
+# 100
+position fen 3ak4/4a4/1P2b4/2P5P/9/9/9/2R6/3K5/2BN5 b - - 8 62
+go depth 10
+info string NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled
+info depth 1 seldepth 1 multipv 1 score cp -1121 nodes 8 nps 8000 tbhits 0 time 1 pv e7g9
+info depth 2 seldepth 2 multipv 1 score cp -1071 nodes 20 nps 20000 tbhits 0 time 1 pv e7g9 c2c1
+info depth 3 seldepth 3 multipv 1 score cp -1092 nodes 129 nps 129000 tbhits 0 time 1 pv e9f9 c2a2 f9f8
+info depth 4 seldepth 4 multipv 1 score cp -1079 nodes 204 nps 204000 tbhits 0 time 1 pv e9f9 c2a2 f9f8
+info depth 5 seldepth 5 multipv 1 score cp -1068 nodes 415 nps 415000 tbhits 0 time 1 pv e9f9 c2a2 f9f8 a2f2 e8f7
+info depth 6 seldepth 6 multipv 1 score cp -1053 nodes 791 nps 395500 tbhits 0 time 2 pv e9f9 b7a7 f9e9 c2c1
+info depth 7 seldepth 7 multipv 1 score cp -1049 nodes 2214 nps 553500 tbhits 0 time 4 pv e9f9 c2f2 f9e9 b7b8 e8d7 b8b9
+info depth 8 seldepth 10 multipv 1 score cp -1048 nodes 4560 nps 570000 tbhits 0 time 8 pv e7c9 c2c5 c9e7 c5e5 e7c9 e5e6
+info depth 9 seldepth 11 multipv 1 score cp -1181 nodes 8539 nps 609928 tbhits 0 time 14 pv e9f9 c2f2 f9e9 b7b8 e8d7 f2f7 e7c5 f7d7 e9e8 b8c8 e8f8
+info depth 10 seldepth 15 multipv 1 score cp -1046 nodes 10127 nps 632937 tbhits 0 time 16 pv e9f9 c2f2 f9e9 b7b8 e7c9 b8b9
+bestmove e9f9 score cp -1046 wdl 0 0 1000 pv e9f9 c2f2 f9e9 b7b8 e7c9 b8b9

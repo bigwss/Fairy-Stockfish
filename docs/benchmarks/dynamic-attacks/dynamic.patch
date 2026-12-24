@@ -1,0 +1,138 @@
+--- a/src/bitboard.cpp
++++ b/src/bitboard.cpp
+@@ -18,6 +18,7 @@
+
+ #include <algorithm>
+ #include <bitset>
++#include <memory>
+
+ #include "bitboard.h"
+ #include "magic.h"
+@@ -73,12 +74,30 @@
+ Bitboard CannonTableV[0x4800];          // To store vertical cannon attacks
+ Bitboard HorseTable[0x500];             // To store horse attacks
+ Bitboard ElephantTable[0x400];          // To store elephant attacks
++#ifdef PRECOMPUTED_MAGICS
++// Prototype for largeboards=yes and precomputed magics.
++struct OptionalTable {
++    unsigned rider;
++    size_t count;
++    Magic *entries;
++    std::unique_ptr<Bitboard[]> data;
++};
++OptionalTable optional[] = {
++    { RIDER_JANGGI_ELEPHANT, 0x1C000, JanggiElephantMagics, nullptr },
++    { RIDER_CANNON_DIAG, 0x33C00, CannonDiagMagics, nullptr },
++    { RIDER_NIGHTRIDER, 0x70200, NightriderMagics, nullptr },
++    { RIDER_GRASSHOPPER_H, 0x11800, GrasshopperMagicsH, nullptr },
++    { RIDER_GRASSHOPPER_V, 0x4800, GrasshopperMagicsV, nullptr },
++    { RIDER_GRASSHOPPER_D, 0x33C00, GrasshopperMagicsD, nullptr }
++};
++#else
+ Bitboard JanggiElephantTable[0x1C000];  // To store janggi elephant attacks
+ Bitboard CannonDiagTable[0x33C00];      // To store diagonal cannon attacks
+ Bitboard NightriderTable[0x70200];      // To store nightrider attacks
+ Bitboard GrasshopperTableH[0x11800];    // To store horizontal grasshopper attacks
+ Bitboard GrasshopperTableV[0x4800];     // To store vertical grasshopper attacks
+ Bitboard GrasshopperTableD[0x33C00];    // To store diagonal grasshopper attacks
++#endif
+ #else
+ Bitboard RookTableH[0xA00];            // To store horizontal rook attacks
+ Bitboard RookTableV[0xA00];            // To store vertical rook attacks
+@@ -299,6 +318,50 @@
+     }
+ }
+
++// Call only between searches. No new branch or index on the lookup path.
++void Bitboards::configure_attacks(unsigned riders)
++{
++#if defined(LARGEBOARDS) && defined(PRECOMPUTED_MAGICS)
++    for (auto &t : optional)
++        if (t.data && !(riders & t.rider)) {
++            std::fill_n(t.entries, SQUARE_NB, Magic{});
++            t.data.reset();
++        }
++
++    for (auto &t : optional) {
++        if (t.data || !(riders & t.rider))
++            continue;
++        t.data.reset(new Bitboard[t.count]);
++        switch (t.rider) {
++        case RIDER_JANGGI_ELEPHANT:
++            init_magics<LAME_LEAPER>(t.data.get(), t.entries, JanggiElephantDirections,
++                                     JanggiElephantMagicInit);
++            break;
++        case RIDER_CANNON_DIAG:
++            init_magics<HOPPER>(t.data.get(), t.entries, BishopDirections, CannonDiagMagicInit);
++            break;
++        case RIDER_NIGHTRIDER:
++            init_magics<RIDER>(t.data.get(), t.entries, HorseDirections, NightriderMagicInit);
++            break;
++        case RIDER_GRASSHOPPER_H:
++            init_magics<HOPPER>(t.data.get(), t.entries, GrasshopperDirectionsH,
++                                GrasshopperMagicHInit);
++            break;
++        case RIDER_GRASSHOPPER_V:
++            init_magics<HOPPER>(t.data.get(), t.entries, GrasshopperDirectionsV,
++                                GrasshopperMagicVInit);
++            break;
++        case RIDER_GRASSHOPPER_D:
++            init_magics<HOPPER>(t.data.get(), t.entries, GrasshopperDirectionsD,
++                                GrasshopperMagicDInit);
++            break;
++        }
++    }
++#else
++    (void)riders;
++#endif
++}
++
+ /// Bitboards::init() initializes various bitboard tables. It is called at
+ /// startup and relies on global objects to be already zero-initialized.
+
+@@ -330,16 +393,6 @@
+     init_magics<LAME_LEAPER>(HorseTable, HorseMagics, HorseDirections, HorseMagicInit);
+     init_magics<LAME_LEAPER>(ElephantTable, ElephantMagics, ElephantDirections,
+                              ElephantMagicInit);
+-    init_magics<LAME_LEAPER>(JanggiElephantTable, JanggiElephantMagics, JanggiElephantDirections,
+-                             JanggiElephantMagicInit);
+-    init_magics<HOPPER>(CannonDiagTable, CannonDiagMagics, BishopDirections, CannonDiagMagicInit);
+-    init_magics<RIDER>(NightriderTable, NightriderMagics, HorseDirections, NightriderMagicInit);
+-    init_magics<HOPPER>(GrasshopperTableH, GrasshopperMagicsH, GrasshopperDirectionsH,
+-                        GrasshopperMagicHInit);
+-    init_magics<HOPPER>(GrasshopperTableV, GrasshopperMagicsV, GrasshopperDirectionsV,
+-                        GrasshopperMagicVInit);
+-    init_magics<HOPPER>(GrasshopperTableD, GrasshopperMagicsD, GrasshopperDirectionsD,
+-                        GrasshopperMagicDInit);
+ #else
+     init_magics<RIDER>(RookTableH, RookMagicsH, RookDirectionsH);
+     init_magics<RIDER>(RookTableV, RookMagicsV, RookDirectionsV);
+--- a/src/bitboard.h
++++ b/src/bitboard.h
+@@ -38,6 +38,7 @@
+ {
+
+ void init_pieces();
++void configure_attacks(unsigned riders);
+ void init();
+ std::string pretty(Bitboard b);
+
+--- a/src/ucioption.cpp
++++ b/src/ucioption.cpp
+@@ -57,8 +57,16 @@
+
+ void init_variant(const Variant *v)
+ {
++    if (!Threads.empty())
++        Threads.main()->wait_for_search_finished();
+     pieceMap.init(v);
+     Bitboards::init_pieces();
++    // Include quiet and capture rules, custom royal moves and palace diagonals.
++    unsigned riders = v->diagonalLines ? RIDER_CANNON_DIAG : NO_RIDER;
++    riders |= MoveRiderTypes[v->kingType] | AttackRiderTypes[v->kingType];
++    for (PieceType pt : v->pieceTypes)
++        riders |= MoveRiderTypes[pt] | AttackRiderTypes[pt];
++    Bitboards::configure_attacks(riders);
+ }
+
+ /// 'On change' actions, triggered by an option's value change

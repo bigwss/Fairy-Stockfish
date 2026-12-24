@@ -18,6 +18,15 @@
 
 #include <algorithm>
 #include <bitset>
+#include <cstdlib>
+#include <iostream>
+#include <memory>
+#include <new>
+
+#if defined(__linux__) && defined(PRECOMPUTED_MAGICS)
+    #include <sys/mman.h>
+    #include <unistd.h>
+#endif
 
 #include "bitboard.h"
 #include "magic.h"
@@ -73,12 +82,14 @@ Bitboard CannonTableH[0x11800];         // To store horizontal cannon attacks
 Bitboard CannonTableV[0x4800];          // To store vertical cannon attacks
 Bitboard HorseTable[0x500];             // To store horse attacks
 Bitboard ElephantTable[0x400];          // To store elephant attacks
+#ifndef PRECOMPUTED_MAGICS
 Bitboard JanggiElephantTable[0x1C000];  // To store janggi elephant attacks
 Bitboard CannonDiagTable[0x33C00];      // To store diagonal cannon attacks
 Bitboard NightriderTable[0x70200];      // To store nightrider attacks
 Bitboard GrasshopperTableH[0x11800];    // To store horizontal grasshopper attacks
 Bitboard GrasshopperTableV[0x4800];     // To store vertical grasshopper attacks
 Bitboard GrasshopperTableD[0x33C00];    // To store diagonal grasshopper attacks
+#endif
 #else
 Bitboard RookTableH[0xA00];            // To store horizontal rook attacks
 Bitboard RookTableV[0xA00];            // To store vertical rook attacks
@@ -128,6 +139,75 @@ void init_magics(Bitboard table[], Magic magics[], std::map<Direction, int> dire
                  const Bitboard magicsInit[]);
 #else
 void init_magics(Bitboard table[], Magic magics[], std::map<Direction, int> directions);
+#endif
+
+#ifdef PRECOMPUTED_MAGICS
+// Only rebuild variant-specific tables between searches. Keep the same Magic
+// arrays and lookup path as the permanently resident common tables.
+void configure_attacks(const Variant &v)
+{
+    struct AttackTable {
+        RiderType rider;
+        size_t size;
+        Magic *entries;
+        decltype(&init_magics<RIDER>) init;
+        const std::map<Direction, int> &directions;
+        const Bitboard *seeds;
+        std::unique_ptr<Bitboard[]> data = nullptr;
+    };
+
+    static AttackTable tables[] = {
+        { RIDER_JANGGI_ELEPHANT, 0x1C000, JanggiElephantMagics, init_magics<LAME_LEAPER>,
+          JanggiElephantDirections, JanggiElephantMagicInit },
+        { RIDER_CANNON_DIAG, 0x33C00, CannonDiagMagics, init_magics<HOPPER>,
+          BishopDirections, CannonDiagMagicInit },
+        { RIDER_NIGHTRIDER, 0x70200, NightriderMagics, init_magics<RIDER>,
+          HorseDirections, NightriderMagicInit },
+        { RIDER_GRASSHOPPER_H, 0x11800, GrasshopperMagicsH, init_magics<HOPPER>,
+          GrasshopperDirectionsH, GrasshopperMagicHInit },
+        { RIDER_GRASSHOPPER_V, 0x4800, GrasshopperMagicsV, init_magics<HOPPER>,
+          GrasshopperDirectionsV, GrasshopperMagicVInit },
+        { RIDER_GRASSHOPPER_D, 0x33C00, GrasshopperMagicsD, init_magics<HOPPER>,
+          GrasshopperDirectionsD, GrasshopperMagicDInit }
+    };
+
+    // Palace diagonals can use cannon attacks directly, outside the piece rules.
+    RiderType required = v.diagonalLines ? RIDER_CANNON_DIAG : NO_RIDER;
+    required |= MoveRiderTypes[v.kingType] | AttackRiderTypes[v.kingType];
+    for (PieceType pt : v.pieceTypes)
+        required |= MoveRiderTypes[pt] | AttackRiderTypes[pt];
+
+#ifndef __EMSCRIPTEN__
+    // Release first to avoid overlapping two variants' allocations. JS clients
+    // can keep multiple Board instances alive and still need the earlier tables.
+    for (auto &table : tables)
+        if (table.data && !(required & table.rider)) {
+            std::fill_n(table.entries, SQUARE_NB, Magic{});
+#ifdef MADV_DONTNEED
+            // The allocator can retain freed buffers across variant switches.
+            // Discard only whole pages strictly owned by this allocation.
+            const uintptr_t page = getpagesize();
+            const uintptr_t addr = reinterpret_cast<uintptr_t>(table.data.get());
+            const uintptr_t begin = (addr + page - 1) / page * page;
+            const uintptr_t end = (addr + table.size * sizeof(Bitboard)) / page * page;
+            if (begin < end)
+                madvise(reinterpret_cast<void *>(begin), end - begin, MADV_DONTNEED);
+#endif
+            table.data.reset();
+        }
+#endif
+
+    for (auto &table : tables)
+        if (!table.data && (required & table.rider)) {
+            table.data.reset(new (std::nothrow) Bitboard[table.size]);
+            if (!table.data) {
+                std::cerr << "Failed to allocate attack table for rider " << table.rider
+                          << std::endl;
+                std::exit(EXIT_FAILURE);
+            }
+            table.init(table.data.get(), table.entries, table.directions, table.seeds);
+        }
+}
 #endif
 
 template <MovementType MT>
@@ -237,7 +317,7 @@ std::string Bitboards::pretty(Bitboard b)
 
 /// Bitboards::init_pieces() initializes piece move/attack bitboards and rider types
 
-void Bitboards::init_pieces()
+void Bitboards::init_pieces(const Variant *v)
 {
 
     for (PieceType pt = PAWN; pt <= KING; ++pt) {
@@ -297,6 +377,13 @@ void Bitboards::init_pieces()
             }
         }
     }
+
+#ifdef PRECOMPUTED_MAGICS
+    if (v)
+        configure_attacks(*v);
+#else
+    (void)v;
+#endif
 }
 
 /// Bitboards::init() initializes various bitboard tables. It is called at
@@ -330,16 +417,6 @@ void Bitboards::init()
     init_magics<LAME_LEAPER>(HorseTable, HorseMagics, HorseDirections, HorseMagicInit);
     init_magics<LAME_LEAPER>(ElephantTable, ElephantMagics, ElephantDirections,
                              ElephantMagicInit);
-    init_magics<LAME_LEAPER>(JanggiElephantTable, JanggiElephantMagics, JanggiElephantDirections,
-                             JanggiElephantMagicInit);
-    init_magics<HOPPER>(CannonDiagTable, CannonDiagMagics, BishopDirections, CannonDiagMagicInit);
-    init_magics<RIDER>(NightriderTable, NightriderMagics, HorseDirections, NightriderMagicInit);
-    init_magics<HOPPER>(GrasshopperTableH, GrasshopperMagicsH, GrasshopperDirectionsH,
-                        GrasshopperMagicHInit);
-    init_magics<HOPPER>(GrasshopperTableV, GrasshopperMagicsV, GrasshopperDirectionsV,
-                        GrasshopperMagicVInit);
-    init_magics<HOPPER>(GrasshopperTableD, GrasshopperMagicsD, GrasshopperDirectionsD,
-                        GrasshopperMagicDInit);
 #else
     init_magics<RIDER>(RookTableH, RookMagicsH, RookDirectionsH);
     init_magics<RIDER>(RookTableV, RookMagicsV, RookDirectionsV);

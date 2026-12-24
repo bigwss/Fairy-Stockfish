@@ -1,0 +1,118 @@
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -33,6 +33,7 @@
+ #include "xboard.h"
+
+ using namespace Stockfish;
++#include "movegen-bench.h"
+
+ int main(int argc, char *argv[])
+ {
+@@ -53,7 +54,8 @@
+     Search::clear();  // After threads are up
+     Eval::NNUE::init();
+
+-    UCI::loop(argc, argv);
++    if (argc == 3 && std::string(argv[1]) == "--movegen-bench") benchmark(argv[2]);
++    else UCI::loop(argc, argv);
+
+     Threads.set(0);
+     variants.clear_all();
+--- /dev/null
++++ b/src/movegen-bench.h
+@@ -0,0 +1,95 @@
++// Benchmark-only entry point included by both copies of main.cpp.
++#include <chrono>
++#include <fstream>
++#include <random>
++#include <set>
++
++namespace {
++struct Sample {
++    Position pos;
++    StateInfo state;
++};
++
++constexpr size_t CorpusSize = 512;
++constexpr int Passes = 256;
++using Clock = std::chrono::steady_clock;
++using Corpus = std::vector<Sample>;
++
++uint64_t traverse(Position &pos, int depth) {
++    MoveList<LEGAL> moves(pos);
++    if (depth == 1)
++        return moves.size();
++    StateInfo state;
++    uint64_t n = 0;
++    for (Move move : moves) {
++        pos.do_move(move, state);
++        n += traverse(pos, depth - 1);
++        pos.undo_move(move);
++    }
++    return n;
++}
++
++uint64_t generateLists(Corpus &corpus, int passes) {
++    uint64_t n = 0;
++    for (int i = 0; i < passes; ++i)
++        for (auto &sample : corpus) {
++            MoveList<LEGAL> moves(sample.pos);
++            asm volatile("" : : "r"(moves.begin()) : "memory");
++            n += moves.size();
++        }
++    return n;
++}
++
++void benchmark(const char *file) {
++    std::ofstream output(file);
++    if (!output) std::abort();
++    for (std::string name; std::cin >> name && name != "quit";) {
++        Options["UCI_Variant"] = name;
++        const auto *v = variants.at(name);
++        Corpus corpus(CorpusSize);
++        std::set<Key> keys;
++        std::mt19937 rng(20261224);
++        Position game;
++        size_t count = 0;
++        for (int attempt = 0; count < CorpusSize && attempt < 100; ++attempt) {
++            std::deque<StateInfo> states(1);
++            game.set(v, v->startFen, false, &states.back(), Threads.main());
++            for (int ply = 0; ply < 96 && count < CorpusSize; ++ply) {
++                MoveList<LEGAL> moves(game);
++                if (!moves.size()) break;
++                if (keys.insert(game.key()).second) {
++                    auto &s = corpus[count++];
++                    const auto fen = game.fen();
++                    s.pos.set(v, fen, false, &s.state, Threads.main());
++                    MoveList<LEGAL> restored(s.pos);
++                    if (s.pos.key() != game.key() || restored.size() != moves.size())
++                        std::abort();
++                    output << name << ' ' << fen << " |";
++                    for (Move move : restored) {
++                        if (!moves.contains(move)) std::abort();
++                        output << ' ' << int(move);
++                    }
++                    output << '\n';
++                }
++                game.do_move(moves.begin()[rng() % moves.size()], states.emplace_back());
++            }
++        }
++        if (count != CorpusSize) std::abort();
++        output.flush();
++        const int depth = name == "chess" ? 5 : 4;
++        const uint64_t warm = generateLists(corpus, 8);
++        const uint64_t nodes = traverse(corpus.front().pos, depth);
++        std::cout << "ready " << name << ' ' << warm / 8 << ' ' << nodes << std::endl;
++        for (std::string cmd; std::cin >> cmd && cmd == "run";) {
++            auto start = Clock::now();
++            uint64_t moves = generateLists(corpus, Passes);
++            auto middle = Clock::now();
++            uint64_t leaves = traverse(corpus.front().pos, depth);
++            auto end = Clock::now();
++            if (moves != warm * (Passes / 8) || leaves != nodes) std::abort();
++            std::cout << "timed " << std::chrono::duration_cast<std::chrono::nanoseconds>(middle - start).count()
++                      << ' ' << std::chrono::duration_cast<std::chrono::nanoseconds>(end - middle).count() << std::endl;
++        }
++    }
++}
++}

@@ -34,10 +34,12 @@ bool probe(Square wksq, Square wpsq, Square bksq, Color us);
 
 }  // namespace Bitbases
 
+struct Variant;
+
 namespace Bitboards
 {
 
-void init_pieces();
+void init_pieces(const Variant *v = nullptr);
 void init();
 std::string pretty(Bitboard b);
 

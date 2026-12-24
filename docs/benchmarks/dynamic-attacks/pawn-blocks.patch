@@ -1,0 +1,36 @@
+--- a/src/pawns.h
++++ b/src/pawns.h
+@@ -19,6 +19,8 @@
+ #ifndef PAWNS_H_INCLUDED
+ #define PAWNS_H_INCLUDED
+
++#include <memory>
++
+ #include "misc.h"
+ #include "position.h"
+ #include "types.h"
+@@ -80,7 +82,23 @@
+     int blockedCount;
+ };
+
+-typedef HashTable<Entry, 131072> Table;
++// Keep the full key space, but only allocate blocks that have been probed.
++// In Xiangqi, soldiers are not PAWNs, so all positions use the same pawn key.
++class Table
++{
++    static constexpr unsigned Size = 131072, BlockSize = 256;
++    std::unique_ptr<Entry[]> blocks[Size / BlockSize];
++
++public:
++    Entry *operator[](Key key)
++    {
++        const unsigned index = unsigned(key) & (Size - 1);
++        auto &block = blocks[index / BlockSize];
++        if (!block)
++            block = std::make_unique<Entry[]>(BlockSize);
++        return &block[index % BlockSize];
++    }
++};
+
+ Entry *probe(const Position &pos);
+
